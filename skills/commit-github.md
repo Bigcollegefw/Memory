@@ -5,16 +5,28 @@ description: 把本地改动提交并推送到 GitHub 远程仓库。按需先�
 
 # Commit GitHub
 
-把本地 git 仓库的改动提交并推送到它的 GitHub remote。**路径无关**：指哪个仓库就推哪个，skill 内不写死任何绝对路径，运行时用 cwd 或用户给的路径。
+把本地 git 仓库的改动提交并推送到它的 GitHub remote。通用流程**路径无关**：指哪个仓库就推哪个，运行时用 cwd 或用户给的路径；已配置过的仓库直接走 §0 档案，零提问直推。
 
 **铁律**：绝不把密钥/凭据推上去，提交前必须扫一遍。
+
+## 0. 已知仓库档案
+
+**Memory 备份仓库**（说"提交/同步到 github"默认指它）：
+
+- 本地路径: `d:\y11\client\source\.claude` — 仓库根**就是**项目 .claude 目录本身，远程文件无 `.claude/` 前缀（2026-09-18 起此结构）
+- remote: `origin = https://github.com/Bigcollegefw/Memory.git`，分支 `main`，**公开**仓库（用户已确认内容可公开）
+- 身份: `user.name=Bigcollegefw` / `user.email=2154838055@qq.com` — 已配在 repo 本地；配置丢失按此直接重配，**不再问用户**
+- `.gitignore` 固定排除 `settings.local.json`（本地个人配置不上传）
+- 内容: memory/ skills/ requirements/ fgui_hierarchy/ + CLAUDE.md + MEMORY.md；工作区即源目录，**跳过 §2 同步**
+- 扫描已知误报: `fgui_hierarchy/` 里的 FGUI 组件名/资源 ID（`ComPassword`、`inputPassword`、`secreteTips`、`lh1z4`、`hah61ipkfsn` 等）不是密钥，直接放行
+- 历史备注: 旧全局备份（config.json + 3 个 skills/*/SKILL.md）在提交 `57589a9`，`git show 57589a9:.claude/<文件>` 可找回
 
 ## 1. 定位目标仓库
 
 按顺序判断，找不到就问用户，**别猜路径**：
 
 1. cwd 是 git 仓库（`git rev-parse --is-inside-work-tree` 成功）→ 直接用。
-2. 用户点名了仓库（"提交 memory" / "推 mygoto"）→ 要该仓库本地 clone 的路径。
+2. 用户点名了仓库（"提交 memory" / "推 mygoto"）→ 档案（§0）里有就直接用；没有才要该仓库本地 clone 的路径。
 3. 都不明确 → 问"提交哪个仓库？本地路径？"
 
 `cd` 进去，`git status` 看有无改动；没改动就告诉用户"已是最新"并结束。
@@ -35,7 +47,8 @@ description: 把本地改动提交并推送到 GitHub 远程仓库。按需先�
 git grep -niE 'AUTH_TOKEN|API_KEY|SECRET|PASSWORD|sk-[A-Za-z0-9]{15}|Bearer '
 ```
 
-- 命中（尤其 `settings.json` / `.env` / `*.key`）→ **停**，告诉用户哪个文件哪一行，让用户选：
+- 命中先对照 §0 档案的"扫描已知误报"白名单，白名单内直接放行。
+- 其余命中（尤其 `settings.json` / `.env` / `*.key`）→ **停**，告诉用户哪个文件哪一行，让用户选：
   1. 不传（加进 `.gitignore`）
   2. 脱敏后传（值替换成占位符）
   3. 仅当确认是**私有**仓库且接受风险，才原样传
@@ -59,7 +72,7 @@ git push origin "$branch"
 ```
 
 - 没 remote → 问用户 remote 地址再 `git remote add origin <url>`。
-- 没 `user.name` / `user.email` → 问用户一次，再 `git config user.xxx` 配在**本地 repo**，**别瞎编**。
+- 没 `user.name` / `user.email` → 先按 §0 档案身份直接配在**本地 repo**；档案没有才问用户，**别瞎编**。
 - Windows 首推弹凭据管理器 → 让用户登录授权，`timeout` 设大（如 180000ms）。
 - `LF will be replaced by CRLF` → Windows 正常提示，忽略。
 
@@ -79,4 +92,4 @@ echo "远程: $(git ls-remote origin "$branch" | cut -f1)"
 
 - 默认分支 `main`。
 - 备份仓库想省去每次手填源目录：在仓库根放个 `.sync-source`（一行写源路径），本 skill 自动读它。不想把本地路径暴露到远程，就把 `.sync-source` 加进 `.gitignore`。
-- 同一身份重复用：第一次配好 `user.name/email` 后，后续提交直接复用，不再问。
+- 同一身份重复用：身份已记录在 §0 档案，缺配置直接按档案配，不再问。
