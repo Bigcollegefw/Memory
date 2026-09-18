@@ -1,0 +1,201 @@
+@startuml chatLibrary_share_dispatch
+'======================================================================
+' 分享消息渲染分发体系图 (chatLibrary 最核心、最复杂的机制)
+' 数据流: msgObj.eventType → SHARED_MSG_RENDERER 分发表 → 渲染器 → FGUI组件
+' 路径: chatLibrary.lua line 815~2744
+'======================================================================
+
+skinparam classFontSize 12
+skinparam classAttributeFontSize 10
+skinparam noteFontSize 10
+skinparam nodesep 40
+skinparam ranksep 50
+hide circle
+
+title 分享消息渲染分发体系\nSHARED_MSG_RENDERER 分发表  →  40+ 渲染器  →  FGUI 组件\n(chatLibrary.lua · line 815~2744)
+
+' ==================== 1. 入口 ====================
+class "msgObj:getEventType()" as C_Event <<entry>> {
+  消息对象的 eventType
+  取值于 COMMON_CONST.CHAT_EVENT.xxx
+  例: SHARE_FIGHT_REC / SHARE_HERO
+      SHARE_RALLY / HORN / RIDDLE_HELP ...
+}
+
+class "comChatRenderer(idx,comChat)" as C_RootEntry <<entry>> {
+  setChatMsgList 内的虚拟列表回调
+  收到 msgObj 后:
+  1. comChatProvider 决定外层模板
+  2. getSharedMsgComChatRenderer 取渲染器
+}
+
+' ==================== 2. 外层 Provider (决定外层 ComChat 模板) ====================
+class "getSharedMsgComChatProvider(o)" as C_Provider <<entry>> {
+  返回外层 ComChat 的 URL
+  ----
+  isSysStrategy/Weather(World) → ComUStraShare
+  isShareUcardMsg              → ComGiveGift
+  isShareHarmMsg               → ComBattleAchievement
+  DRAW_LOTTERY_WORD            → ComAct1033Share
+  DRAW_FIRST_PRIZE             → ComAct1033ShareAll
+  DRAW_LUNAR_WORD              → ComAct1069Share
+  DRAW_LUNAR_WORD_FIRST        → ComAct1069ShareAll
+  HORN                         → ComXiWen
+  其它(默认)                    → ComChatShare
+}
+
+' ==================== 3. 分发表 ====================
+package "SHARED_MSG_RENDERER  (eventType → renderer 映射表)" as P_Dispatch {
+  class "getSharedMsgComChatRenderer(o)" as C_GetRenderer <<entry>> {
+    查 SHARED_MSG_RENDERER[eventType]
+    返回对应 shareMsgRenderer_xxx
+    找不到则不渲染
+  }
+  class "SHARED_TIP_MSG_RENDERER" as C_TipTable <<data>> {
+    另一张分发表 (轻量 tip)
+    USE_UNION_STRATEGY → shareTipUnionStrategy
+    USE_UNION_WEATHER  → shareTipUnionWeather
+    SHARE_DONATE_UCARD → shareDonateUcard
+    SHARE_HARM/TAKE_HARM → shareHarm
+  }
+}
+
+' ==================== 4. 渲染器 (按业务聚类) ====================
+package "40+ 渲染器 shareMsgRenderer_xxx  (均为 local)" as P_Renderers {
+
+  package "战报 Battle" {
+    class "rec\n(战报)" as R_rec
+    class "groupRec\n(群战报)" as R_groupRec
+    class "fight\n(求战/助战)" as R_fight
+    class "shareHarm\n(伤害/承伤)" as R_shareHarm
+  }
+  package "武将/编队 Hero" {
+    class "hero\n(单将)" as R_hero
+    class "troop\n(编队)" as R_troop
+    class "troopPlan\n(编队预设)" as R_troopPlan
+    class "findHero\n(求将/酒馆)" as R_findHero
+  }
+  package "集合/据点 Rally" {
+    class "rally\n(集合)" as R_rally
+    class "wbox\n(野盒)" as R_wbox
+    class "bmBattle\n(黑山)" as R_bmBattle
+    class "firstOcc\n(首占)" as R_firstOcc
+    class "firstKill\n(首杀)" as R_firstKill
+    class "shareActBoss / shareMwBoss" as R_boss
+  }
+  package "联盟 Union" {
+    class "gflag\n(烽火台)" as R_gflag
+    class "umark\n(联盟标记)" as R_umark
+    class "ucreate\n(联盟邀请)" as R_ucreate
+    class "shareUnionStrategy" as R_strat
+    class "shareUnionWeather" as R_weath
+  }
+  package "活动 Activity" {
+    class "collectWords\n(集字 Act1010)" as R_words
+    class "wuchao\n(五朝)" as R_wuchao
+    class "riddle\n(谜题)" as R_riddle
+    class "shareTrade\n(行商)" as R_trade
+    class "zhuluInvite\n(逐鹿)" as R_zhulu
+  }
+  package "抽奖/赠礼 Lottery" {
+    class "reqLotteryWord ... receiveLotteryWord\n(福字 6个)" as R_lottery
+    class "reqLunarWord ... receiveLunarWord\n(中秋 6个)" as R_lunar
+    class "reqJobGift / giveJobGift\n(药酒)" as R_job
+    class "redpacket\n(红包)" as R_red
+    class "skinShopGive\n(皮肤赠送)" as R_skin
+  }
+  class "shareManifesto\n(檄文 HORN) → refreshChatXiWenItem" as R_horn
+}
+
+' ==================== 5. 组件池机制 ====================
+class "setComShare(o,com,pack,name)" as C_Pool <<mechanism>> {
+  从 GCOMPONENT_POOL 取组件
+  复用规则: url 相同则复用, 否则 unfetch旧的+fetch新的
+  归属: 按 bMine 重置 pivot(锚点)
+  退场: unfetchAllInUseComShare 归还全部
+}
+
+' ==================== FGUI 组件 ====================
+package "FGUI 组件 (Chat 包)" as P_FGUI <<Frame>> {
+  class "ComWarMailShare" as F_WarMail
+  class "ComFightHelp" as F_Fight
+  class "ComBattleAchievement" as F_Harm
+  class "ComGetHeroShare" as F_Hero
+  class "ComRallyShare\nComRallyNPCMonster" as F_Rally
+  class "ComPSLJShare" as F_Wbox
+  class "ComBlackMountain" as F_BM
+  class "ComFirstWin" as F_First
+  class "ComUBuildShare\nComUInviteShare\nComUMarkShare" as F_Union
+  class "ComShareUStratagem" as F_Strat
+  class "ComAct1010" as F_Words
+  class "ComShareAct1013系列" as F_Lot
+  class "ComShareAct1069系列" as F_Lunar
+  class "ComShareYaoHe系列" as F_Job
+  class "ComRedEnvelope" as F_Red
+  class "ComGiftHeroCard" as F_Skin
+  class "ComShareChessWar" as F_Zhulu
+  class "ComChatShare (默认外层)" as F_Default
+}
+
+' ==================== 数据流 ====================
+C_Event --> C_RootEntry
+C_RootEntry --> C_Provider : 1.选外层模板
+C_RootEntry --> C_GetRenderer : 2.选渲染器
+C_GetRenderer --> P_Renderers : SHARED_MSG_RENDERER 分发
+C_GetRenderer ..> C_TipTable : (tip 消息走此表)
+
+R_rec --> C_Pool
+R_hero --> C_Pool
+R_rally --> C_Pool
+note "每个 renderer 内部\n都调 setComShare 取组件" as N_Pool
+
+R_rec --> F_WarMail
+R_groupRec --> F_WarMail
+R_fight --> F_Fight
+R_shareHarm --> F_Harm
+R_hero --> F_Hero
+R_troop --> F_Hero
+R_troopPlan --> F_Hero
+R_findHero --> F_Hero
+R_rally --> F_Rally
+R_wbox --> F_Wbox
+R_bmBattle --> F_BM
+R_firstOcc --> F_First
+R_firstKill --> F_First
+R_gflag --> F_Union
+R_umark --> F_Union
+R_ucreate --> F_Union
+R_strat --> F_Strat
+R_weath --> F_Strat
+R_words --> F_Words
+R_wuchao --> F_Wbox
+R_lottery --> F_Lot
+R_lunar --> F_Lunar
+R_job --> F_Job
+R_red --> F_Red
+R_skin --> F_Skin
+R_zhulu --> F_Zhulu
+
+C_Pool --> P_FGUI : fetch/unfetch
+N_Pool ..> C_Pool
+
+note bottom of P_Dispatch
+  <b>核心机制 (4 步)</b>
+  ① provider 按 eventType 选外层 ComChat 模板
+  ② SHARED_MSG_RENDERER[eventType] 选内层渲染器
+  ③ 渲染器内 setComShare 从组件池取 ComXxx 渲染
+  ④ 面板关闭 unfetchAllInUseComShare 统一归还
+  ----
+  <b>外层 vs 内层</b>: 外层 ComChat (气泡框/头像) 由 provider 定;
+  内层 ComShare (分享卡片) 由 renderer 的 setComShare 定.
+end note
+
+legend right
+  |= 颜色/标记 |= 含义 |
+  | <<entry>> | 渲染入口函数 |
+  | <<data>> | 分发表 |
+  | <<mechanism>> | 组件池机制 |
+  | → | 调用/数据流 |
+endlegend
+
+@enduml

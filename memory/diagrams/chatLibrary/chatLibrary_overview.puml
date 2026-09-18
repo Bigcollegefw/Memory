@@ -1,0 +1,263 @@
+@startuml chatLibrary_overview
+'======================================================================
+' chatLibrary.lua 模块总览图
+' 路径: Assets/StreamingAssets/script/s6/panel/chat/chatLibrary.lua
+' 性质: CHAT_DATA_MGR 的代理函数库 (非 OOP 类), 全部 function 挂到 CHAT_LIB 命名空间
+' 行数: 4723
+' 渲染: VSCode 装 PlantUML 插件后, 打开本文件按 Alt+D 预览, 或命令面板搜 "PlantUML: Export"
+'======================================================================
+
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam roundCorner 6
+skinparam classFontSize 12
+skinparam classAttributeFontSize 10
+skinparam classAttributeIconSize 0
+skinparam noteFontSize 10
+hide circle
+
+title chatLibrary.lua — 聊天库总览\n(s6/panel/chat · 4723 行 · CHAT_DATA_MGR 代理库 · 命名空间 CHAT_LIB)
+
+' ==================== 上游调用者 ====================
+package "调用方 Callers" as P_Call <<Frame>> {
+  class "PANEL_CHAT\n聊天主面板" as C_PANEL_CHAT <<caller>>
+  class "PANEL_CHAT_SHARE\n分享入口面板" as C_PANEL_SHARE <<caller>>
+  class "其他面板\nUSER_INFO / ACT_1033·1069\nRECRUIT_SHARE / RED_PACKET_GET\nJOB_GIVE_ITEM ..." as C_OTHER <<caller>>
+}
+
+' ==================== chatLibrary 主体 ====================
+package "chatLibrary.lua  →  CHAT_LIB" as LIB {
+
+  ' ---- 数据表/常量 (模块级) ----
+  class "模块级数据表/常量" as C_DataTbls <<data>> {
+    CHANNEL_TYPE_ORDER  : 频道排序权重
+    TOPMOST_TBL         : 置顶频道集合
+    AT_SUPPORT           : 支持@的频道
+    LATEST_SHARED_MSG    : eventType→最新消息文案
+    SHARED_MSG_RENDERER  : eventType→分享渲染器 (核心)
+    SHARED_TIP_MSG_RENDERER
+    RIDDLE_SHARE_CONF
+    WORLD/UNION/AREA/PRIVATE..._MSG_LV_LIMIT
+    CANT_SEND_MSG_REASON
+    MAX_LENGTH / MAX_GROUP_MEMBER_CNT
+  }
+
+  package "A. 频道 Channel" as GRP_CH {
+    class ChannelQuery <<lib>> {
+      + getChannel(id)
+      + getChannelByChatId(id)
+      + getChannelIdByChatId(id)
+      + getChannelType(id)
+      + getChannelByType(t)
+      + getChannelIdsByType(t)
+      + getChannelIdByType(t)
+      + checkIsChannelIdValid(id)
+      + checkIsChannelIdNativeValid(id)
+      + checkIsChannelNativeIdValid(id)
+      + isPrivateOrGroupChannel(id)
+      + isZhuluPrivateOrZhuluGroupChannel(id)
+      + isBlackChannel(id)
+      + isBlackMsg(id,msgId)
+      + isUserInBlack(uid)
+      + getBlackInfoList()
+    }
+    class ChannelList <<lib>> {
+      + getChannelBaseInfo(id)
+      + getChannelBaseName(id)
+      + getChannelName(id)
+      + getAllChannelBaseInfo()
+      + getAllChannelIds()
+      + getChannelList(args)
+      + sortChannelIdList(list)
+      + getGroupMemberList(id)
+      + addGroupMembers(id,uids)
+      + delGroupMembers(id,uids)
+      + isGroupLeader(id,uid)
+      + isUserInGroup(id,uid)
+      + getZhuluGroupMemberList(id)
+      + add/delZhuluGroupMembers
+      + isZhuluGroupLeader / isUserInZhuluGroup
+      + getUnionGroupMemberList()
+      + getPrivateMemberList()
+      + getZhuluPrivateMemberList()
+      + getWuChaoMemberList(id)
+      + getWuChaoBattleMemberList(id)
+    }
+    class ChannelMgmt <<lib>> {
+      + createNewChannel(uids)
+      + createNewZhuluChannel(uids)
+      + renameChannel(id,name)
+      + delChannel(id)
+      + dissolveGroupChannel(id)
+      + quitGroupChannel(id)
+      + dissolveUnionGroup(id)
+      + dissolveZhuluGroupChannel(id)
+      + quitZhuluGroupChannel(id)
+      + overheadChannel(id)
+      + unoverheadChannel(id)
+      + setChannelOverhead(id,b)
+      + checkIsChannelOverhead(id)
+      + updateChannelOverheadInfos()
+      + setChannelNoDisturb(id,b)
+      + checkIsChannelNoDisturb(id)
+      + setUnionChannelSilence(b)
+      + checkIsUnionChannelInSilence()
+      + checkIsShowUnionChannelSilenceTips()
+      + consumeUnionChannelSilenceTips()
+      + checkCanShowAtList(id)
+    }
+    class ChannelIdGetter <<lib>> {
+      + getWorldChannelId()
+      + getUnionChannelId()
+      + getAreaChannelId()
+      + getCrossSrvChannelId()
+      + getLeagueChannelId()
+      + getWuChaoChannelId()
+      + getWuChaoBattleChannelId()
+      + getUnionGroupChannelId()
+      + getZhuluRoomChannelId()
+      + getZhuluFightChannelId()
+      + getZhuluLatestChannelId()
+      + getUnionChatId()
+      + getCrossSrvChatId()
+      + getWuChaoBattleChatId()
+      + getLeagueChatId()
+      + getPrivateChannelBaseInfo(id)
+      + getZhuluPrivateChannelBaseInfo(id)
+    }
+  }
+
+  package "B. 消息 Message" as GRP_MSG {
+    class MsgText <<lib>> {
+      + buildVoiceMsgTxt(sec,bMine,bPlay)
+      + truncatedText(user,msg)
+      + truncatedQuoteMsg(msg)
+      + filterateMsgList(list)
+    }
+    class MsgQuery <<lib>> {
+      + findMsg(id,msgId)
+      + findMsgList(id,ids)
+      + getLatestMsgList(id,cnt,bFilt)
+      + getLatestTextMsgList(id,cnt)
+      + getChannelUnreadMsgCnt(id)
+      + getChannelOldestUnreadMsg(id)
+    }
+    class ShareRenderers <<lib>> {
+      + getSharedMsgComChatProvider(o)
+      + getSharedMsgComChatRenderer(o)
+      + getTipSharedMsgComChatRenderer(o)
+      + setComShare(o,com,pack,name)
+      + ensureComShareHeight(com)
+      + unfetchAllInUseComShare(panel)
+    }
+    class MsgListRender <<lib>> {
+      + setChatMsgList(self,args)
+      + clearChatMsgList(self)
+      + sortChatMsgList(self)
+      + tryReqChannelMsgList(id)
+      + refreshChatXiWenItem(com,o)
+      - updateComTopCnt(panel,com,o)
+      - updateComIconOfficial(panel,com,o)
+      - updateUserName(com,t,o)
+    }
+    class MsgSend <<lib>> {
+      + checkCanSendMsg(type)
+      + checkCanSendVoice(type)
+      + sendMsg(sendArgsList)
+      + tryShareMsg(str,ext)
+      + tryShareForcePos(str,fid,ext)
+    }
+  }
+
+  package "C. 状态/辅助 Status" as GRP_ST {
+    class RedPoint <<lib>> {
+      + getLatestChannelId()
+      + getLatestMsgSendTime(id)
+      + getLatestChannelIdWithNewMsgTipsRp()
+      + getZhuluLatestChannelIdWithNewMsgTipsRp()
+      + hasConsellorNewMsg()
+      + getConsellorChannelIdIfMsgUnread()
+      + getPrivateChannelIdByUserId(uid)
+      + getZhuluPrivateChannelIdByUserId(uid)
+      + checkHasCrossSrvChannelRp()
+      + tryConsumeCrossSrvChannelRp()
+    }
+    class XiWen <<lib>> {
+      + tryGetHornTypeNewMessageInfo(self)
+      + trySetXiWenMsgList(self)
+      + getXiWenMsgList(self)
+      + getXiWenMsgByIndex(self,idx)
+      + clearXiWenMsgList(self)
+    }
+    class MgrGetter <<lib>> {
+      + isChatDataReady()
+      + getChatMsgSender()
+      + getChatAtMgr()
+      + getChatNewMsgMgr()
+      + getConsellorMgr()
+    }
+    class Cleanup <<lib>> {
+      + clearMsgDataAndInputText(id)
+      + forceReqPrivateChannelUserInfos()
+      + forceReqZhuluPrivateChannelUserInfos()
+      + tryGetFirstValidZhuluChannelId()
+    }
+  }
+}
+
+' ==================== 下游依赖 ====================
+package "下游依赖 Dependencies" as P_Dep <<Frame>> {
+  class "CHAT_DATA_MGR\n(★核心代理目标)" as C_CHAT_DATA_MGR <<core>>
+  package "其他 DataMgr" as Dep_DM {
+    class "FRIEND_DATA_MGR\nUNION_DATA_MGR\nHERO_DATA_MGR\nWARMAIL_DATA_MGR\nACT_1010_DATA_MGR\nOVERALL_SETTLEMENT_MGR" as C_OtherDM
+  }
+  package "UI / 渲染" as Dep_UI {
+    class "UI_FUNCLIB\nFGUI_HELPER\nGCOMPONENT_POOL\nPACKAGE\nFairyGUI / clsObject" as C_UIRender
+  }
+  package "业务库 BizLib" as Dep_Biz {
+    class "DRESSUP_LIB\nRES_GROUND_LIB\nWARMAIL_LIB\nJUMP_LIB / ACT_LIB\nWUCHAO_LIB\nCHESSWAR_LIB\nGAMEPLAY_CACHE_LIB\nCHAT_MSG_SEND_ARGS" as C_BizLib
+  }
+  package "数据/常量/配置" as Dep_Const {
+    class "DATA_CENTER / CONST\nCOMMON_CONST / FUNCLIB\nLANGUAGE / DATA_CONST\nDATA_ITEM / DATA_UNION\nDATA_UNION_STRATAGEMR\nDATA_ACTIVITY_xxx\nDATA_GIFT_1013 ..." as C_Const
+  }
+  class "for_caller\n协议: s_apply_join_union\ns_agree_exchange_words\ns_receive_lottery_word ..." as C_Proto
+}
+
+' ==================== 关系 ====================
+C_PANEL_CHAT --> LIB : 调用 CHAT_LIB.xxx()
+C_PANEL_SHARE --> LIB
+C_OTHER --> LIB
+
+LIB --> C_CHAT_DATA_MGR : ★代理转发\nchannel/msg 增删改查
+LIB --> C_OtherDM
+LIB --> C_UIRender : FGUI 组件渲染
+LIB --> C_BizLib
+LIB --> C_Const
+LIB --> C_Proto
+
+note bottom of ShareRenderers
+  <b>分享渲染器是全文件最复杂部分</b>
+  40+ 个 shareMsgRenderer_xxx (local)
+  经 SHARED_MSG_RENDERER 分发表按 eventType 分发
+  → 详见 chatLibrary_share_dispatch.puml
+end note
+
+note right of MsgListRender
+  <b>setChatMsgList 是渲染主入口</b>
+  ~960 行, 虚拟列表 comChatRenderer
+  内部嵌套: comChatProvider
+  / updateUserHead / setTxtMsg
+  / tryShowBottomStr 等局部函数
+end note
+
+legend right
+  |= 符号 |= 含义 |
+  | + | 公开函数 (挂到 CHAT_LIB) |
+  | - | local 局部函数 |
+  | ★ | 核心代理关系 |
+  | <<lib>> | 函数库分区 |
+  | <<data>> | 数据表/常量 |
+endlegend
+
+@enduml

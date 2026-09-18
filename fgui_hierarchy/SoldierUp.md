@@ -1,0 +1,8078 @@
+﻿# SoldierUp  `p9jostji`
+
+## Assets
+
+- **Atlas**: ``, ``, ``, ``, ``, ``
+- **Image**: `bg_bjjs_lv`, `bg_bjsj`, `bg_blue2`, `bg_bzjs`, `bg_bzjs_name`, `bg_bztx01`, `bg_bztx02`, `bg_dzdb`, `bg_equip_wjs`, `bg_equip_wxz`, `bg_equip_yjh`, `bg_equip_yxz`, `bg_equip_zz`, `bg_gz1`, `bg_gz2`, `bg_gz8`, `bg_gz9`, `bg_hejm10`, `bg_hejm11`, `bg_hejm12`, `bg_hejm13`, `bg_hejm3`, `bg_hejm4`, `bg_hejm5`, `bg_hejm6`, `bg_hejm7`, `bg_hejm8`, `bg_hejm9`, `bg_kd`, `bg_kd2`, `bg_kd4`, `bg_kd5`, `bg_kd6`, `bg_kd7`, `bg_kd8`, `bg_kd9`, `bg_lb00`, `bg_lb01`, `bg_lb02`, `bg_lb03`, `bg_lbbq`, `bg_lv1`, `bg_lv2`, `bg_lv3`, `bg_reward_item`, `bg_reward0_item`, `bg_sc`, `bg_soldier_img`, `bg_soldier_title`, `bg_subtitle_01`, `bg_tc03`, `bg_thxs_00`, `bg_thxs_01`, `bg_tips`, `bg_wenzi`, `bg_wjs`, `bg_wqlb_02`, `bg_yjs`, `bg_yzb`, `bg_yzb0`, `btn_dzan`, `btn_dzan1`, `btn_jia`, `btn_qhan`, `gong_shecheng`, `icom_bingzhongdengji`, `icon_bd`, `icon_bd0`, `icon_bg_bingzhong`, `icon_bingjiaoling`, `icon_cf`, `icon_ckgl`, `icon_fj`, `icon_gz01`, `icon_gz02`, `icon_gz03`, `icon_gz04`, `icon_gz05`, `icon_rz1`, `icon_rz2`, `icon_rz3`, `icon_rz4`, `icon_rz5`, `icon_shuxingdiban`, `icon_soldier_lv`, `icon_soldier_suo`, `icon_suo`, `img_di`, `img_dun`, `img_dun`, `img_gong`, `img_gong`, `img_qi`, `img_qi`, `img_qi04`, `img_qiang`, `img_s2_dun_01`, `img_s2_dun_02`, `img_s2_dun1`, `img_s2_dun2`, `img_s2_dun3`, `img_s2_gong_01`, `img_s2_gong_02`, `img_s2_gong01`, `img_s2_gong02`, `img_s2_gong03`, `img_s2_qi_01`, `img_s2_qi_02`, `img_s2_qi01`, `img_s2_qi02`, `img_s3_dun_01`, `img_s3_dun_02`, `img_s3_dun_03`, `img_s3_gong_01`, `img_s3_gong_02`, `img_s3_gong_03`, `img_s3_qi_01`, `img_s3_qi_02`, `img_s3_qi_03`, `img_s3_qi03`, `img_s4_gong_01`, `img_s4_gong02`, `img_title_bjjs`, `soldier_10`, `soldier_bg`, `soldier_bg_name`, `soldier_bg0`, `soldier_bg01`, `soldier_bg02`, `soldier_bg03`, `soldier_sbtx`, `soldier_txbg_00`, `soldier_txbg_01`, `soldier_txbg_02`
+
+---
+
+## btnAdd0  `sxkjq6`
+
+ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+- Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+- Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+- Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+- Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+- Image `n13`  · xy=30,120 wh=88x24
+- Image `n1`  · xy=77,62 wh=30x32 · gear=Disp:wear[否] · rel→
+- TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=50,116 wh=26x32 · gear=Text:Part
+- Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+  - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+  - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+  - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+  - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+  - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+  - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+  - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+  - Image `n8`  · xy=21,21 wh=76x76
+  - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+  - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+  - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+  - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+  - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+  - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+  - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+  - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+  - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+  - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+  - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+  - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+  - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+  - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+  - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+  - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+  - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+  - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+  - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+  - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+  - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+  - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+  - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+  - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+  - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+  - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+  - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+  - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+  - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+  - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+  - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+  - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+  - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+  - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+  - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+  - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+  - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+  - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+  - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+  - Graph `effNode`  · xy=53,53 wh=0x0
+  - Graph `effNew`  · xy=103,15 wh=0x0
+  - Graph `graphAni`  · xy=59,59 wh=0x0
+  - Graph `effPoint`  · xy=59,59 wh=0x0
+  - Graph `effReward`  · xy=53,53 wh=0x0
+  - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+  - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+  - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+  - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+  - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+  - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+  - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+  - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+  - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+  - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+  - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+  - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+  - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+  - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+  - Group `n68`  · xy=-3,-2 wh=31x60
+  - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+  - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+  - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+  - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+  - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+  - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+  - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+  - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+  - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+  - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+  - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+  - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+  - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+  - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+  - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+  - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+  - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+  - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+  - Graph `effClaim`  · xy=52,52 wh=0x0
+  - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+  - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+  - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+  - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+  - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+  - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+  - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+  - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+  - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+  - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+  - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+  - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+  - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+- Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+- Component `comRedPint`  · xy=113,22 wh=0x0
+
+---
+
+## btnAdd01  `leeus6`
+
+ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+- Image `n14`  · xy=21,9 wh=108x106
+- Image `n10`  · xy=40,15 wh=70x70 · gear=Disp:Part[靴子]
+- Image `n11`  · xy=40,15 wh=70x70 · gear=Disp:Part[头盔]
+- Image `n12`  · xy=39,15 wh=70x70 · gear=Disp:Part[护腕]
+- Image `n6`  · xy=39,15 wh=70x70 · gear=Disp:Part[胸甲]
+- Image `n13`  · xy=30,118 wh=88x24
+- Image `n1`  · xy=77,62 wh=30x32 · gear=Disp:wear[否] · rel→
+- TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=51,76 wh=26x32 · gear=Text:Part
+- Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+  - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+  - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+  - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+  - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+  - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+  - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+  - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+  - Image `n8`  · xy=21,21 wh=76x76
+  - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+  - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+  - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+  - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+  - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+  - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+  - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+  - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+  - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+  - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+  - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+  - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+  - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+  - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+  - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+  - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+  - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+  - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+  - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+  - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+  - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+  - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+  - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+  - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+  - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+  - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+  - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+  - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+  - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+  - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+  - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+  - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+  - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+  - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+  - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+  - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+  - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+  - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+  - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+  - Graph `effNode`  · xy=53,53 wh=0x0
+  - Graph `effNew`  · xy=103,15 wh=0x0
+  - Graph `graphAni`  · xy=59,59 wh=0x0
+  - Graph `effPoint`  · xy=59,59 wh=0x0
+  - Graph `effReward`  · xy=53,53 wh=0x0
+  - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+  - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+  - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+  - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+  - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+  - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+  - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+  - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+  - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+  - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+  - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+  - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+  - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+  - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+  - Group `n68`  · xy=-3,-2 wh=31x60
+  - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+  - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+  - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+  - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+  - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+  - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+  - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+  - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+  - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+  - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+  - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+  - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+  - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+  - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+  - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+  - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+  - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+  - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+  - Graph `effClaim`  · xy=52,52 wh=0x0
+  - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+  - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+  - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+  - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+  - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+  - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+  - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+  - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+  - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+  - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+  - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+  - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+  - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+- Image `n8`  · xy=14,2 wh=120x120 · gear=Disp:select[是]
+- Component `comRedPint`  · xy=113,23 wh=0x0
+
+---
+
+## Button_tanhao  `ta5jrk`
+
+ctrl: `button`[up,down]
+- Image `btn_tishi`  · xy=18,18 wh=36x36 · gear=Color:button · rel→
+
+---
+
+## ButtonBox3  `sxkjqc`
+
+ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+- Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→
+- Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+- Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+- TextField `title`  · text=标题字 · xy=65,17 wh=64x29 · rel→
+
+---
+
+## ButtonCommon_dz  `vb1gr5`
+
+ctrl: `Button`[up,down,disable] `style`[黄,灰]
+- Image `btn_yellow_00`  · xy=0,0 wh=128x48 · gear=Disp:style[黄],Disp2:Button · rel→
+- Image `n8`  · xy=0,0 wh=128x48 · gear=Disp:style[灰],Disp2:Button · rel→
+- Image `n7`  · xy=0,0 wh=128x122 · rel→
+- Graph `effGet`  · xy=72,24 wh=1x1
+- Image `n11`  · xy=6,88 wh=118x42
+- TextField `title`  · xy=1,91 wh=128x34 · gear=Disp:Button[up,down,2,disable],Color:Button · rel→
+- Component `comRedPoint`  · xy=142,3 wh=0x0
+
+---
+
+## ButtonCommon_L  `vb1gre`
+
+ctrl: `Button`[up,down,disable]
+- Image `n9`  · xy=0,0 wh=128x128 · gear=Disp:Button[disable] · rel→
+- Image `btn_yellow_00`  · xy=0,0 wh=128x122 · rel→
+- Graph `graphEff`  · xy=112,33 wh=0x0
+- Component `comRedPoint`  · xy=115,12 wh=0x0 · rel→
+- Image `n11`  · xy=6,88 wh=118x42
+- TextField `title`  · xy=102,79 wh=96x46 · gear=Disp:Button[up,down,disable] · rel→btn_yellow_00
+
+---
+
+## ButtonKind  `hx3gl9`
+
+ctrl: `button`[up,down] `lock`[解锁,未解锁] `Kind`[一阶,二阶,三阶,四阶,五阶]
+- Image `n0`  · xy=0,0 wh=158x44 · gear=Disp:button[up] · rel→
+- Image `iconKuang`  · xy=0,0 wh=158x44 · gear=Disp:button[down] · rel→
+- extGLoader `icon`  · data=gearIcon=0,1,2,3,4-ui/soldierup/icon_jie_1.png|ui/soldierup/… · icon=bav2t8sjrlxsubinfa · xy=0,-8 wh=60x60 · gear=Icon:Kind
+- Image `iconLock`  · xy=126,15 wh=22x14 · gear=Disp:lock[未解锁]
+- TextField `title`  · text=@标题 · xy=79,22 wh=69x34 · gear=Color:button · rel→n0
+
+---
+
+## ButtonLevel  `e3uil2`
+
+ctrl: `lock`[已解锁,未解锁] `button`[up,down] `Kind`[见习,新兵,老兵,英勇,精锐,百战]
+- Image `imgChoosen`  · xy=21,20 wh=60x56 · grp=groupBtn · gear=Disp:button[down] · rel→n31
+- Image `n30`  · xy=8,9 wh=82x82 · grp=groupBtn · gear=Disp:button[up]
+- Image `n31`  · xy=8,9 wh=82x82 · grp=groupBtn · gear=Disp:button[down]
+- extGLoader `Icon`  · icon=p9jostjie3uil5 · xy=16,0 wh=66x86 · grp=groupBtn · rel→n31,n30
+- Image `imgTittleBg`  · xy=1,70 wh=96x24 · grp=groupBtn
+- TextField `txtLv`  · data=text=12555----gearText=0,1,2,3,4,5-text_12556|text_12557|tex… · text=见习 · xy=49,81 wh=24x29 · grp=groupBtn · gear=Color:button,Text:Kind
+- Image `imgLock`  · xy=37,52 wh=24x24 · grp=groupBtn · gear=Disp:lock[未解锁]
+- Group `groupBtn`  · xy=1,0 wh=96x95
+- Graph `effUp`  · xy=50,50 wh=0x0
+
+---
+
+## ButtonLink  `7j1sni`
+
+ctrl: `button`[up,down]
+- extGLoader `icon`  · icon=p9jostjilxvcnj · xy=0,0 wh=382x46
+
+---
+
+## ButtonSetroops  `pm4boq`
+
+ctrl: `button`[up,down]
+- Image `n0`  · xy=0,0 wh=70x70 · rel→
+- Image `n2`  · xy=1,42 wh=68x36
+- TextField `title`  · data=text=5033----<autogen-end>---- · xy=11,44 wh=48x32 · rel→
+
+---
+
+## ButtonSetroops1  `vb1grc`
+
+ctrl: `button`[up,down]
+- Image `n0`  · xy=0,0 wh=70x70 · rel→
+- Image `n2`  · xy=1,42 wh=68x36
+- TextField `title`  · data=text=8858----<autogen-end>---- · xy=11,44 wh=48x32 · rel→
+
+---
+
+## ButtonSoldierTab  `jd7wom`
+
+ctrl: `button`[up,down] `unlock`[已解锁,未解锁]
+- Image `btn00`  · xy=0,0 wh=220x60 · gear=Disp:button[up,2] · rel→
+- Image `btn01`  · xy=0,0 wh=220x60 · gear=Disp:button[down,3]
+- Graph `effPoint1`  · data=uiEffect=12121 · xy=110,30 wh=0x0 · gear=Disp:button[down] · rel→
+- extGLoader `icon`  · icon=p9jostjijd7won · xy=0,0 wh=220x60 · gear=Look:button
+- TextField `title`  · data=text=2965----<autogen-end>---- · xy=77,14 wh=48x32 · gear=Color:button · rel→
+- Component `comRedPoint`  · xy=212,3 wh=0x0 · rel→
+- Image `n11`  · xy=192,23 wh=22x14 · gear=Disp:unlock[未解锁]
+
+---
+
+## ComAttr  `ms31qm`
+
+ctrl: `attr`[词条1,词条2,词条3]
+- Graph `n13`  · xy=0,0 wh=288x30 · gear=Size:attr
+- TextField `txtAttrName1`  · xy=0,-3 wh=76x26 · gear=Disp:attr[词条1]
+- TextField `txtAttrName2`  · xy=0,-3 wh=130x26 · gear=Disp:attr[词条2]
+- TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=0,0 wh=262x47 · gear=Disp:attr[词条3]
+- TextField `txtAttrNum1`  · text=+5% · xy=227,-3 wh=35x26 · gear=Disp:attr[词条1] · rel→
+- TextField `txtAttrNum2`  · text=+2.6% · xy=213,-3 wh=49x26 · gear=Disp:attr[词条2] · rel→
+- ProgressBar `progress1`  · xy=0,21 wh=262x4 · gear=Disp:attr[词条1] · rel→
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+  - Image `bar`  · xy=1,1 wh=130x2
+- ProgressBar `progress2`  · xy=0,21 wh=262x4 · gear=Disp:attr[词条2] · rel→
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+  - Image `bar`  · xy=1,1 wh=130x2
+
+---
+
+## ComAttriDetail  `do5rmi`
+
+ctrl: `Attribute`[攻击,防御]
+- Image `n131`  · xy=0,1 wh=301x139 · rel→
+- Image `n135`  · xy=300,11 wh=12x16
+- TextField `label`  · data=text=12566----gearText=1-text_12567-text_12566----<autogen-e… · text=士兵攻击 · xy=11,23 wh=70x32 · gear=Text:Attribute
+- TextField `labelDetail`  · data=text=12568----gearText=0,1-text_12568|text_12569----<autogen… · text=士兵基础攻击 · xy=11,55 wh=64x29 · gear=Text:Attribute
+- TextField `txtBase`  · xy=261,41 wh=29x29
+- TextField `labelBuff`  · data=text=12570----<autogen-end>---- · xy=11,115 wh=124x29
+- TextField `txtBuff`  · xy=249,101 wh=41x29
+- TextField `labelEquip`  · data=text=12572----<autogen-end>---- · xy=11,85 wh=84x29
+- TextField `txtEquip`  · xy=248,70 wh=42x29
+
+---
+
+## ComBaseEquip  `sxkjqg`
+
+ctrl: `equipd`[无,有] `select`[否,是] `grade`[白,紫,橙] `showSelect`[不显示,显示] `NewEquip`[否,是]
+- Image `bg`  · xy=3,5 wh=476x118
+- Image `n40`  · xy=2,2 wh=382x114
+- Image `select`  · xy=0,0 wh=388x117 · gear=Disp:select[是]
+- Image `n71`  · xy=2,2 wh=80x26 · gear=Disp:equipd[有] · rel→txtEquip
+- TextField `txtEquip`  · data=text=13190----<autogen-end>---- · xy=1,1 wh=76x29 · gear=Disp:equipd[有]
+- Button `btnSelect`  · xy=387,29 wh=60x60 · gear=Disp:showSelect[显示]  · ctrl: `button`[up,down] `gray`[正常,变灰]
+  - Image `bg`  · xy=10,10 wh=40x40 · rel→n5,btnSelect
+  - Image `gou`  · xy=12,13 wh=42x30 · gear=Disp:button[down],Look:gray · rel→bg,btnSelect
+  - Graph `n5`  · xy=0,0 wh=60x60 · gear=Disp:gray[变灰]
+- Component `comItem`  · xy=-1,4 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+  - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+  - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+  - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+  - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+  - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+  - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+  - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+  - Image `n8`  · xy=21,21 wh=76x76
+  - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+  - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+  - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+  - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+  - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+  - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+  - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+  - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+  - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+  - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+  - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+  - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+  - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+  - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+  - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+  - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+  - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+  - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+  - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+  - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+  - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+  - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+  - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+  - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+  - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+  - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+  - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+  - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+  - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+  - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+  - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+  - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+  - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+  - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+  - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+  - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+  - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+  - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+  - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+  - Graph `effNode`  · xy=53,53 wh=0x0
+  - Graph `effNew`  · xy=103,15 wh=0x0
+  - Graph `graphAni`  · xy=59,59 wh=0x0
+  - Graph `effPoint`  · xy=59,59 wh=0x0
+  - Graph `effReward`  · xy=53,53 wh=0x0
+  - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+  - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+  - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+  - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+  - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+  - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+  - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+  - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+  - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+  - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+  - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+  - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+  - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+  - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+  - Group `n68`  · xy=-3,-2 wh=31x60
+  - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+  - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+  - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+  - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+  - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+  - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+  - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+  - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+  - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+  - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+  - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+  - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+  - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+  - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+  - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+  - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+  - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+  - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+  - Graph `effClaim`  · xy=52,52 wh=0x0
+  - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+  - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+  - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+  - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+  - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+  - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+  - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+  - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+  - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+  - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+  - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+  - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+  - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+- Group `groupItem`  · xy=-1,4 wh=106x106
+- Image `n72`  · xy=-7,-4 wh=42x44 · gear=Disp:NewEquip[是] · rel→
+- Graph `effNew`  · xy=32,29 wh=0x0
+- TextField `txtAttrName1`  · xy=91,5 wh=76x26 · grp=groupwhite
+- TextField `txtAttrNum1`  · text=+5% · xy=318,5 wh=35x26 · grp=groupwhite
+- ProgressBar `progress1`  · xy=91,29 wh=262x4 · grp=groupwhite
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+  - Image `bar`  · xy=1,1 wh=130x2
+- Group `groupwhite`  · xy=91,5 wh=262x28 · grp=groupEquip · gear=Disp:grade[白,紫,橙] · rel→
+- TextField `txtAttrName2`  · xy=91,33 wh=130x26 · grp=groupPurple
+- TextField `txtAttrNum2`  · text=+2.6% · xy=304,33 wh=49x26 · grp=groupPurple
+- ProgressBar `progress2`  · xy=91,57 wh=262x4 · grp=groupPurple
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+  - Image `bar`  · xy=1,1 wh=130x2
+- Group `groupPurple`  · xy=91,33 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→
+- TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=91,61 wh=262x47 · grp=groupOrange
+- Group `groupOrange`  · xy=91,61 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→
+- Group `groupEquip`  · xy=91,5 wh=262x103 · rel→
+
+---
+
+## ComBaseJewelList  `sxkjqb`
+
+ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+- Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+- TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+- TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+- TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+- TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+- Group `n49`  · xy=41,8 wh=382x35
+- List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→
+- Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+  - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+  - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+  - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+  - Graph `graphEff`  · xy=112,33 wh=0x0
+  - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+- Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+  - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+  - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+  - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+- Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+  - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+  - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+  - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+  - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+- Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+- TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+- Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+  - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+  - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+  - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+  - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+  - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+  - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+  - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+  - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+  - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+  - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+  - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+  - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+    - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+    - Image `bar`  · xy=1,1 wh=130x2
+  - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+  - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+  - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+  - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+    - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+    - Image `bar`  · xy=1,1 wh=130x2
+  - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+  - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+  - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+  - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+
+---
+
+## ComboBox3  `f3swqz`
+
+ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+- TextField `title`  · data=text=1006----<autogen-end>---- · xy=38,5 wh=48x32
+- Image `n2`  · xy=97,17 wh=16x9 · gear=Disp:button[up],Disp2:enable
+- Image `n3`  · xy=95,10 wh=20x24
+- Image `n4`  · xy=7,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+
+---
+
+## ComBuildingLock  `hx3glk`
+
+ctrl: `unlock`[未解锁,已解锁]
+- Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+- Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+- Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+- TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+- extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+- TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→
+- Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+  - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+  - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+- Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+
+---
+
+## ComEquipIcon  `lgs5mo`
+
+ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+- extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+- extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+- extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0mw · xy=18,20 wh=109x109 · gear=Icon:lv
+- Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+- Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+- extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+- TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=一 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+- Graph `effPoint`  · xy=-6,78 wh=2x0
+- Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→
+
+---
+
+## ComEquipmentForge  `ewtcqi`
+
+ctrl: `CraftCount`[一次,五次] `Proview`[否,是] `LockTips`[否,是] `level`[一级,二级,三级,四级,五级] `max`[否,是] `ItemTips`[否,是] `hide`[否,是]
+trans: `in`
+- Image `n28`  · xy=-150,-120 wh=1580x960 · rel→
+- Image `n46`  · xy=204,422 wh=530x238 · gear=Disp:hide[否] · rel→
+- Image `imgLevel`  · xy=145,594 wh=540x90 · grp=n14
+- Button `bthForge`  · data=gearText=0,1-none|none----<autogen-end>---- · title=×1 · xy=638,579 wh=128x128 · grp=n14 · gear=Text:CraftCount  · ctrl: `Button`[up,down,disable]
+  - Image `n9`  · xy=0,0 wh=128x128 · gear=Disp:Button[disable] · rel→bthForge
+  - Image `btn_yellow_00`  · xy=0,0 wh=128x122 · rel→bthForge
+  - Graph `graphEff`  · xy=112,33 wh=0x0
+  - Component `comRedPoint`  · xy=115,12 wh=0x0 · rel→bthForge
+  - Image `n11`  · xy=6,88 wh=118x42
+  - TextField `title`  · text=×1 · xy=102,79 wh=96x46 · gear=Disp:Button[up,down,disable] · rel→btn_yellow_00
+- extGLoader `n43`  · data=gearIcon=1,2,3,4-ui://p9jostjita5jrn|ui://p9jostjita5jro|ui:… · icon=p9jostjita5jrm · xy=161,597 wh=114x84 · grp=n14 · gear=Icon:level
+- TextField `txtLevel`  · data=text=7704----<autogen-end>---- · xy=274,601 wh=60x39 · grp=n14
+- ProgressBar `barLevel`  · xy=262,639 wh=369x10 · grp=n14
+  - Image `imgbgjdt`  · xy=0,0 wh=369x10 · rel→barLevel
+  - Image `bar`  · xy=1,1 wh=184x8
+- Button `n3`  · xy=321,592 wh=54x56 · grp=n14  · ctrl: `button`[up,down]
+  - Image `btn_tishi`  · xy=27,28 wh=36x36 · gear=Color:button · rel→n3
+- TextField `n35`  · text=50/100 · xy=561,609 wh=67x32 · grp=n14 · gear=Disp:level[一级,二级,三级,四级]
+- TextField `n6`  · text=打造概率： · xy=264,648 wh=64x29 · grp=n14
+- TextField `n39`  · data=text=5590----gearText=0,1-text_5590|none----<autogen-end>---… · text=100 · xy=702,671 wh=36x32 · grp=n14 · gear=Text:CraftCount
+- extGLoader `n38`  · icon=hz0pqm7nleeu1w9zorw · xy=657,666 wh=52x52 · grp=n14
+- TextField `n51`  · data=text=1547----<autogen-end>---- · xy=557,605 wh=70x32 · grp=n14 · gear=Disp:level[五级]
+- List `n30`  → item: `ui://p9jostjilqf2ql`  · xy=412,643 wh=225x40 · grp=n14
+- Button `bthSwitch`  · xy=732,555 wh=60x60 · grp=n14  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=7,7 wh=46x46 · rel→bthSwitch
+- Group `n14`  · xy=145,555 wh=647x163 · gear=Disp:hide[否] · rel→
+- Button `bth`  · xy=307,209 wh=152x150 · grp=n23  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n14`  · xy=21,9 wh=108x106
+  - Image `n10`  · xy=40,15 wh=70x70 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=40,15 wh=70x70 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=39,15 wh=70x70 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=39,15 wh=70x70 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,118 wh=88x24
+  - Image `n1`  · xy=78,62 wh=30x32 · gear=Disp:wear[否] · rel→bth
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=51,76 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=14,2 wh=120x120 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,23 wh=0x0
+- Button `n20`  · xy=615,285 wh=152x150 · grp=n23  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n14`  · xy=21,9 wh=108x106
+  - Image `n10`  · xy=40,15 wh=70x70 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=40,15 wh=70x70 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=39,15 wh=70x70 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=39,15 wh=70x70 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,118 wh=88x24
+  - Image `n1`  · xy=78,62 wh=30x32 · gear=Disp:wear[否] · rel→n20
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=靴子 · xy=51,76 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=14,2 wh=120x120 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,23 wh=0x0
+- Button `n21`  · xy=153,285 wh=152x150 · grp=n23  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n14`  · xy=21,9 wh=108x106
+  - Image `n10`  · xy=40,15 wh=70x70 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=40,15 wh=70x70 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=39,15 wh=70x70 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=39,15 wh=70x70 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,118 wh=88x24
+  - Image `n1`  · xy=78,62 wh=30x32 · gear=Disp:wear[否] · rel→n21
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=护腕 · xy=51,76 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=14,2 wh=120x120 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,23 wh=0x0
+- Button `n22`  · xy=461,209 wh=152x150 · grp=n23  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n14`  · xy=21,9 wh=108x106
+  - Image `n10`  · xy=40,15 wh=70x70 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=40,15 wh=70x70 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=39,15 wh=70x70 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=39,15 wh=70x70 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,118 wh=88x24
+  - Image `n1`  · xy=78,62 wh=30x32 · gear=Disp:wear[否] · rel→n22
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=胸甲 · xy=51,76 wh=0x26 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=14,2 wh=120x120 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,23 wh=0x0
+- Group `n23`  · xy=153,209 wh=614x226 · rel→
+- Label `Title`  · title=兵装打造 · xy=0,0 wh=1280x54 · rel→  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=兵装打造 · xy=122,6 wh=116x39 · grp=leftPanel
+  - Button `btnWenhao`  · xy=262,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- Component `n26`  · xy=837,87 wh=526x650 · rel→  · ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+  - Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+  - TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+  - TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+  - TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+  - TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+  - Group `n49`  · xy=41,8 wh=382x35
+  - List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→n26
+  - Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+    - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+    - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+    - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+    - Graph `graphEff`  · xy=112,33 wh=0x0
+    - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+  - Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+    - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+    - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+    - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+  - Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+    - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+    - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+    - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+    - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+  - Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+  - TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+  - Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+    - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+    - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+    - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+    - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+      - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+      - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+      - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+      - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+      - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+      - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+      - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+      - Image `n8`  · xy=21,21 wh=76x76
+      - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+      - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+      - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+      - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+      - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+      - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+      - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+      - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+      - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+      - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+      - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+      - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+      - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+      - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+      - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+      - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+      - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+      - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+      - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+      - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+      - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+      - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+      - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+      - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+      - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+      - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+      - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+      - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+      - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+      - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+      - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+      - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+      - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+      - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+      - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+      - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+      - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+      - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+      - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+      - Graph `effNode`  · xy=53,53 wh=0x0
+      - Graph `effNew`  · xy=103,15 wh=0x0
+      - Graph `graphAni`  · xy=59,59 wh=0x0
+      - Graph `effPoint`  · xy=59,59 wh=0x0
+      - Graph `effReward`  · xy=53,53 wh=0x0
+      - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+      - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+      - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+      - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+      - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+      - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+      - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+      - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+      - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+      - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+      - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+      - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+      - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+      - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+      - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+      - Group `n68`  · xy=-3,-2 wh=31x60
+      - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+      - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+      - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+      - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+      - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+      - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+      - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+      - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+      - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+      - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+      - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+      - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+      - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+      - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+      - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+      - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+      - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+      - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+      - Graph `effClaim`  · xy=52,52 wh=0x0
+      - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+      - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+      - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+      - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+      - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+      - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+      - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+      - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+      - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+      - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+      - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+      - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+      - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+    - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+    - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+    - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+    - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+    - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+    - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+    - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+    - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+    - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+    - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+    - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+    - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+    - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+    - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+- Button `n41`  · data=title=1255----<autogen-end>---- · title=筛选 · xy=1129,66 wh=130x34 · rel→  · ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+  - Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→n41
+  - Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+  - Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+  - TextField `title`  · text=筛选 · xy=65,17 wh=24x29 · rel→n41
+- Image `n42`  · xy=307,151 wh=304x32 · grp=n44
+- TextField `n4`  · text=打造： · xy=410,151 wh=70x32 · grp=n44 · rel→n5
+- TextField `n5`  · text=虎豹骑-胸甲 · xy=473,151 wh=37x32 · grp=n44
+- Group `n44`  · xy=307,151 wh=304x32 · rel→
+- Button `bthSplit`  · data=title=8858----<autogen-end>---- · title=分解 · xy=33,614 wh=70x70 · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→bthSplit
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=8858----<autogen-end>---- · text=分解 · xy=11,44 wh=48x32 · rel→bthSplit
+- Button `n50`  · xy=1059,-3 wh=56x56 · rel→  · ctrl: `button`[up,down]
+  - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→n50
+- Graph `click2`  · xy=0,0 wh=1280x720 · gear=Disp:LockTips[是] · rel→
+- Graph `click`  · xy=0,0 wh=1280x720 · gear=Disp:Proview[是],Disp2:ItemTips · rel→
+- Component `copTips`  · xy=616,65 wh=509x317 · gear=Disp:LockTips[是] · rel→imgBg,
+  - Image `imgBg`  · xy=0,0 wh=510x333
+  - Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+  - TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+  - Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+  - Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+  - Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+  - Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+  - Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+  - Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+  - Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+  - TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+  - Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+  - Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+  - TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+  - Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+  - List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+  - Group `groupFilter`  · xy=1,98 wh=510x218
+  - Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+  - TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+  - Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+  - Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+  - TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+  - Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+  - Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+  - Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+  - Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+  - Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+  - Group `groupSort`  · xy=1,4 wh=508x83
+  - Image `imgArrow`  · xy=70,-6 wh=12x16
+- Component `n31`  · xy=161,317 wh=402x289 · gear=Disp:Proview[是] · rel→
+  - Image `n0`  · xy=0,0 wh=402x356
+  - Image `n54`  · xy=10,11 wh=380x269
+  - TextField `txtName1`  · text=打造等级 · xy=34,12 wh=84x29
+  - TextField `txtName2`  · text=打造概率 · xy=221,12 wh=44x29
+  - List `listRate`  → item: `ui://p9jostjilqf2qk`  · xy=10,43 wh=380x234
+- Image `n49`  · xy=693,43 wh=385x97 · grp=n48
+- TextField `n47`  · text=锻铸工料通过日常行为获取，可用于在兵营界面打造士兵装备 · xy=709,56 wh=356x73 · grp=n48
+- Group `n48`  · xy=693,43 wh=385x97 · gear=Disp:ItemTips[是] · rel→
+- Graph `effect`  · xy=462,463 wh=0x0 · rel→
+- Graph `n53`  · xy=0,0 wh=1280x720 · gear=Disp:hide[是] · rel→
+
+---
+
+## ComEquipQuest  `do5rmn`
+
+ctrl: `type`[士兵等级,铜币,生铁] `adequate`[充足,不充足]
+- Graph `n76`  · xy=38,0 wh=340x36
+- Image `bgIcon`  · xy=0,0 wh=36x36
+- extGLoader `Icon`  · data=gearIcon=0,2,3-ui://p9jostjisuzdnp|ui://hz0pqm7ncrib4n|ui://… · icon=p9jostjisuzdnp · xy=251,4 wh=28x28 · gear=Disp:type[铜币,生铁],Icon:type · rel→txtNum
+- TextField `txtAttri`  · data=text=12541----gearText=0,2,3-text_12542|text_2849|text_12541… · text=兵种等级 · xy=46,3 wh=84x29 · gear=Text:type
+- TextField `txtNum`  · text=999 · xy=313,3 wh=34x29 · gear=Color:adequate · rel→txtNum1
+- TextField `txtNum1`  · data=text=3221----<autogen-end>---- · xy=326,3 wh=12x29 · rel→txtNum2
+- TextField `txtNum2`  · text=9999 · xy=370,3 wh=44x29
+- Image `n80`  · xy=3,2 wh=30x30 · gear=Disp:type[铜币]
+- Image `n81`  · xy=3,3 wh=30x30 · gear=Disp:type[生铁]
+- Image `n82`  · xy=0,0 wh=36x36 · gear=Disp:type[士兵等级]
+
+---
+
+## ComEquipSkill  `sxkjq9`
+
+ctrl: `SkillType`[数值技能,机制技能] `Unlock`[否,是]
+- Image `bgDes`  · xy=0,0 wh=382x124
+- Image `bgTitle`  · xy=0,-1 wh=382x125
+- TextField `txtType`  · data=gearText=0-none----<autogen-end>---- · text=专属技能 · xy=10,3 wh=92x32 · gear=Text:SkillType
+- List `n6`  → item: `ui://p9jostjiwfmnry`  · xy=82,40 wh=292x79 · gear=Look:Unlock
+- TextField `n7`  · text=装配1/4件橙装激活 · xy=186,3 wh=142x32 · gear=Disp:Unlock[否]
+- Component `n8`  · xy=3,42 wh=128x126 · gear=Look:Unlock  · ctrl: `type`[主动技能,被动技能] `frame`[隐藏,红,黄,蓝]
+  - Image `n28`  · xy=22,21 wh=84x84 · gear=Disp:type[被动技能]
+  - extGLoader `icon`  · data=gearIcon=0,1-ui://gj0bpf4sh03seh|ui://gj0bpf4sh03seh----<aut… · icon=8j9fnm87oqpfvb3q9j · xy=64,63 wh=128x126 · gear=Size:type,Icon:type
+  - Image `n29`  · xy=0,0 wh=128x126 · gear=Disp:frame[红],Disp2:type
+  - Image `n30`  · xy=0,0 wh=128x126 · gear=Disp:frame[黄],Disp2:type
+  - Image `n31`  · xy=0,0 wh=128x126 · gear=Disp:frame[蓝],Disp2:type
+- TextField `n9`  · data=text=3643----<autogen-end>---- · xy=289,2 wh=70x32 · gear=Disp:Unlock[是]
+
+---
+
+## ComJewelSort  `sxkjqh`
+
+- Image `imgBg`  · xy=0,0 wh=510x333
+- Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+- TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+- Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+  - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+  - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+- Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+- Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+- Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+- Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+- Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+- Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+- TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+- Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+- Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+- TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+- Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+- List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+- Group `groupFilter`  · xy=1,98 wh=510x218
+- Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+- TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+- Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+  - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+  - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+- Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+- TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+- Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+- Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+- Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+- Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+  - Image `bg`  · xy=24,19 wh=40x40
+  - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+  - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+- Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+- Group `groupSort`  · xy=1,4 wh=508x83
+- Image `imgArrow`  · xy=70,-6 wh=12x16
+
+---
+
+## ComJinBiCost  `hx3glj`
+
+ctrl: `color`[资源充足,资源不足]
+- TextField `txtResHave`  · text=900000 · xy=203,3 wh=66x29 · gear=Color:color · rel→fuhao
+- TextField `fuhao`  · data=text=3221----<autogen-end>---- · xy=269,3 wh=13x29 · rel→txtResNeed
+- TextField `txtResNeed`  · text=999999 · xy=282,3 wh=64x29
+- extGLoader `Icon`  · icon=hz0pqm7ncrib4g · xy=11,4 wh=28x27
+- TextField `txtaName`  · data=text=12541----<autogen-end>---- · xy=54,3 wh=44x29
+
+---
+
+## Component_item_cost  `do5rmj`
+
+ctrl: `color`[资源充足,资源不足] `Soldier`[盾兵,弓兵,枪兵,骑兵]
+- TextField `n37`  · text=90000 · xy=205,3 wh=55x29 · gear=Color:color · rel→n56
+- TextField `n56`  · data=text=3221----<autogen-end>---- · xy=259,4 wh=12x29 · rel→n57
+- TextField `n57`  · text=999999 · xy=271,3 wh=64x29
+- TextField `txtaName`  · data=text=12562----gearText=0,1,2,3-text_12562|text_12562|text_12… · text=兵教令 · xy=54,3 wh=44x29 · gear=Text:Soldier
+- extGLoader `n60`  · icon=p9jostjiyczrnq · xy=1,0 wh=36x36
+- Button `n61`  · xy=336,-4 wh=45x45  · ctrl: `button`[up,down,over,selectedOver]
+  - Image `n0`  · xy=6,6 wh=33x33 · rel→n61
+  - Component `comRedPoint`  · xy=34,11 wh=0x0 · rel→n61
+
+---
+
+## Component_kuang_cost  `ihs7ls`
+
+ctrl: `color`[资源充足,资源不足]
+- Image `n30`  · xy=0,0 wh=40x40
+- TextField `n37`  · text=90000 · xy=241,3 wh=55x29 · gear=Color:color · rel→n56
+- TextField `n56`  · data=text=3221----<autogen-end>---- · xy=295,4 wh=13x29 · rel→n57
+- TextField `n57`  · text=999999 · xy=308,3 wh=64x29
+- TextField `txtaName`  · data=text=2849----<autogen-end>---- · xy=54,3 wh=44x29
+
+---
+
+## Component1  `lqf2ql`
+
+ctrl: `Rarity`[白色,紫色,橙色]
+- Graph `jewelGrade1`  · xy=7,9 wh=21x21 · gear=Color:Rarity
+- TextField `txtNum1`  · text=50% · xy=33,4 wh=38x29 · gear=Color:Rarity
+
+---
+
+## ComRate  `lqf2qk`
+
+ctrl: `Selected`[否,是]
+- Image `n11`  · xy=0,0 wh=380x46 · gear=Disp:Selected[是]
+- TextField `txtLv1`  · data=text=12576----<autogen-end>---- · xy=39,8 wh=44x29
+- TextField `n1`  · text=打造概率： · xy=113,8 wh=76x34 · grp=groudOdd1
+- List `n10`  → item: `ui://p9jostjilqf2ql`  · xy=139,4 wh=241x37 · grp=groudOdd1
+- Group `groudOdd1`  · xy=113,4 wh=267x38
+- Image `n12`  · xy=0,0 wh=50x26 · grp=n14
+- TextField `n13`  · data=text=7636----<autogen-end>---- · xy=-1,-2 wh=44x29 · grp=n14
+- Group `n14`  · xy=-1,-2 wh=51x29 · gear=Disp:Selected[是]
+- Image `n15`  · xy=10,44 wh=360x2
+
+---
+
+## ComRatePreview  `ms31qn`
+
+- Image `n0`  · xy=0,0 wh=402x356
+- Image `n54`  · xy=10,11 wh=380x269
+- TextField `txtName1`  · text=打造等级 · xy=34,12 wh=84x29
+- TextField `txtName2`  · text=打造概率 · xy=221,12 wh=44x29
+- List `listRate`  → item: `ui://p9jostjilqf2qk`  · xy=10,43 wh=380x234
+
+---
+
+## ComSoldierAttri  `hx3gle`
+
+ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+- Graph `n76`  · xy=32,0 wh=158x32
+- Image `bgIcon`  · xy=0,0 wh=36x36
+- extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+- TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+- RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+- RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+- Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+- RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+- RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+- Group `groupNum`  · xy=104,1 wh=80x31
+- extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+- TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+- Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+
+---
+
+## ComSoldierDetail  `l1mdo8`
+
+- Image `n1`  · xy=0,0 wh=382x110
+- Image `n0`  · xy=8,11 wh=70x24
+- TextField `txtRestraint`  · data=text=8446----<autogen-end>---- · xy=22,8 wh=44x29
+- TextField `n3`  · data=text=12561----<autogen-end>---- · xy=79,8 wh=84x29
+- TextField `n4`  · data=text=12573----<autogen-end>---- · xy=9,43 wh=359x29
+
+---
+
+## ComSoldierLvUp  `wfjnov`
+
+ctrl: `SoldierKind`[盾,弓,骑,铁甲兵,大戟士,无当飞军,控弦士,象骑兵,白马义从,巨盾兵,飞鸢射手,虎豹骑,巨弩师]
+- Image `n2`  · xy=56,52 wh=237x238
+- extGLoader `n1`  · data=gearIcon=0,1,2,3,8,7,6,11,12,13,14,20-ui://p9jostjithplpf|ui… · icon=p9jostjithplpf · xy=0,0 wh=350x350 · gear=Icon:SoldierKind
+- Image `n3`  · xy=175,273 wh=187x60 · rel→n0
+- TextField `n0`  · data=text=10774----<autogen-end>---- · xy=175,271 wh=141x32
+
+---
+
+## ComSoldierTypeIcon  `5c5fos`
+
+ctrl: `type`[盾,弓,骑] `NowSoldier`[否,是]
+- extGLoader `iconDun`  · data=gearIcon=1-ui://hz0pqm7nhdillm8a19----<autogen-end>---- · icon=hz0pqm7nhdillm8a15 · xy=0,0 wh=26x26 · gear=Disp:type[盾],Icon:NowSoldier
+- extGLoader `iconQi`  · data=gearIcon=1-ui://hz0pqm7nhdillm8a1c----<autogen-end>---- · icon=hz0pqm7nhdillm8a18 · xy=0,0 wh=26x26 · gear=Disp:type[骑],Icon:NowSoldier
+- extGLoader `iconGong`  · data=gearIcon=0,1-ui://hz0pqm7nhdillm8a16|ui://hz0pqm7nhdillm8a1a… · icon=hz0pqm7nhdillm8a16 · xy=0,0 wh=26x26 · gear=Disp:type[弓],Icon:NowSoldier
+
+---
+
+## ComSpSkill  `wfjnot`
+
+ctrl: `SkillType`[数值技能,机制技能]
+- Image `bgDes`  · xy=0,0 wh=382x131
+- Image `bgTitle`  · xy=0,0 wh=382x188
+- TextField `txtType`  · data=text=5943----gearText=0,1-text_5943|text_11588----<autogen-e… · text=兵种专精 · xy=10,3 wh=70x32 · gear=Text:SkillType
+- List `n6`  → item: `ui://p9jostjiaxhppq`  · xy=17,39 wh=356x83
+
+---
+
+## ComSpSoldierCity  `oc54o4`
+
+- Image `n131`  · xy=0,0 wh=450x225 · rel→n152
+- Image `n135`  · xy=450,189 wh=12x16 · rel→
+- Graph `n152`  · xy=5,37 wh=440x181 · rel→listCity
+- TextField `labeltitle1`  · data=text=2115----<autogen-end>---- · xy=43,21 wh=44x29
+- TextField `labeltitle2`  · data=text=1360----<autogen-end>---- · xy=118,21 wh=44x29
+- TextField `labeltitle3`  · data=text=3596----<autogen-end>---- · xy=235,21 wh=44x29
+- TextField `labeltitle4`  · data=text=8016----<autogen-end>---- · xy=379,21 wh=124x29
+- List `listCity`  → item: `ui://p9jostjioc54o5`  · xy=10,40 wh=430x175 · rel→
+
+---
+
+## ComSpSoldierCityItem  `oc54o5`
+
+ctrl: `State`[未占领,已占领]
+- TextField `txtName`  · data=text=12547----<autogen-end>---- · xy=33,20 wh=64x29
+- TextField `txtLevel`  · data=text=3801----<autogen-end>---- · xy=108,20 wh=22x29
+- RichTextField `txtLocation`  · text=司隶(9999,9999) · xy=225,20 wh=125x29
+- TextField `txtState`  · data=text=8017----gearText=0-text_8017-text_6737----<autogen-end>… · text=未占领 · xy=370,20 wh=64x29 · gear=Color:State,Text:State
+- Graph `n152`  · xy=0,37 wh=430x1
+
+---
+
+## ComTalentDetail  `hbauo3`
+
+- Image `n131`  · xy=0,1 wh=301x139
+- Image `n135`  · xy=300,11 wh=12x16
+- TextField `txtTalentName`  · data=text=12574----<autogen-end>---- · xy=11,23 wh=48x32
+- TextField `txtTalentDes`  · data=text=12575----<autogen-end>---- · xy=11,40 wh=282x29
+
+---
+
+## ComTalentIcon  `hbaunw`
+
+- extGLoader `icon`  · icon=p9jostjihbauo0 · xy=0,0 wh=72x72
+
+---
+
+## ComText  `axhppq`
+
+- RichTextField `txtDes`  · text=描述描述描述描述描述描述描述描述描述描述描述描述描述描述描述… · xy=0,0 wh=345x24
+
+---
+
+## ComText2  `wfmnry`
+
+- RichTextField `txtDes`  · text=描述描述描述描述描述描述描述描述描述描述描述描述描述描述描述… · xy=0,0 wh=294x24
+
+---
+
+## ComTopJewel  `sxkjqe`
+
+ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+- Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+- Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+- Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+- Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+  - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+  - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+  - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+  - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+  - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+  - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+  - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+  - Image `n8`  · xy=21,21 wh=76x76
+  - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+  - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+  - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+  - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+  - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+  - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+  - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+  - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+  - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+  - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+  - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+  - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+  - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+  - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+  - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+  - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+  - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+  - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+  - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+  - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+  - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+  - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+  - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+  - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+  - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+  - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+  - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+  - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+  - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+  - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+  - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+  - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+  - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+  - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+  - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+  - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+  - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+  - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+  - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+  - Graph `effNode`  · xy=53,53 wh=0x0
+  - Graph `effNew`  · xy=103,15 wh=0x0
+  - Graph `graphAni`  · xy=59,59 wh=0x0
+  - Graph `effPoint`  · xy=59,59 wh=0x0
+  - Graph `effReward`  · xy=53,53 wh=0x0
+  - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+  - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+  - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+  - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+  - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+  - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+  - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+  - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+  - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+  - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+  - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+  - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+  - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+  - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+  - Group `n68`  · xy=-3,-2 wh=31x60
+  - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+  - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+  - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+  - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+  - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+  - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+  - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+  - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+  - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+  - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+  - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+  - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+  - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+  - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+  - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+  - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+  - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+  - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+  - Graph `effClaim`  · xy=52,52 wh=0x0
+  - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+  - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+  - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+  - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+  - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+  - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+  - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+  - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+  - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+  - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+  - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+  - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+  - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+  - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+- Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+- TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+- TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+- Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+- TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+- Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+- TextField `txtAttrName1`  · xy=91,0 wh=76x25 · grp=groupwhite
+- TextField `txtAttrNum1`  · text=+5% · xy=318,0 wh=35x26 · grp=groupwhite
+- ProgressBar `progress1`  · xy=91,24 wh=262x4 · grp=groupwhite
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+  - Image `bar`  · xy=1,1 wh=130x2
+- Group `groupwhite`  · xy=91,0 wh=262x28 · grp=groupEquip · rel→
+- TextField `txtAttrName2`  · xy=91,28 wh=130x25 · grp=groupPurple
+- TextField `txtAttrNum2`  · text=+2.6% · xy=304,28 wh=49x26 · grp=groupPurple
+- ProgressBar `progress2`  · xy=91,52 wh=262x4 · grp=groupPurple
+  - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+  - Image `bar`  · xy=1,1 wh=130x2
+- Group `groupPurple`  · xy=91,28 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→
+- TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=91,56 wh=262x47 · grp=groupOrange
+- Group `groupOrange`  · xy=91,56 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→
+- Group `groupEquip`  · xy=91,0 wh=262x103 · gear=Disp:IsSocketed[有] · rel→
+
+---
+
+## en/Main  `o5w4rz`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `Category`[普通兵种,特殊兵种] `FullLv`[未满级,已满级] `LevelUnlock`[已解锁等阶,未解锁等阶,已失效] `EquipSkill`[否,是] `wear`[否,是] `LockTips`[否,是] `Change`[否,是]
+trans: `t0` `in` `t3`
+- Image `imgBg`  · xy=-170,-120 wh=1620x960 · rel→
+- Image `n116`  · xy=65,-120 wh=1620x960 · rel→
+- Label `Title`  · data=title=5695----gearText=2,3,0-text_5696|text_5697|text_5698-t… · title=盾兵营 · xy=0,0 wh=1280x54 · gear=Text:Soldier · rel→  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=盾兵营 · xy=122,6 wh=88x39 · grp=leftPanel
+  - Button `btnWenhao`  · xy=234,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- Graph `LvUpReturn`  · xy=19,6 wh=167x41
+- extGLoader `imgSoldier`  · xy=589,392 wh=778x722 · gear=XY:wear,Size:wear · rel→
+- Graph `eff`  · xy=640,720 wh=0x0
+- Image `n153`  · xy=30,100 wh=222x36 · grp=n152
+- TextField `n150`  · xy=33,101 wh=114x32 · grp=n152
+- TextField `n151`  · data=text=7708----<autogen-end>---- · xy=162,101 wh=48x32 · grp=n152
+- Group `n152`  · xy=30,100 wh=222x36 · gear=Disp:Change[否] · rel→
+- Image `n198`  · xy=29,100 wh=222x36 · grp=n201
+- ComboBox `n204`  · title=骑兵营 · xy=127,96 wh=138x42 · grp=n201  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - TextField `title`  · data=text=1006----<autogen-end>---- · text=骑兵营 · xy=16,5 wh=70x32
+  - Image `n2`  · xy=97,17 wh=16x9 · gear=Disp:button[up],Disp2:enable
+  - Image `n3`  · xy=95,10 wh=20x24
+  - Image `n4`  · xy=7,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- TextField `n207`  · text=兵阶： · xy=32,102 wh=70x32 · grp=n201
+- TextField `n200`  · data=text=7708----<autogen-end>---- · xy=95,101 wh=48x32 · grp=n201
+- Group `n201`  · xy=29,96 wh=236x42 · gear=Disp:Change[是] · rel→
+- List `listSoldier`  → item: `ui://p9jostjijd7wom`  · xy=29,144 wh=223x374 · rel→
+- Button `btnSetTroops`  · title=编队 · xy=33,614 wh=70x70 · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→btnSetTroops
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=5033----<autogen-end>---- · text=编队 · xy=11,44 wh=48x32 · rel→btnSetTroops
+- Component `BuildingUnlock2`  · xy=877,607 wh=382x102 · grp=groupRight · gear=Disp:LevelUnlock[未解锁等阶],Disp2:EquipSkill  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock2
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Image `bgTitle`  · xy=877,62 wh=382x47 · grp=Present
+- TextField `txtSoldierName`  · data=text=2966----<autogen-end>---- · xy=931,86 wh=51x34 · grp=Present
+- Image `bgIcon`  · xy=878,62 wh=48x48 · grp=Present
+- extGLoader `Icon`  · data=gearIcon=1,2,3,0-ui://hz0pqm7nyzn31w9zogh|ui://hz0pqm7nyzn31… · icon=hz0pqm7nyzn31w9zogh · xy=902,86 wh=40x40 · grp=Present · gear=Icon:Soldier
+- Group `Present`  · xy=877,62 wh=382x48 · grp=groupRight
+- ComboBox `boxLevel`  · data=title=7704----title=7705----title=7706----title=7707----titl… · xy=1090,65 wh=166x42 · grp=groupRight  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - Image `n0`  · xy=0,1 wh=166x40 · rel→boxLevel
+  - TextField `title`  · data=text=1006----<autogen-end>---- · xy=4,5 wh=124x32 · rel→n0
+  - Image `n2`  · xy=129,17 wh=16x9 · gear=Disp:button[up],Disp2:enable · rel→n0
+  - Image `n3`  · xy=129,17 wh=16x9 · gear=Disp:button[down],Disp2:enable · rel→n0
+  - Image `n4`  · xy=16,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- Component `txtDes`  · xy=883,114 wh=368x113 · grp=groupRight
+  - TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=367x218
+- Component `comAtk`  · xy=877,231 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+- Component `comDef`  · xy=1069,231 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=防御 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comHp`  · xy=877,266 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zoge · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=生命 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comSpeed`  · xy=1069,266 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogf · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=移速 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comBuildAtk`  · xy=877,301 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogc · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻城值 · xy=36,2 wh=64x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=100,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=103,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=100,2 wh=30x29 · rel→txtAttri
+- Component `comAtkDis`  · xy=1069,301 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nfhwu1w9zohz · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=射程 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Group `Attribute`  · xy=877,231 wh=382x102 · grp=groupRight
+- Component `Skill1`  · xy=877,339 wh=382x130 · grp=groupRight · gear=Disp:Category[特殊兵种]  · ctrl: `SkillType`[数值技能,机制技能]
+  - Image `bgDes`  · xy=0,0 wh=382x131
+  - Image `bgTitle`  · xy=0,0 wh=382x188
+  - TextField `txtType`  · data=text=5943----gearText=0,1-text_5943|text_11588----<autogen-e… · text=兵种专精 · xy=10,3 wh=70x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiaxhppq`  · xy=17,39 wh=356x83
+- Component `EquipSkill`  · xy=877,476 wh=382x124 · grp=groupRight · gear=Disp:EquipSkill[是]  · ctrl: `SkillType`[数值技能,机制技能] `Unlock`[否,是]
+  - Image `bgDes`  · xy=0,0 wh=382x124
+  - Image `bgTitle`  · xy=0,-1 wh=382x125
+  - TextField `txtType`  · data=gearText=0-none----<autogen-end>---- · text=专属技能 · xy=10,3 wh=92x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiwfmnry`  · xy=82,40 wh=292x79 · gear=Look:Unlock
+  - TextField `n7`  · text=装配1/4件橙装激活 · xy=186,3 wh=142x32 · gear=Disp:Unlock[否]
+  - Component `n8`  · xy=3,42 wh=128x126 · gear=Look:Unlock  · ctrl: `type`[主动技能,被动技能] `frame`[隐藏,红,黄,蓝]
+    - Image `n28`  · xy=22,21 wh=84x84 · gear=Disp:type[被动技能]
+    - extGLoader `icon`  · data=gearIcon=0,1-ui://gj0bpf4sh03seh|ui://gj0bpf4sh03seh----<aut… · icon=8j9fnm87oqpfvb3q9j · xy=64,63 wh=128x126 · gear=Size:type,Icon:type
+    - Image `n29`  · xy=0,0 wh=128x126 · gear=Disp:frame[红],Disp2:type
+    - Image `n30`  · xy=0,0 wh=128x126 · gear=Disp:frame[黄],Disp2:type
+    - Image `n31`  · xy=0,0 wh=128x126 · gear=Disp:frame[蓝],Disp2:type
+  - TextField `n9`  · data=text=3643----<autogen-end>---- · xy=289,2 wh=70x32 · gear=Disp:Unlock[是]
+- Component `BuildingUnlock`  · xy=877,508 wh=382x102 · grp=groupRight · gear=Disp:LevelUnlock[未解锁等阶],Disp2:EquipSkill  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Image `n155`  · xy=877,610 wh=382x46 · grp=n146
+- TextField `n144`  · data=text=9056----gearText=12-text_6575-text_9056----<autogen-end… · text=已解锁 · xy=922,618 wh=70x32 · grp=n146 · gear=Color:LevelUnlock,Text:LevelUnlock
+- TextField `n145`  · data=text=12545----gearText=12-text_12546-text_12545----<autogen-… · text=可前往编队界面设置 · xy=1017,618 wh=180x32 · grp=n146 · gear=Disp:LevelUnlock[],Text:LevelUnlock · rel→n144
+- Group `n146`  · xy=877,610 wh=382x46 · grp=groupRight · gear=Disp:LevelUnlock[已解锁等阶,已失效]
+- Group `groupRight`  · xy=877,62 wh=382x647 · gear=Disp2:wear · rel→
+- Graph `AtkDetail`  · xy=793,231 wh=357x34 · rel→comAtk
+- Graph `DefDetail`  · xy=985,233 wh=357x34 · rel→comDef
+- Graph `guide1`  · xy=876,255 wh=381x122 · rel→
+- Graph `locationGuide1`  · xy=532,240 wh=0x0 · rel→guide1
+- Graph `locationGuide2`  · xy=495,558 wh=0x0
+- Graph `locationGuide3`  · xy=534,333 wh=0x0
+- Graph `locationGuide4`  · xy=534,236 wh=0x0
+- Graph `n197`  · xy=253,117 wh=629x334 · grp=n162 · gear=Size:wear
+- Button `bth`  · xy=251,108 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→bth
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n165`  · xy=718,295 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n165
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=靴子 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n166`  · xy=253,295 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n166
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=护腕 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n167`  · xy=718,108 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n167
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=胸甲 · xy=50,116 wh=0x26 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Group `n162`  · xy=251,108 wh=631x343 · gear=Disp:EquipSkill[是] · rel→
+- Button `bthGoForge`  · title=打造装备 · xy=483,587 wh=128x128 · gear=Disp:wear[是] · rel→  · ctrl: `Button`[up,down,disable] `style`[黄,灰]
+  - Image `btn_yellow_00`  · xy=0,0 wh=128x48 · gear=Disp:style[黄],Disp2:Button · rel→bthGoForge
+  - Image `n8`  · xy=0,0 wh=128x48 · gear=Disp:style[灰],Disp2:Button · rel→bthGoForge
+  - Image `n7`  · xy=0,0 wh=128x122 · rel→bthGoForge
+  - Graph `effGet`  · xy=72,24 wh=1x1
+  - Image `n11`  · xy=6,88 wh=118x42
+  - TextField `title`  · text=打造装备 · xy=1,91 wh=128x34 · gear=Disp:Button[up,down,2,disable],Color:Button · rel→bthGoForge
+  - Component `comRedPoint`  · xy=142,3 wh=0x0
+- Graph `click`  · xy=4,5 wh=1321x713 · gear=Disp:LockTips[是]
+- Button `btnFilter`  · data=title=1255----<autogen-end>---- · title=筛选 · xy=1129,66 wh=130x34 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+  - Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→btnFilter
+  - Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+  - Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+  - TextField `title`  · text=筛选 · xy=65,17 wh=26x32 · rel→btnFilter
+- Component `n195`  · xy=837,87 wh=526x650 · gear=Disp:wear[是] · rel→  · ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+  - Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+  - TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+  - TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+  - TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+  - TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+  - Group `n49`  · xy=41,8 wh=382x35
+  - List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→n195
+  - Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+    - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+    - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+    - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+    - Graph `graphEff`  · xy=112,33 wh=0x0
+    - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+  - Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+    - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+    - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+    - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+  - Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+    - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+    - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+    - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+    - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+  - Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+  - TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+  - Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+    - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+    - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+    - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+    - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+      - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+      - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+      - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+      - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+      - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+      - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+      - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+      - Image `n8`  · xy=21,21 wh=76x76
+      - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+      - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+      - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+      - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+      - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+      - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+      - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+      - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+      - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+      - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+      - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+      - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+      - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+      - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+      - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+      - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+      - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+      - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+      - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+      - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+      - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+      - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+      - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+      - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+      - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+      - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+      - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+      - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+      - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+      - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+      - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+      - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+      - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+      - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+      - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+      - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+      - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+      - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+      - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+      - Graph `effNode`  · xy=53,53 wh=0x0
+      - Graph `effNew`  · xy=103,15 wh=0x0
+      - Graph `graphAni`  · xy=59,59 wh=0x0
+      - Graph `effPoint`  · xy=59,59 wh=0x0
+      - Graph `effReward`  · xy=53,53 wh=0x0
+      - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+      - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+      - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+      - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+      - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+      - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+      - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+      - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+      - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+      - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+      - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+      - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+      - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+      - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+      - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+      - Group `n68`  · xy=-3,-2 wh=31x60
+      - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+      - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+      - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+      - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+      - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+      - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+      - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+      - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+      - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+      - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+      - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+      - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+      - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+      - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+      - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+      - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+      - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+      - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+      - Graph `effClaim`  · xy=52,52 wh=0x0
+      - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+      - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+      - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+      - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+      - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+      - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+      - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+      - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+      - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+      - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+      - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+      - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+      - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+    - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+    - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+    - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+    - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+    - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+    - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+    - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+    - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+    - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+    - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+    - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+    - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+    - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+    - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+- Component `copTips`  · xy=617,65 wh=509x317 · gear=Disp:LockTips[是] · rel→imgBg,
+  - Image `imgBg`  · xy=0,0 wh=510x333
+  - Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+  - TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+  - Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+  - Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+  - Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+  - Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+  - Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+  - Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+  - Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+  - TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+  - Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+  - Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+  - TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+  - Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+  - List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+  - Group `groupFilter`  · xy=1,98 wh=510x218
+  - Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+  - TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+  - Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+  - Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+  - TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+  - Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+  - Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+  - Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+  - Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+  - Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+  - Group `groupSort`  · xy=1,4 wh=508x83
+  - Image `imgArrow`  · xy=70,-6 wh=12x16
+- Button `bthSplit`  · title=分解 · xy=112,614 wh=70x70 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→bthSplit
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=8858----<autogen-end>---- · text=分解 · xy=11,44 wh=48x32 · rel→bthSplit
+
+---
+
+## EquipList  `lgs5mp`
+
+- Graph `line1`  · xy=100,154 wh=3x120
+- Graph `line2`  · xy=295,148 wh=3x120
+- Graph `line3`  · xy=369,160 wh=3x120
+- Graph `line4`  · xy=559,160 wh=3x120
+- Component `n0`  · xy=7,55 wh=140x140  · ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+  - extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+  - extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+  - extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0mw · xy=18,20 wh=109x109 · gear=Icon:lv
+  - Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+  - Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+  - extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+  - TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=一 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+  - Graph `effPoint`  · xy=-6,78 wh=2x0
+  - Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→n0
+- Component `n1`  · xy=120,205 wh=140x140  · ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+  - extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+  - extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+  - extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0mx · xy=18,20 wh=109x109 · gear=Icon:lv
+  - Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+  - Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+  - extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+  - TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=二 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+  - Graph `effPoint`  · xy=-6,78 wh=2x0
+  - Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→n1
+- Component `n2`  · xy=257,62 wh=140x140  · ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+  - extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+  - extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+  - extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0my · xy=18,20 wh=109x109 · gear=Icon:lv
+  - Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+  - Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+  - extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+  - TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=三 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+  - Graph `effPoint`  · xy=-6,78 wh=2x0
+  - Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→n2
+- Component `n3`  · xy=394,211 wh=140x140  · ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+  - extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+  - extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+  - extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0mz · xy=18,20 wh=109x109 · gear=Icon:lv
+  - Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+  - Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+  - extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+  - TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=四 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+  - Graph `effPoint`  · xy=-6,78 wh=2x0
+  - Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→n3
+- Component `n4`  · xy=509,66 wh=140x140  · ctrl: `Lock`[已解锁,未解锁] `select`[未选中,选中] `lv`[1级,2级,3级,4级,5级]
+  - extGLoader `iconBg1`  · data=gearIcon=1-ui://p9jostjiegy0n4----<autogen-end>---- · icon=p9jostjiegy0n2 · xy=0,0 wh=140x140 · gear=Icon:select
+  - extGLoader `iconKuang`  · data=gearIcon=1-ui://p9jostjiegy0n1----<autogen-end>---- · icon=p9jostjiegy0n3 · xy=15,16 wh=112x113 · gear=Icon:Lock
+  - extGLoader `loaderTechnologyIcon`  · data=gearIcon=0,1,2,3,4-ui://p9jostjiegy0mw|ui://p9jostjiegy0mx|u… · icon=p9jostjiegy0n0 · xy=18,20 wh=109x109 · gear=Icon:lv
+  - Image `bgLock`  · xy=15,16 wh=112x113 · gear=Disp:Lock[未解锁]
+  - Image `iconLock`  · xy=47,55 wh=50x35 · gear=Disp:Lock[未解锁]
+  - extGLoader `iconLvBg`  · data=gearIcon=0-ui://p9jostjiegy0nd----<autogen-end>---- · icon=p9jostjiegy0nd · xy=34,91 wh=72x60 · gear=Icon:Lock
+  - TextField `txtLv`  · data=text=2712----gearText=0,1,2,3-text_2712|text_2713|text_2714|… · text=五 · xy=54,102 wh=32x39 · gear=Color:Lock,Text:lv
+  - Graph `effPoint`  · xy=-6,78 wh=2x0
+  - Graph `effUnlock`  · xy=74,70 wh=2x0 · rel→n4
+
+---
+
+## EquipUp  `do5rmm`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `State`[资源充足,资源不足,装备已解锁,士兵等级不足]
+trans: `in`
+- Label `Title`  · title=戎甲 · xy=0,0 wh=1280x54  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=戎甲 · xy=122,6 wh=0x32 · grp=leftPanel
+  - Button `btnWenhao`  · xy=146,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- List `listEquip`  → item: `ui://p9jostjilgs5mp`  · xy=96,170 wh=669x379 · rel→
+- Image `line`  · xy=865,184 wh=380x6 · grp=groupRight
+- TextField `txtEqipLv`  · data=text=12563----<autogen-end>---- · xy=869,132 wh=148x49 · grp=groupRight
+- Component `n93`  · xy=864,195 wh=190x32 · grp=groupRight  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+- Component `n94`  · xy=864,233 wh=190x32 · grp=groupRight  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=防御 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Label `comCost`  · data=title=1231----<autogen-end>---- · title=解锁条件 · xy=864,335 wh=378x46 · grp=groupCost
+  - Image `n1`  · xy=0,40 wh=378x1 · rel→comCost
+  - Image `n2`  · xy=14,15 wh=4x4 · rel→comCost,n1
+  - TextField `title`  · text=解锁条件 · xy=1,23 wh=354x36 · rel→comCost,n1
+- Component `n91`  · xy=865,385 wh=378x36 · grp=groupCost  · ctrl: `type`[士兵等级,铜币,生铁] `adequate`[充足,不充足]
+  - Graph `n76`  · xy=38,0 wh=340x36
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3-ui://p9jostjisuzdnp|ui://hz0pqm7ncrib4n|ui://… · icon=hz0pqm7ncrib4n · xy=251,4 wh=28x28 · gear=Disp:type[铜币,生铁],Icon:type · rel→txtNum
+  - TextField `txtAttri`  · data=text=12541----gearText=0,2,3-text_12542|text_2849|text_12541… · text=铜币 · xy=46,3 wh=0x24 · gear=Text:type
+  - TextField `txtNum`  · text=999 · xy=313,3 wh=34x29 · gear=Color:adequate · rel→txtNum1
+  - TextField `txtNum1`  · data=text=3221----<autogen-end>---- · xy=326,3 wh=12x29 · rel→txtNum2
+  - TextField `txtNum2`  · text=9999 · xy=370,3 wh=44x29
+  - Image `n80`  · xy=3,2 wh=30x30 · gear=Disp:type[铜币]
+  - Image `n81`  · xy=3,3 wh=30x30 · gear=Disp:type[生铁]
+  - Image `n82`  · xy=0,0 wh=36x36 · gear=Disp:type[士兵等级]
+- Component `n97`  · xy=865,423 wh=378x36 · grp=groupCost  · ctrl: `type`[士兵等级,铜币,生铁] `adequate`[充足,不充足]
+  - Graph `n76`  · xy=38,0 wh=340x36
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3-ui://p9jostjisuzdnp|ui://hz0pqm7ncrib4n|ui://… · icon=hz0pqm7ncrib4g · xy=251,4 wh=28x28 · gear=Disp:type[铜币,生铁],Icon:type · rel→txtNum
+  - TextField `txtAttri`  · data=text=12541----gearText=0,2,3-text_12542|text_2849|text_12541… · text=生铁 · xy=46,3 wh=24x29 · gear=Text:type
+  - TextField `txtNum`  · text=999 · xy=313,3 wh=34x29 · gear=Color:adequate · rel→txtNum1
+  - TextField `txtNum1`  · data=text=3221----<autogen-end>---- · xy=326,3 wh=12x29 · rel→txtNum2
+  - TextField `txtNum2`  · text=9999 · xy=370,3 wh=44x29
+  - Image `n80`  · xy=3,2 wh=30x30 · gear=Disp:type[铜币]
+  - Image `n81`  · xy=3,3 wh=30x30 · gear=Disp:type[生铁]
+  - Image `n82`  · xy=0,0 wh=36x36 · gear=Disp:type[士兵等级]
+- Component `n118`  · xy=865,461 wh=378x36 · grp=groupCost  · ctrl: `type`[士兵等级,铜币,生铁] `adequate`[充足,不充足]
+  - Graph `n76`  · xy=38,0 wh=340x36
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3-ui://p9jostjisuzdnp|ui://hz0pqm7ncrib4n|ui://… · icon=p9jostjisuzdnp · xy=251,4 wh=28x28 · gear=Disp:type[铜币,生铁],Icon:type · rel→txtNum
+  - TextField `txtAttri`  · data=text=12541----gearText=0,2,3-text_12542|text_2849|text_12541… · text=兵种等级 · xy=46,3 wh=84x29 · gear=Text:type
+  - TextField `txtNum`  · text=999 · xy=313,3 wh=34x29 · gear=Color:adequate · rel→txtNum1
+  - TextField `txtNum1`  · data=text=3221----<autogen-end>---- · xy=326,3 wh=12x29 · rel→txtNum2
+  - TextField `txtNum2`  · text=9999 · xy=370,3 wh=44x29
+  - Image `n80`  · xy=3,2 wh=30x30 · gear=Disp:type[铜币]
+  - Image `n81`  · xy=3,3 wh=30x30 · gear=Disp:type[生铁]
+  - Image `n82`  · xy=0,0 wh=36x36 · gear=Disp:type[士兵等级]
+- Group `groupCost`  · xy=864,335 wh=379x162 · grp=groupRight · gear=Disp:State[资源充足,资源不足,士兵等级不足]
+- Button `n47`  · data=title=1748----<autogen-end>---- · title=解锁 · xy=860,504 wh=390x68 · grp=groupUpgrade · gear=Disp:State[资源充足,资源不足,士兵等级不足]  · ctrl: `Button`[up,down,disable]
+  - Image `n9`  · xy=0,0 wh=390x68 · gear=Disp:Button[disable] · rel→n47
+  - Image `btn_yellow_00`  · xy=0,0 wh=390x68 · gear=Disp:Button[up,down] · rel→n47
+  - TextField `title`  · text=解锁 · xy=195,34 wh=360x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+  - Graph `graphEff`  · xy=112,33 wh=0x0
+  - Component `comRedPoint`  · xy=377,12 wh=0x0 · rel→n47
+- Group `groupUpgrade`  · xy=860,504 wh=390x68 · grp=groupRight
+- Graph `bgLvTip`  · xy=863,272 wh=378x62 · grp=groupTip
+- TextField `txtLvTip`  · data=text=12564----<autogen-end>---- · xy=864,270 wh=378x66 · grp=groupTip
+- Group `groupTip`  · xy=863,270 wh=379x66 · grp=groupRight
+- extGLoader `bg1`  · data=gearIcon=-----<autogen-end>---- · icon=p9jostjiwn9kng · xy=863,341 wh=373x41 · grp=groupState · gear=Icon:State
+- TextField `txtState`  · data=text=9056----gearText=-none-text_9056----<autogen-end>---- · text=已解锁 · xy=1004,343 wh=82x36 · grp=groupState · gear=Text:State
+- Group `groupState`  · xy=863,341 wh=373x41 · grp=groupRight · gear=Disp:State[装备已解锁,3]
+- Group `groupRight`  · xy=860,132 wh=390x440 · rel→
+
+---
+
+## fenge  `ihs7lt`
+
+- Image `n59`  · xy=22,20 wh=4x4
+
+---
+
+## icon_building_level  `rfqtly`
+
+ctrl: `unlock`[未解锁,已解锁]
+- Image `n48`  · xy=0,0 wh=134x160 · grp=n40
+- extGLoader `n46`  · icon=hz0pqm7nc7suipkfoc · xy=17,39 wh=96x96 · grp=n40
+- Graph `n45`  · xy=0,128 wh=134x32 · grp=n40
+- TextField `txtBuildingName`  · text=建筑名字 · xy=24,1 wh=84x29 · grp=n40
+- TextField `txtLv`  · text=Lv.5 · xy=56,127 wh=20x29 · grp=n40 · rel→
+- Group `n40`  · xy=0,0 wh=134x160 · gear=Disp:unlock[未解锁]
+
+---
+
+## kr/Main  `kd9usc`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `Category`[普通兵种,特殊兵种] `FullLv`[未满级,已满级] `LevelUnlock`[已解锁等阶,未解锁等阶,已失效] `EquipSkill`[否,是] `wear`[否,是] `LockTips`[否,是] `Change`[否,是]
+trans: `t0` `in` `t3`
+- Image `imgBg`  · xy=-170,-120 wh=1620x960 · rel→
+- Image `n116`  · xy=65,-120 wh=1620x960 · rel→
+- Label `Title`  · data=title=5695----gearText=2,3,0-text_5696|text_5697|text_5698-t… · title=盾兵营 · xy=0,0 wh=1280x54 · gear=Text:Soldier · rel→  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=盾兵营 · xy=122,6 wh=88x39 · grp=leftPanel
+  - Button `btnWenhao`  · xy=234,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- Graph `LvUpReturn`  · xy=19,6 wh=167x41
+- extGLoader `imgSoldier`  · xy=589,392 wh=778x722 · gear=XY:wear,Size:wear · rel→
+- Graph `eff`  · xy=640,720 wh=0x0
+- Image `n153`  · xy=30,100 wh=222x36 · grp=n152
+- TextField `n150`  · data=text=12565----<autogen-end>---- · xy=33,101 wh=114x32 · grp=n152
+- TextField `n151`  · data=text=7708----<autogen-end>---- · xy=176,101 wh=48x32 · grp=n152
+- Group `n152`  · xy=30,100 wh=222x36 · gear=Disp:Change[否] · rel→
+- Image `n198`  · xy=29,100 wh=222x36 · grp=n201
+- ComboBox `n204`  · data=title=5698----title=5696----title=5695----<autogen-end>---- · title=骑兵营 · xy=130,96 wh=138x42 · grp=n201  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - TextField `title`  · data=text=1006----<autogen-end>---- · text=骑兵营 · xy=16,5 wh=70x32
+  - Image `n2`  · xy=97,17 wh=16x9 · gear=Disp:button[up],Disp2:enable
+  - Image `n3`  · xy=95,10 wh=20x24
+  - Image `n4`  · xy=7,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- TextField `n207`  · data=text=14966----<autogen-end>---- · xy=31,101 wh=70x32 · grp=n201
+- TextField `n200`  · data=text=7708----<autogen-end>---- · xy=91,101 wh=48x32 · grp=n201
+- Group `n201`  · xy=29,96 wh=239x42 · gear=Disp:Change[是] · rel→
+- List `listSoldier`  → item: `ui://p9jostjijd7wom`  · xy=29,144 wh=223x374 · rel→
+- Button `btnSetTroops`  · data=title=5033----<autogen-end>---- · title=编队 · xy=33,614 wh=70x70 · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→btnSetTroops
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=5033----<autogen-end>---- · text=编队 · xy=11,44 wh=48x32 · rel→btnSetTroops
+- Image `bgTitle`  · xy=869,82 wh=382x47 · grp=Present
+- TextField `txtSoldierName`  · data=text=2966----<autogen-end>---- · xy=923,106 wh=51x34 · grp=Present
+- Image `bgIcon`  · xy=870,82 wh=48x48 · grp=Present
+- extGLoader `Icon`  · data=gearIcon=1,2,3,0-ui://hz0pqm7nyzn31w9zogh|ui://hz0pqm7nyzn31… · icon=hz0pqm7nyzn31w9zogh · xy=894,106 wh=40x40 · grp=Present · gear=Icon:Soldier
+- Group `Present`  · xy=869,82 wh=382x48 · grp=groupRight
+- ComboBox `boxLevel`  · data=title=7704----title=7705----title=7706----title=7707----titl… · xy=1082,85 wh=166x42 · grp=groupRight  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - Image `n0`  · xy=0,1 wh=166x40 · rel→boxLevel
+  - TextField `title`  · data=text=1006----<autogen-end>---- · xy=4,5 wh=124x32 · rel→n0
+  - Image `n2`  · xy=129,17 wh=16x9 · gear=Disp:button[up],Disp2:enable · rel→n0
+  - Image `n3`  · xy=129,17 wh=16x9 · gear=Disp:button[down],Disp2:enable · rel→n0
+  - Image `n4`  · xy=16,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- Component `txtDes`  · xy=865,134 wh=390x113 · grp=groupRight
+  - TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=367x218
+- Component `comAtk`  · xy=869,251 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+- Component `comDef`  · xy=1061,251 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=防御 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comHp`  · xy=869,286 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zoge · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=生命 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comSpeed`  · xy=1061,286 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogf · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=移速 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comBuildAtk`  · xy=869,321 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogc · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻城值 · xy=36,2 wh=64x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=100,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=103,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=100,2 wh=30x29 · rel→txtAttri
+- Component `comAtkDis`  · xy=1061,321 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nfhwu1w9zohz · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=射程 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Group `Attribute`  · xy=869,251 wh=382x102 · grp=groupRight
+- Component `Skill1`  · xy=869,359 wh=382x130 · grp=groupRight · gear=Disp:Category[特殊兵种]  · ctrl: `SkillType`[数值技能,机制技能]
+  - Image `bgDes`  · xy=0,0 wh=382x131
+  - Image `bgTitle`  · xy=0,0 wh=382x188
+  - TextField `txtType`  · data=text=5943----gearText=0,1-text_5943|text_11588----<autogen-e… · text=兵种专精 · xy=10,3 wh=70x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiaxhppq`  · xy=17,39 wh=356x83
+- Component `EquipSkill`  · xy=869,494 wh=382x124 · grp=n212 · gear=Disp:EquipSkill[是],Disp2:Category  · ctrl: `SkillType`[数值技能,机制技能] `Unlock`[否,是]
+  - Image `bgDes`  · xy=0,0 wh=382x124
+  - Image `bgTitle`  · xy=0,-1 wh=382x125
+  - TextField `txtType`  · data=gearText=0-none----<autogen-end>---- · text=专属技能 · xy=10,3 wh=92x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiwfmnry`  · xy=82,40 wh=292x79 · gear=Look:Unlock
+  - TextField `n7`  · text=装配1/4件橙装激活 · xy=186,3 wh=142x32 · gear=Disp:Unlock[否]
+  - Component `n8`  · xy=3,42 wh=128x126 · gear=Look:Unlock  · ctrl: `type`[主动技能,被动技能] `frame`[隐藏,红,黄,蓝]
+    - Image `n28`  · xy=22,21 wh=84x84 · gear=Disp:type[被动技能]
+    - extGLoader `icon`  · data=gearIcon=0,1-ui://gj0bpf4sh03seh|ui://gj0bpf4sh03seh----<aut… · icon=8j9fnm87oqpfvb3q9j · xy=64,63 wh=128x126 · gear=Size:type,Icon:type
+    - Image `n29`  · xy=0,0 wh=128x126 · gear=Disp:frame[红],Disp2:type
+    - Image `n30`  · xy=0,0 wh=128x126 · gear=Disp:frame[黄],Disp2:type
+    - Image `n31`  · xy=0,0 wh=128x126 · gear=Disp:frame[蓝],Disp2:type
+  - TextField `n9`  · data=text=3643----<autogen-end>---- · xy=289,2 wh=70x32 · gear=Disp:Unlock[是]
+- Component `BuildingUnlock`  · xy=869,494 wh=382x102 · grp=n212 · gear=Disp:LevelUnlock[未解锁等阶]  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Group `n212`  · xy=869,494 wh=0x0 · grp=groupRight
+- Image `n155`  · xy=869,630 wh=382x46 · grp=n146
+- TextField `n144`  · data=text=9056----gearText=1,2-text_6575-text_9056----<autogen-en… · text=已解锁 解 · xy=909,639 wh=103x29 · grp=n146 · gear=Color:LevelUnlock,Text:LevelUnlock
+- TextField `n145`  · data=text=12545----gearText=12-text_12546-text_12545----<autogen-… · text=可前往编队界面设置 · xy=1017,639 wh=203x29 · grp=n146 · gear=Disp:LevelUnlock[],Text:LevelUnlock
+- Group `n146`  · xy=869,630 wh=382x46 · grp=groupRight · gear=Disp:LevelUnlock[已解锁等阶,已失效]
+- Group `groupRight`  · xy=865,82 wh=390x594 · gear=Disp:wear[否] · rel→
+- Graph `AtkDetail`  · xy=785,251 wh=357x34 · rel→comAtk
+- Graph `DefDetail`  · xy=977,253 wh=357x34 · rel→comDef
+- Graph `guide1`  · xy=876,255 wh=381x122 · rel→
+- Graph `locationGuide1`  · xy=532,240 wh=0x0 · rel→guide1
+- Graph `locationGuide2`  · xy=495,558 wh=0x0
+- Graph `locationGuide3`  · xy=534,333 wh=0x0
+- Graph `locationGuide4`  · xy=534,236 wh=0x0
+- Graph `n197`  · xy=243,115 wh=629x235 · grp=n162 · gear=Size:wear
+- Button `bth`  · xy=241,106 wh=158x144 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,59 wh=30x32 · gear=Disp:wear[否] · rel→bth
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n165`  · xy=708,293 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n165
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=靴子 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n166`  · xy=243,293 wh=158x146 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,60 wh=30x32 · gear=Disp:wear[否] · rel→n166
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=护腕 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n167`  · xy=708,106 wh=158x152 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,63 wh=30x32 · gear=Disp:wear[否] · rel→n167
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=胸甲 · xy=50,116 wh=0x26 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Image `n211`  · xy=406,674 wh=318x32 · grp=n210
+- TextField `n208`  · data=text=15278----<autogen-end>---- · text=点击装备槽可进行打造和装配 · xy=429,674 wh=316x36 · grp=n210
+- Group `n210`  · xy=406,674 wh=339x36 · grp=n162 · gear=Disp:wear[否],Disp2:LevelUnlock · rel→
+- Group `n162`  · xy=241,106 wh=631x604 · gear=Disp:EquipSkill[是],Disp2:LevelUnlock · rel→
+- Button `bthGoForge`  · data=text=15277----<autogen-end>---- · title=打造装备 · xy=483,587 wh=128x128 · gear=Disp:wear[是],Disp2:LevelUnlock · rel→  · ctrl: `Button`[up,down,disable] `style`[黄,灰]
+  - Image `btn_yellow_00`  · xy=0,0 wh=128x48 · gear=Disp:style[黄],Disp2:Button · rel→bthGoForge
+  - Image `n8`  · xy=0,0 wh=128x48 · gear=Disp:style[灰],Disp2:Button · rel→bthGoForge
+  - Image `n7`  · xy=0,0 wh=128x122 · rel→bthGoForge
+  - Graph `effGet`  · xy=72,24 wh=1x1
+  - Image `n11`  · xy=6,88 wh=118x42
+  - TextField `title`  · text=打造装备 · xy=1,91 wh=128x34 · gear=Disp:Button[up,down,2,disable],Color:Button · rel→bthGoForge
+  - Component `comRedPoint`  · xy=142,3 wh=0x0
+- Component `n195`  · xy=837,88 wh=526x650 · gear=Disp:wear[是] · rel→  · ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+  - Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+  - TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+  - TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+  - TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+  - TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+  - Group `n49`  · xy=41,8 wh=382x35
+  - List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→n195
+  - Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+    - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+    - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+    - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+    - Graph `graphEff`  · xy=112,33 wh=0x0
+    - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+  - Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+    - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+    - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+    - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+  - Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+    - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+    - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+    - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+    - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+  - Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+  - TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+  - Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+    - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+    - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+    - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+    - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+      - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+      - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+      - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+      - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+      - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+      - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+      - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+      - Image `n8`  · xy=21,21 wh=76x76
+      - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+      - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+      - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+      - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+      - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+      - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+      - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+      - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+      - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+      - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+      - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+      - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+      - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+      - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+      - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+      - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+      - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+      - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+      - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+      - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+      - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+      - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+      - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+      - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+      - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+      - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+      - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+      - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+      - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+      - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+      - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+      - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+      - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+      - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+      - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+      - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+      - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+      - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+      - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+      - Graph `effNode`  · xy=53,53 wh=0x0
+      - Graph `effNew`  · xy=103,15 wh=0x0
+      - Graph `graphAni`  · xy=59,59 wh=0x0
+      - Graph `effPoint`  · xy=59,59 wh=0x0
+      - Graph `effReward`  · xy=53,53 wh=0x0
+      - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+      - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+      - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+      - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+      - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+      - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+      - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+      - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+      - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+      - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+      - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+      - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+      - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+      - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+      - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+      - Group `n68`  · xy=-3,-2 wh=31x60
+      - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+      - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+      - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+      - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+      - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+      - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+      - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+      - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+      - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+      - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+      - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+      - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+      - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+      - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+      - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+      - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+      - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+      - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+      - Graph `effClaim`  · xy=52,52 wh=0x0
+      - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+      - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+      - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+      - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+      - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+      - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+      - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+      - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+      - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+      - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+      - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+      - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+      - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+    - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+    - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+    - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+    - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+    - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+    - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+    - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+    - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+    - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+    - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+    - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+    - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+    - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+    - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+- Button `bthSplit`  · data=title=8858----<autogen-end>---- · title=分解 · xy=112,614 wh=70x70 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→bthSplit
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=8858----<autogen-end>---- · text=分解 · xy=11,44 wh=48x32 · rel→bthSplit
+- Graph `click`  · xy=4,5 wh=1321x713 · gear=Disp:LockTips[是] · rel→
+- Button `btnFilter`  · data=title=1255----<autogen-end>---- · title=筛选 · xy=1129,60 wh=130x34 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+  - Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→btnFilter
+  - Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+  - Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+  - TextField `title`  · text=筛选 · xy=65,17 wh=26x32 · rel→btnFilter
+- Component `copTips`  · xy=617,65 wh=509x317 · gear=Disp:LockTips[是] · rel→imgBg,
+  - Image `imgBg`  · xy=0,0 wh=510x333
+  - Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+  - TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+  - Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+  - Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+  - Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+  - Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+  - Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+  - Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+  - Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+  - TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+  - Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+  - Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+  - TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+  - Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+  - List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+  - Group `groupFilter`  · xy=1,98 wh=510x218
+  - Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+  - TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+  - Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+  - Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+  - TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+  - Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+  - Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+  - Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+  - Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+  - Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+  - Group `groupSort`  · xy=1,4 wh=508x83
+  - Image `imgArrow`  · xy=70,-6 wh=12x16
+
+---
+
+## kr/TxtDes  `kd9usd`
+
+- TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=390x218
+
+---
+
+## LabelSoldierTypeName  `jge8p1`
+
+- Image `bgName01`  · xy=7,26 wh=34x142 · rel→title
+- Image `bgSolderType01`  · xy=0,0 wh=50x50
+- Image `bgSolderType02`  · xy=0,0 wh=50x50
+- extGLoader `icon`  · icon=hz0pqm7nl4y11w9zooq · xy=7,8 wh=36x36
+- TextField `title`  · data=text=12539----<autogen-end>---- · xy=9,52 wh=31x82
+
+---
+
+## level_upgrade  `ihs7lu`
+
+- TextField `n22`  · data=text=12576----<autogen-end>---- · xy=0,0 wh=52x34
+- TextField `n23`  · data=text=12577----<autogen-end>---- · xy=76,0 wh=51x34 · rel→n24
+- Image `n24`  · xy=48,1 wh=32x32 · rel→n22
+
+---
+
+## LvUpPreview  `ihs7lr`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `State`[资源充足,资源不足,建筑不满足]
+- Image `n91`  · xy=2,79 wh=378x75
+- Image `n92`  · xy=16,90 wh=54x54
+- Image `n93`  · xy=26,98 wh=34x34
+- TextField `txtBuildingTitle`  · data=text=12542----<autogen-end>---- · xy=97,86 wh=84x29
+- Graph `effBuild`  · xy=441,337 wh=0x0
+- Component `n6`  · xy=96,114 wh=250x36
+  - TextField `n22`  · data=text=12576----<autogen-end>---- · xy=0,0 wh=52x34
+  - TextField `n23`  · data=text=12577----<autogen-end>---- · xy=76,0 wh=51x34 · rel→n24
+  - Image `n24`  · xy=48,1 wh=32x32 · rel→n22
+- Button `btnLvInfo`  · xy=313,90 wh=56x56  · ctrl: `button`[up,down]
+  - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnLvInfo
+- Image `n80`  · xy=-1,64 wh=48x48 · grp=n82
+- extGLoader `Icon`  · data=gearIcon=0,1,2-ui://p9jostjilrx3m5|ui://p9jostjilrx3m6|ui://… · icon=p9jostjilrx3m5 · xy=-1,64 wh=66x66 · grp=n82 · gear=Icon:Soldier · rel→n80
+- Group `n82`  · xy=-1,64 wh=66x66 · rel→
+- List `listAttr`  · xy=1,163 wh=378x79 · grp=level_up
+- Graph `effName`  · xy=11,171 wh=0x4 · grp=level_up
+- Group `level_up`  · xy=1,163 wh=378x79
+- Image `n84`  · xy=0,295 wh=36x36 · grp=build_cost
+- Graph `n77`  · xy=38,295 wh=342x36 · grp=build_cost
+- Label `n27`  · data=title=2260----<autogen-end>---- · title=升级消耗 · xy=0,250 wh=378x39 · grp=build_cost
+  - Image `n1`  · xy=0,40 wh=378x1 · rel→n27
+  - Image `n2`  · xy=14,15 wh=4x4 · rel→n27,n1
+  - TextField `title`  · text=升级消耗 · xy=1,23 wh=354x36 · rel→n27,n1
+- Component `n55`  · xy=0,295 wh=378x36 · grp=build_cost  · ctrl: `color`[资源充足,资源不足]
+  - Image `n30`  · xy=0,0 wh=40x40
+  - TextField `n37`  · text=90000 · xy=241,3 wh=55x29 · gear=Color:color · rel→n56
+  - TextField `n56`  · data=text=3221----<autogen-end>---- · xy=295,4 wh=13x29 · rel→n57
+  - TextField `n57`  · text=999999 · xy=308,3 wh=64x29
+  - TextField `txtaName`  · data=text=2849----<autogen-end>---- · xy=54,3 wh=44x29
+- Image `n87`  · xy=0,336 wh=36x36 · grp=build_cost
+- Graph `n88`  · xy=38,336 wh=342x36 · grp=build_cost
+- Component `n86`  · xy=0,336 wh=390x36 · grp=build_cost  · ctrl: `color`[资源充足,资源不足] `Soldier`[盾兵,弓兵,枪兵,骑兵]
+  - TextField `n37`  · text=90000 · xy=205,3 wh=55x29 · gear=Color:color · rel→n56
+  - TextField `n56`  · data=text=3221----<autogen-end>---- · xy=259,4 wh=12x29 · rel→n57
+  - TextField `n57`  · text=999999 · xy=271,3 wh=64x29
+  - TextField `txtaName`  · data=text=12562----gearText=0,1,2,3-text_12562|text_12562|text_12… · text=兵教令 · xy=54,3 wh=44x29 · gear=Text:Soldier
+  - extGLoader `n60`  · icon=p9jostjiyczrnq · xy=1,0 wh=36x36
+  - Button `n61`  · xy=336,-4 wh=45x45  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n0`  · xy=6,6 wh=33x33 · rel→n61
+    - Component `comRedPoint`  · xy=34,11 wh=0x0 · rel→n61
+- Group `build_cost`  · xy=0,250 wh=390x122 · gear=Disp:State[资源充足,资源不足]
+- Graph `effWord`  · xy=158,135 wh=0x0 · rel→n6
+- TextField `txtSoldierName`  · data=text=2965----gearText=0,1,2,3-text_2965|text_2967|text_3492|… · text=盾兵 · xy=67,13 wh=76x49 · gear=Text:Soldier
+- Image `line`  · xy=-1,69 wh=390x6
+- Label `comCondition`  · data=title=1231----<autogen-end>---- · title=解锁条件 · xy=1,262 wh=378x46 · gear=Disp:State[建筑不满足]
+  - Image `n1`  · xy=0,40 wh=378x1 · rel→comCondition
+  - Image `n2`  · xy=14,15 wh=4x4 · rel→comCondition,n1
+  - TextField `title`  · text=解锁条件 · xy=1,23 wh=354x36 · rel→comCondition,n1
+- Component `comBuildLock`  · xy=0,303 wh=382x102 · gear=Disp:State[建筑不满足]  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→comBuildLock
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Button `n47`  · data=title=1077----<autogen-end>---- · title=升级 · xy=0,581 wh=389x68 · grp=build_upgrade · gear=Disp:State[资源充足,资源不足],Look:State  · ctrl: `Button`[up,down,disable]
+  - Image `n9`  · xy=0,0 wh=389x68 · gear=Disp:Button[disable] · rel→n47
+  - Image `btn_yellow_00`  · xy=0,0 wh=389x68 · gear=Disp:Button[up,down] · rel→n47
+  - TextField `title`  · text=升级 · xy=194,34 wh=359x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+  - Graph `graphEff`  · xy=112,33 wh=0x0
+  - Component `comRedPoint`  · xy=376,12 wh=0x0 · rel→n47
+- Group `build_upgrade`  · xy=0,581 wh=389x68
+- Graph `itemRange`  · xy=349,338 wh=38x32
+- Graph `guide3`  · xy=-2,261 wh=393x116 · rel→n55
+- Graph `guide4`  · xy=2,161 wh=379x77 · rel→listAttr
+
+---
+
+## LvUpWindow  `wfjnou`
+
+ctrl: `Type`[兵种解锁,兵阶升级] `UnlockKind`[盾,弓,骑] `Season`[s2,s3,s4]
+trans: `in`
+- Graph `rangeBlock`  · xy=0,135 wh=1280x450 · rel→
+- Image `imgBg`  · xy=-161,-117 wh=1600x960
+- Graph `effNight`  · data=uiEffect=1208501 · xy=640,360 wh=0x0 · gear=Disp:Type[2]
+- Graph `effRookie`  · data=uiEffect=12085 · xy=640,360 wh=0x0 · gear=Disp:Type[兵种解锁]
+- Image `n151`  · xy=-168,175 wh=1617x366 · grp=n131
+- Image `n150`  · xy=174,204 wh=930x52 · grp=n131
+- Image `bgTitleBjjs`  · xy=286,8 wh=690x262 · grp=n131
+- TextField `txtBefore`  · data=text=2715----<autogen-end>---- · xy=400,204 wh=42x52 · grp=n131
+- TextField `txtAfter`  · data=text=2716----<autogen-end>---- · xy=818,204 wh=42x52 · grp=n131
+- Graph `eff02`  · data=uiEffect=12000601 · xy=839,230 wh=1x1 · grp=n131 · gear=Disp:Type[兵阶升级]
+- List `listSoldierLvUp`  → item: `ui://p9jostjiwfjnov`  · xy=631,370 wh=1018x308 · grp=n131
+- TextField `n89`  · data=text=11663----<autogen-end>---- · xy=535,547 wh=204x29 · grp=n131
+- Graph `rangeClose`  · xy=-155,6 wh=1531x859 · grp=n131
+- Image `n152`  · data=src=ui/soldierup/txt_bjsj.png----<autogen-end>---- · xy=631,142 wh=236x60 · grp=n131 · rel→
+- Graph `eff12000602`  · data=uiEffect=12000602 · xy=631,115 wh=0x0 · grp=n131
+- Group `n131`  · xy=-168,6 wh=1617x859 · gear=Disp:Type[兵阶升级] · rel→
+- Image `bgTsb`  · xy=110,89 wh=1046x548 · grp=n134
+- extGLoader `imgSoldier01`  · data=gearIcon=0,1-ui://p9jostjiuugppc|ui://p9jostjiuugppd----<aut… · icon=p9jostjiuugppc · xy=438,317 wh=720x650 · grp=n134 · gear=Disp:Season[s2],Icon:UnlockKind
+- extGLoader `imgSoldier02`  · data=gearIcon=0,2-ui://p9jostjiuugppb|ui://p9jostjikfuxox----<aut… · icon=p9jostjiuugppb · xy=808,378 wh=720x650 · grp=n134 · gear=Disp:Season[s2],Icon:UnlockKind
+- extGLoader `imgSoldier03S3`  · data=gearIcon=0,1,2-ui://p9jostjincvept|ui://p9jostjincvepw|ui://… · icon=p9jostjincvept · xy=655,291 wh=700x650 · grp=n134 · gear=Disp:Season[s3],Icon:UnlockKind
+- extGLoader `imgSoldier01S3`  · data=gearIcon=0,1,2-ui://p9jostjincveps|ui://p9jostjincvepv|ui://… · icon=p9jostjincveps · xy=906,410 wh=700x650 · grp=n134 · gear=Disp:Season[s3],Icon:UnlockKind
+- extGLoader `imgSoldier02S3`  · data=gearIcon=0,1,2-ui://p9jostjincvepr|ui://p9jostjincvepu|ui://… · icon=p9jostjincvepr · xy=364,359 wh=700x650 · grp=n134 · gear=Disp:Season[s3],Icon:UnlockKind
+- extGLoader `imgSoldier03S4`  · data=gearIcon=0,1,2-ui://p9jostjincvept|ui://p9jostjincvepw|ui://… · icon=p9jostjincvept · xy=655,291 wh=700x650 · grp=n134 · gear=Disp:Season[s4],Icon:UnlockKind
+- extGLoader `imgSoldier01S4`  · data=gearIcon=0,1,2-ui://p9jostjincveps|ui://p9jostjilm8aq5|ui://… · icon=p9jostjincveps · xy=846,379 wh=700x650 · grp=n134 · gear=Disp:Season[s4],Icon:UnlockKind
+- extGLoader `imgSoldier02S4`  · data=gearIcon=0,1,2-ui://p9jostjincvepr|ui://p9jostjincvepu|ui://… · icon=p9jostjincvepr · xy=364,359 wh=700x650 · grp=n134 · gear=Disp:Season[s4],Icon:UnlockKind
+- Label `soldierName01`  · data=title=12578----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoot|ui://… · title=大戟士 · xy=557,160 wh=50x203 · grp=n134 · gear=Disp:Season[s2],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoot · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=大戟士 · xy=9,52 wh=31x34
+- Label `soldierName02`  · data=title=12580----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoou|ui://… · title=铁甲兵 · xy=676,211 wh=50x203 · grp=n134 · gear=Disp:Season[s2],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoou · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=铁甲兵 · xy=9,52 wh=31x34
+- Label `soldierName01S3`  · data=title=12578----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoot|ui://… · title=大戟士 · xy=165,273 wh=50x203 · grp=n134 · gear=Disp:Season[s3],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoot · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=大戟士 · xy=9,52 wh=31x34
+- Label `soldierName02S3`  · data=title=12580----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoou|ui://… · title=铁甲兵 · xy=1027,273 wh=50x203 · grp=n134 · gear=Disp:Season[s3],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoou · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=铁甲兵 · xy=9,52 wh=31x34
+- Label `soldierName03S3`  · data=title=12583----gearIcon=0,1,2-ui://hz0pqm7nelpi1w9zomi|ui://… · title=巨盾兵 · xy=526,195 wh=50x203 · grp=n134 · gear=Disp:Season[s3],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x142 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nelpi1w9zomi · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=巨盾兵 · xy=9,52 wh=31x82
+- Label `soldierName01S4`  · data=title=12578----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoot|ui://… · title=大戟士 · xy=165,273 wh=50x203 · grp=n134 · gear=Disp:Season[s4],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoot · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=大戟士 · xy=9,52 wh=31x34
+- Label `soldierName02S4`  · data=title=12580----gearIcon=0,1,2-ui://hz0pqm7nl4y11w9zoou|ui://… · title=铁甲兵 · xy=1027,273 wh=50x203 · grp=n134 · gear=Disp:Season[s4],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x94 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nl4y11w9zoou · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=铁甲兵 · xy=9,52 wh=31x34
+- Label `soldierName03S4`  · data=title=12583----gearIcon=0,1,2-ui://hz0pqm7nelpi1w9zomi|ui://… · title=巨盾兵 · xy=526,195 wh=50x203 · grp=n134 · gear=Disp:Season[s4],Text:UnlockKind,Icon:UnlockKind
+  - Image `bgName01`  · xy=7,26 wh=34x142 · rel→title
+  - Image `bgSolderType01`  · xy=0,0 wh=50x50
+  - Image `bgSolderType02`  · xy=0,0 wh=50x50
+  - extGLoader `icon`  · icon=hz0pqm7nelpi1w9zomi · xy=7,8 wh=36x36
+  - TextField `title`  · data=text=12539----<autogen-end>---- · text=巨盾兵 · xy=9,52 wh=31x82
+- Image `n137`  · xy=392,471 wh=482x40 · grp=n134
+- TextField `n133`  · data=gearText=0,1,2-none|none|none----<autogen-end>---- · text=已解锁[color=#e0b866]三阶大戟士、三阶铁甲兵[… · xy=499,474 wh=244x34 · grp=n134 · gear=Disp:Season[s2],Text:UnlockKind
+- TextField `n163`  · data=text=15245----gearText=0,1,2-text_15245|text_15307|text_1524… · text=已解锁[color=#e0b866]大戟士、铁甲兵、巨盾兵[… · xy=499,474 wh=244x34 · grp=n134 · gear=Disp:Season[s3],Text:UnlockKind
+- TextField `n172`  · data=text=15245----gearText=0,1,2-text_15245|text_13803|text_1524… · text=已解锁[color=#e0b866]大戟士、铁甲兵、巨盾兵[… · xy=499,474 wh=244x34 · grp=n134 · gear=Disp:Season[s4],Text:UnlockKind
+- Button `n132`  · data=title=6050----<autogen-end>---- · title=前往查看 · xy=514,518 wh=238x68 · grp=n134  · ctrl: `Button`[up,down,disable]
+  - Image `n9`  · xy=0,0 wh=238x68 · gear=Disp:Button[disable] · rel→n132
+  - Image `btn_yellow_00`  · xy=0,0 wh=238x68 · gear=Disp:Button[up,down] · rel→n132
+  - TextField `title`  · text=前往查看 · xy=119,34 wh=208x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+  - Graph `graphEff`  · xy=112,33 wh=0x0
+  - Component `comRedPoint`  · xy=225,12 wh=0x0 · rel→n132
+- Image `n138`  · data=src=ui/soldierup/txt_xbzjs.png----<autogen-end>---- · xy=633,437 wh=276x68 · grp=n134 · rel→
+- Graph `eff12263`  · data=uiEffect=12263 · xy=640,439 wh=0x0 · grp=n134
+- Graph `eff12264`  · data=uiEffect=12264 · xy=633,491 wh=0x0 · grp=n134
+- Button `btnClose`  · xy=1020,142 wh=50x50 · grp=n134  · ctrl: `button`[up,down,over,selectedOver]
+  - Image `n0`  · xy=0,0 wh=50x50 · rel→btnClose
+- Group `n134`  · xy=14,-34 wh=1242x769 · gear=Disp:Type[兵种解锁]
+
+---
+
+## Main  `10wrl0`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `Category`[普通兵种,特殊兵种] `FullLv`[未满级,已满级] `LevelUnlock`[已解锁等阶,未解锁等阶,已失效] `EquipSkill`[否,是] `wear`[否,是] `LockTips`[否,是] `Change`[否,是] `area`[cn,zh,vi,th,en,kr,jp]
+trans: `t0` `in` `t3`
+- Image `imgBg`  · xy=-170,-120 wh=1620x960 · rel→
+- Image `n116`  · xy=65,-120 wh=1620x960 · rel→
+- Label `Title`  · data=title=5695----gearText=2,3,0-text_5696|text_5697|text_5698-t… · title=盾兵营 · xy=0,0 wh=1280x54 · gear=Text:Soldier · rel→  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=盾兵营 · xy=122,6 wh=88x39 · grp=leftPanel
+  - Button `btnWenhao`  · xy=234,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- Graph `LvUpReturn`  · xy=19,6 wh=167x41
+- extGLoader `imgSoldier`  · xy=589,392 wh=778x722 · gear=XY:wear,Size:wear · rel→
+- Graph `eff`  · xy=640,720 wh=0x0
+- Image `n153`  · xy=30,100 wh=222x36 · grp=n152
+- TextField `n150`  · data=text=12565----<autogen-end>---- · xy=33,101 wh=114x32 · grp=n152
+- TextField `n151`  · data=text=7708----<autogen-end>---- · xy=176,101 wh=48x32 · grp=n152
+- Group `n152`  · xy=30,100 wh=222x36 · gear=Disp:Change[否] · rel→
+- Image `n198`  · xy=29,100 wh=222x36 · grp=n201
+- ComboBox `n204`  · data=title=5698----title=5696----title=5695----<autogen-end>---- · title=骑兵营 · xy=130,96 wh=138x42 · grp=n201  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - TextField `title`  · data=text=1006----<autogen-end>---- · text=骑兵营 · xy=16,5 wh=70x32
+  - Image `n2`  · xy=97,17 wh=16x9 · gear=Disp:button[up],Disp2:enable
+  - Image `n3`  · xy=95,10 wh=20x24
+  - Image `n4`  · xy=7,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- TextField `n207`  · data=text=14966----<autogen-end>---- · xy=31,101 wh=70x32 · grp=n201
+- TextField `n200`  · data=text=7708----<autogen-end>---- · xy=91,101 wh=48x32 · grp=n201
+- Group `n201`  · xy=29,96 wh=239x42 · gear=Disp:Change[是] · rel→
+- List `listSoldier`  → item: `ui://p9jostjijd7wom`  · xy=29,144 wh=223x374 · rel→
+- Button `btnSetTroops`  · data=title=5033----<autogen-end>---- · title=编队 · xy=33,614 wh=70x70 · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→btnSetTroops
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=5033----<autogen-end>---- · text=编队 · xy=11,44 wh=48x32 · rel→btnSetTroops
+- Image `bgTitle`  · xy=877,82 wh=382x47 · grp=Present
+- TextField `txtSoldierName`  · data=text=2966----<autogen-end>---- · xy=931,106 wh=51x34 · grp=Present
+- Image `bgIcon`  · xy=878,82 wh=48x48 · grp=Present
+- extGLoader `Icon`  · data=gearIcon=1,2,3,0-ui://hz0pqm7nyzn31w9zogh|ui://hz0pqm7nyzn31… · icon=hz0pqm7nyzn31w9zogh · xy=902,106 wh=40x40 · grp=Present · gear=Icon:Soldier
+- Group `Present`  · xy=877,82 wh=382x48 · grp=groupRight
+- ComboBox `boxLevel`  · data=title=7704----title=7705----title=7706----title=7707----titl… · xy=1090,85 wh=166x42 · grp=groupRight  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - Image `n0`  · xy=0,1 wh=166x40 · rel→boxLevel
+  - TextField `title`  · data=text=1006----<autogen-end>---- · xy=4,5 wh=124x32 · rel→n0
+  - Image `n2`  · xy=129,17 wh=16x9 · gear=Disp:button[up],Disp2:enable · rel→n0
+  - Image `n3`  · xy=129,17 wh=16x9 · gear=Disp:button[down],Disp2:enable · rel→n0
+  - Image `n4`  · xy=16,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- Component `txtDes`  · xy=883,134 wh=368x113 · grp=groupRight
+  - TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=367x218
+- Component `comAtk`  · xy=877,251 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+- Component `comDef`  · xy=1069,251 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=防御 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comHp`  · xy=877,286 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zoge · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=生命 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comSpeed`  · xy=1069,286 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogf · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=移速 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comBuildAtk`  · xy=877,321 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogc · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻城值 · xy=36,2 wh=64x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=100,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=103,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=100,2 wh=30x29 · rel→txtAttri
+- Component `comAtkDis`  · xy=1069,321 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nfhwu1w9zohz · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=射程 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Group `Attribute`  · xy=877,251 wh=382x102 · grp=groupRight
+- Component `Skill1`  · xy=877,359 wh=382x130 · grp=groupRight · gear=Disp:Category[特殊兵种]  · ctrl: `SkillType`[数值技能,机制技能]
+  - Image `bgDes`  · xy=0,0 wh=382x131
+  - Image `bgTitle`  · xy=0,0 wh=382x188
+  - TextField `txtType`  · data=text=5943----gearText=0,1-text_5943|text_11588----<autogen-e… · text=兵种专精 · xy=10,3 wh=70x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiaxhppq`  · xy=17,39 wh=356x83
+- Component `EquipSkill`  · xy=877,494 wh=382x124 · grp=n212 · gear=Disp:EquipSkill[是],Disp2:Category  · ctrl: `SkillType`[数值技能,机制技能] `Unlock`[否,是]
+  - Image `bgDes`  · xy=0,0 wh=382x124
+  - Image `bgTitle`  · xy=0,-1 wh=382x125
+  - TextField `txtType`  · data=gearText=0-none----<autogen-end>---- · text=专属技能 · xy=10,3 wh=92x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiwfmnry`  · xy=82,40 wh=292x79 · gear=Look:Unlock
+  - TextField `n7`  · text=装配1/4件橙装激活 · xy=186,3 wh=142x32 · gear=Disp:Unlock[否]
+  - Component `n8`  · xy=3,42 wh=128x126 · gear=Look:Unlock  · ctrl: `type`[主动技能,被动技能] `frame`[隐藏,红,黄,蓝]
+    - Image `n28`  · xy=22,21 wh=84x84 · gear=Disp:type[被动技能]
+    - extGLoader `icon`  · data=gearIcon=0,1-ui://gj0bpf4sh03seh|ui://gj0bpf4sh03seh----<aut… · icon=8j9fnm87oqpfvb3q9j · xy=64,63 wh=128x126 · gear=Size:type,Icon:type
+    - Image `n29`  · xy=0,0 wh=128x126 · gear=Disp:frame[红],Disp2:type
+    - Image `n30`  · xy=0,0 wh=128x126 · gear=Disp:frame[黄],Disp2:type
+    - Image `n31`  · xy=0,0 wh=128x126 · gear=Disp:frame[蓝],Disp2:type
+  - TextField `n9`  · data=text=3643----<autogen-end>---- · xy=289,2 wh=70x32 · gear=Disp:Unlock[是]
+- Component `BuildingUnlock`  · xy=877,494 wh=382x102 · grp=n212 · gear=Disp:LevelUnlock[未解锁等阶]  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Group `n212`  · xy=877,494 wh=0x0 · grp=groupRight
+- Image `n155`  · xy=877,630 wh=382x46 · grp=n146
+- TextField `n144`  · data=text=9056----gearText=12-text_6575-text_9056----<autogen-end… · text=已解锁 · xy=922,638 wh=70x32 · grp=n146 · gear=Color:LevelUnlock,Text:LevelUnlock
+- TextField `n145`  · data=text=12545----gearText=12-text_12546-text_12545----<autogen-… · text=可前往编队界面设置 · xy=1017,638 wh=180x32 · grp=n146 · gear=Disp:LevelUnlock[],Text:LevelUnlock · rel→n144
+- Group `n146`  · xy=877,630 wh=382x46 · grp=groupRight · gear=Disp:LevelUnlock[已解锁等阶,已失效]
+- Group `groupRight`  · xy=877,82 wh=382x594 · gear=Disp:wear[否] · rel→
+- Graph `AtkDetail`  · xy=793,251 wh=357x34 · rel→comAtk
+- Graph `DefDetail`  · xy=985,253 wh=357x34 · rel→comDef
+- Graph `guide1`  · xy=876,255 wh=381x122 · rel→
+- Graph `locationGuide1`  · xy=532,240 wh=0x0 · rel→guide1
+- Graph `locationGuide2`  · xy=495,558 wh=0x0
+- Graph `locationGuide3`  · xy=534,333 wh=0x0
+- Graph `locationGuide4`  · xy=534,236 wh=0x0
+- Graph `n197`  · xy=246,115 wh=629x235 · grp=n162 · gear=Size:wear
+- Button `bth`  · xy=244,106 wh=158x144 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,59 wh=30x32 · gear=Disp:wear[否] · rel→bth
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n165`  · xy=711,293 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n165
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=靴子 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n166`  · xy=246,293 wh=158x146 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,60 wh=30x32 · gear=Disp:wear[否] · rel→n166
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=护腕 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n167`  · xy=711,106 wh=158x152 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,63 wh=30x32 · gear=Disp:wear[否] · rel→n167
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=胸甲 · xy=50,116 wh=0x26 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Image `n211`  · xy=409,674 wh=318x32 · grp=n210
+- TextField `n208`  · data=text=15278----<autogen-end>---- · text=点击装备槽可进行打造和装配 · xy=432,674 wh=316x36 · grp=n210
+- Group `n210`  · xy=409,674 wh=339x36 · grp=n162 · gear=Disp:wear[否],Disp2:LevelUnlock · rel→
+- Group `n162`  · xy=244,106 wh=625x604 · gear=Disp:EquipSkill[是],Disp2:LevelUnlock · rel→
+- Button `bthGoForge`  · data=text=15277----<autogen-end>---- · title=打造装备 · xy=483,587 wh=128x128 · gear=Disp:wear[是],Disp2:LevelUnlock · rel→  · ctrl: `Button`[up,down,disable] `style`[黄,灰]
+  - Image `btn_yellow_00`  · xy=0,0 wh=128x48 · gear=Disp:style[黄],Disp2:Button · rel→bthGoForge
+  - Image `n8`  · xy=0,0 wh=128x48 · gear=Disp:style[灰],Disp2:Button · rel→bthGoForge
+  - Image `n7`  · xy=0,0 wh=128x122 · rel→bthGoForge
+  - Graph `effGet`  · xy=72,24 wh=1x1
+  - Image `n11`  · xy=6,88 wh=118x42
+  - TextField `title`  · text=打造装备 · xy=1,91 wh=128x34 · gear=Disp:Button[up,down,2,disable],Color:Button · rel→bthGoForge
+  - Component `comRedPoint`  · xy=142,3 wh=0x0
+- Component `n195`  · xy=837,88 wh=526x650 · gear=Disp:wear[是] · rel→  · ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+  - Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+  - TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+  - TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+  - TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+  - TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+  - Group `n49`  · xy=41,8 wh=382x35
+  - List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→n195
+  - Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+    - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+    - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+    - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+    - Graph `graphEff`  · xy=112,33 wh=0x0
+    - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+  - Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+    - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+    - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+    - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+  - Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+    - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+    - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+    - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+    - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+  - Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+  - TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+  - Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+    - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+    - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+    - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+    - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+      - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+      - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+      - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+      - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+      - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+      - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+      - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+      - Image `n8`  · xy=21,21 wh=76x76
+      - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+      - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+      - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+      - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+      - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+      - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+      - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+      - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+      - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+      - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+      - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+      - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+      - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+      - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+      - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+      - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+      - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+      - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+      - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+      - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+      - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+      - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+      - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+      - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+      - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+      - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+      - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+      - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+      - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+      - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+      - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+      - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+      - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+      - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+      - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+      - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+      - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+      - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+      - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+      - Graph `effNode`  · xy=53,53 wh=0x0
+      - Graph `effNew`  · xy=103,15 wh=0x0
+      - Graph `graphAni`  · xy=59,59 wh=0x0
+      - Graph `effPoint`  · xy=59,59 wh=0x0
+      - Graph `effReward`  · xy=53,53 wh=0x0
+      - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+      - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+      - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+      - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+      - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+      - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+      - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+      - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+      - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+      - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+      - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+      - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+      - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+      - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+      - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+      - Group `n68`  · xy=-3,-2 wh=31x60
+      - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+      - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+      - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+      - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+      - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+      - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+      - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+      - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+      - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+      - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+      - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+      - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+      - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+      - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+      - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+      - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+      - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+      - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+      - Graph `effClaim`  · xy=52,52 wh=0x0
+      - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+      - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+      - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+      - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+      - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+      - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+      - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+      - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+      - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+      - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+      - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+      - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+      - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+    - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+    - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+    - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+    - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+    - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+    - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+    - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+    - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+    - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+    - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+    - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+    - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+    - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+    - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+- Button `bthSplit`  · data=title=8858----<autogen-end>---- · title=分解 · xy=112,614 wh=70x70 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→bthSplit
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=8858----<autogen-end>---- · text=分解 · xy=11,44 wh=48x32 · rel→bthSplit
+- Graph `click`  · xy=4,5 wh=1321x713 · gear=Disp:LockTips[是] · rel→
+- Button `btnFilter`  · data=title=1255----<autogen-end>---- · title=筛选 · xy=1129,60 wh=130x34 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+  - Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→btnFilter
+  - Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+  - Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+  - TextField `title`  · text=筛选 · xy=65,17 wh=26x32 · rel→btnFilter
+- Component `copTips`  · xy=617,65 wh=509x317 · gear=Disp:LockTips[是] · rel→imgBg,
+  - Image `imgBg`  · xy=0,0 wh=510x333
+  - Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+  - TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+  - Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+  - Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+  - Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+  - Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+  - Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+  - Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+  - Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+  - TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+  - Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+  - Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+  - TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+  - Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+  - List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+  - Group `groupFilter`  · xy=1,98 wh=510x218
+  - Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+  - TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+  - Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+  - Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+  - TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+  - Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+  - Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+  - Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+  - Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+  - Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+  - Group `groupSort`  · xy=1,4 wh=508x83
+  - Image `imgArrow`  · xy=70,-6 wh=12x16
+
+---
+
+## ProgressBar1  `qivdqp`
+
+- Image `imgbgjdt`  · xy=0,0 wh=290x4 · rel→
+- Image `bar`  · xy=1,1 wh=288x2
+
+---
+
+## ProgressBar1(1)  `vb1grg`
+
+- Image `imgbgjdt`  · xy=0,0 wh=340x10 · rel→
+- Image `bar`  · xy=1,1 wh=338x8
+
+---
+
+## shuxing_text_upgrade  `ihs7lv`
+
+ctrl: `type`[物理攻击,防御,移速,攻城值]
+- Graph `n18`  · xy=38,0 wh=340x36
+- TextField `txtAttr`  · data=text=1357----<autogen-end>---- · xy=54,3 wh=44x29
+- TextField `txtCur`  · text=999999 · xy=239,3 wh=64x29 · rel→n16
+- Image `n16`  · xy=297,2 wh=32x32 · rel→txtNext
+- TextField `txtNext`  · text=9999 · xy=324,3 wh=44x29
+- Image `bgIcon`  · xy=1,0 wh=36x36
+- extGLoader `Icon`  · data=gearIcon=0,1,6,7-ui://hz0pqm7nyzn31w9zogd|ui://hz0pqm7nmbnel… · icon=hz0pqm7nyzn31w9zogd · xy=4,4 wh=28x28 · gear=Icon:type
+
+---
+
+## SoldierLvInfo  `do5rmk`
+
+- Label `n0`  · data=title=12542----<autogen-end>---- · title=兵种等级 · xy=-185,-75 wh=1280x720 · rel→  · ctrl: `Detail`[无,有]
+  - Image `bg1`  · xy=-170,-124 wh=1620x600 · rel→n0
+  - Graph `EffBg`  · data=uiEffect=1200191 · xy=581,340 wh=0x0
+  - Graph `maskBlockTouch`  · xy=185,75 wh=910x570 · rel→n7
+  - Image `n7`  · xy=185,75 wh=910x570 · rel→n0
+  - TextField `title`  · text=兵种等级 · xy=577,82 wh=124x42 · rel→n0
+  - Button `close`  · xy=1030,68 wh=68x68 · rel→n0  · ctrl: `button`[up,down] `bg`[无,有]
+    - Image `bgBtn`  · xy=12,12 wh=44x44 · gear=Disp:bg[有]
+    - Image `btnClose`  · xy=14,16 wh=40x36 · rel→close
+  - Button `btnWenhao`  · xy=205,77 wh=56x56 · gear=Disp:Detail[有] · rel→n0  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Image `line`  · xy=202,121 wh=284x6 · rel→n0
+- Label `bg1`  · xy=21,69 wh=160x39 · grp=n7
+  - Image `n5`  · xy=0,1 wh=160x36 · rel→bg1
+  - TextField `title`  · xy=75,4 wh=10x29 · rel→bg1
+- Label `bg2`  · xy=186,69 wh=698x39 · grp=n7
+  - Image `n5`  · xy=0,1 wh=698x36 · rel→bg2
+  - TextField `title`  · xy=344,4 wh=10x29 · rel→bg2
+- TextField `n8`  · data=text=12542----<autogen-end>---- · xy=55,73 wh=92x32 · grp=n7
+- TextField `n9`  · data=text=3644----<autogen-end>---- · xy=511,73 wh=48x32 · grp=n7
+- List `n2`  → item: `ui://p9jostjido5rml`  · xy=21,110 wh=862x430 · grp=n7
+- Group `n7`  · xy=21,69 wh=863x471
+
+---
+
+## SoldierUnlock  `shz8o9`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `Category`[普通兵种,特殊兵种]
+trans: `t0` `in` `t3`
+- Image `imgBg`  · xy=-170,-120 wh=1620x960
+- Image `n116`  · xy=65,-120 wh=1620x960 · rel→
+- extGLoader `imgSoldier`  · xy=589,392 wh=778x722 · rel→
+- Image `n129`  · data=src=ui/soldierup/txt_xbzjs.png----<autogen-end>---- · xy=1057,141 wh=276x68 · grp=n132 · gear=Disp:Category[特殊兵种]
+- Image `n129_add`  · data=src=ui/soldierup/txt_xbzjs.png----<autogen-end>---- · xy=1057,141 wh=276x68 · grp=n132 · gear=Disp:Category[特殊兵种]
+- Image `n128`  · xy=820,20 wh=466x248 · grp=n132
+- Image `n130`  · data=src=ui/soldierup/txt_bjsj.png----<autogen-end>---- · xy=1057,141 wh=236x60 · grp=n132 · gear=Disp:Category[普通兵种]
+- Image `n135_add`  · data=src=ui/soldierup/txt_bjsj.png----<autogen-end>---- · xy=1057,141 wh=236x60 · grp=n132 · gear=Disp:Category[普通兵种]
+- Graph `effPoint`  · data=uiEffect=12134 · xy=1053,143 wh=0x0 · grp=n132
+- Group `n132`  · xy=820,20 wh=466x248 · rel→
+- Image `line`  · xy=863,229 wh=382x48 · grp=groupRight
+- TextField `txtSoldierName`  · data=text=2966----<autogen-end>---- · xy=919,234 wh=56x36 · grp=Present
+- Image `bgIcon`  · xy=865,229 wh=48x48 · grp=Present
+- extGLoader `Icon`  · data=gearIcon=1,2,3,0-ui://hz0pqm7nyzn31w9zogh|ui://hz0pqm7nyzn31… · icon=hz0pqm7nyzn31w9zogh · xy=868,232 wh=40x40 · grp=Present · gear=Icon:Soldier
+- Group `Present`  · xy=865,229 wh=110x48 · grp=groupRight
+- Component `comAtk`  · xy=863,305 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻击 · xy=36,2 wh=44x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=80,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=83,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=80,2 wh=30x29 · rel→txtAttri
+- Component `comDef`  · xy=1055,305 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=防御 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comHp`  · xy=863,341 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zoge · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=生命 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comSpeed`  · xy=1055,341 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogf · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=移速 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Component `comBuildAtk`  · xy=863,377 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogc · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=攻城值 · xy=36,2 wh=64x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=100,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=103,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=100,2 wh=30x29 · rel→txtAttri
+- Component `comAtkDis`  · xy=1055,377 wh=190x32 · grp=Attribute  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=32,0 wh=158x32
+  - Image `bgIcon`  · xy=0,0 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nfhwu1w9zohz · xy=3,3 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2180----gearText=2,3,5,6,7,8,9-text_2177|text_2181|text… · text=射程 · xy=36,2 wh=24x29 · gear=Text:type
+  - RichTextField `txtBase`  · text=999 · xy=136,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=183,2 wh=32x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=138,1 wh=46x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=150,3 wh=14x29 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=183,2 wh=33x29 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=104,1 wh=80x31
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=60,3 wh=30x28 · grp=groupRange · gear=Disp:type[攻击距离]
+  - TextField `txtRange`  · data=text=10586----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=63,2 wh=0x24 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=60,2 wh=30x29 · rel→txtAttri
+- Group `Attribute`  · xy=863,305 wh=382x104 · grp=groupRight
+- Button `btnSetTroops`  · data=title=1001----<autogen-end>---- · title=确认 · xy=858,575 wh=392x68 · grp=groupRight  · ctrl: `button`[up,down,disabled]
+  - Image `n8`  · xy=0,0 wh=392x68 · gear=Disp:button[disabled] · rel→btnSetTroops
+  - Image `btn_blue_00`  · xy=0,0 wh=392x68 · gear=Disp:button[up,down] · rel→btnSetTroops
+  - TextField `title`  · text=确认 · xy=179,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+- Group `groupRight`  · xy=858,229 wh=392x414 · rel→
+
+---
+
+## text_xiangqing  `do5rml`
+
+- Image `bg1`  · xy=0,0 wh=160x42
+- Image `bg2`  · xy=164,0 wh=698x42
+- TextField `txtLv`  · text=1级 · xy=63,5 wh=35x32
+- TextField `labelBuff`  · data=text=12571----<autogen-end>---- · xy=276,21 wh=202x32
+- TextField `txtBuff`  · text=+3% · xy=846,5 wh=41x32
+
+---
+
+## vi/ButtonSoldierTab  `l8eusb`
+
+ctrl: `button`[up,down] `unlock`[已解锁,未解锁]
+- Image `btn00`  · xy=0,0 wh=220x60 · gear=Disp:button[up,2] · rel→
+- Image `btn01`  · xy=0,0 wh=220x60 · gear=Disp:button[down,3]
+- Graph `effPoint1`  · data=uiEffect=12121 · xy=110,30 wh=0x0 · gear=Disp:button[down] · rel→
+- extGLoader `icon`  · icon=p9jostjijd7won · xy=0,0 wh=220x60 · gear=Look:button
+- TextField `title`  · data=text=2965----<autogen-end>---- · xy=77,1 wh=118x59 · gear=Color:button · rel→
+- Component `comRedPoint`  · xy=212,3 wh=0x0 · rel→
+- Image `n11`  · xy=192,23 wh=22x14 · gear=Disp:unlock[未解锁]
+
+---
+
+## vi/ComSoldierAttri  `l8eusa`
+
+ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+- Graph `n76`  · xy=0,0 wh=190x41
+- Image `bgIcon`  · xy=0,4 wh=36x36
+- extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,7 wh=26x26 · gear=Icon:type
+- TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=攻击 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+- RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+- RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+- Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+- RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+- RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+- Group `groupNum`  · xy=122,7 wh=68x30
+- extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+- TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+- Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+
+---
+
+## TxtDes  `ku47r0`
+
+- TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=367x218
+
+---
+
+## vi/Main  `l8eus8`
+
+ctrl: `Soldier`[盾兵,弓兵,枪兵,骑兵] `Category`[普通兵种,特殊兵种] `FullLv`[未满级,已满级] `LevelUnlock`[已解锁等阶,未解锁等阶,已失效] `EquipSkill`[否,是] `wear`[否,是] `LockTips`[否,是] `Change`[否,是]
+trans: `t0` `in` `t3`
+- Image `imgBg`  · xy=-170,-120 wh=1620x960 · rel→
+- Image `n116`  · xy=65,-120 wh=1620x960 · rel→
+- Label `Title`  · data=title=5695----gearText=2,3,0-text_5696|text_5697|text_5698-t… · title=盾兵营 · xy=0,0 wh=1280x54 · gear=Text:Soldier · rel→  · ctrl: `Question`[隐藏,显示] `Transparency`[建筑界面,非建筑界面,科技升级界面,募兵所界面,编队界面,悬赏界面] `showLeftPanel`[展示,隐藏,背包] `resources`[全资源,仅元宝,仅主界面元宝,仅资源,仅联盟资源,大卡池卷和元宝,小卡池卷和元宝,不显示,仅内政经验,武将装备-强化装备,据城守坚玩法,贡献商店,武将装备-打造专武,钱庄,新手卷和元宝,联盟科技,武将装备专武强化,屯田,心愿招募,特效抽取,主城外观抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,武勋商店,福利商城,预备兵和粮草（征兵）,粮草(募兵所),武将装备-详情,建造烽火台（征工令）,建造地基,建造烽火台眼,礼赠月卡,赛季商店,图纸兑换,星石,精力相关,主线卡池和元宝,赛季卡池和元宝,S4+征兵,仅显示预备兵,福利商店每日礼包页面,bp兑换商店,战意技洗练,武勋商店（S5+）,步定乾坤活动,台湾限定商店1088,称谓评定-指挥,称谓评定-政务,cg皮肤抽取,战船部件改造,战船图纸洗练,士兵装备打造积分,星石抽取,钓鱼鱼饵,洗炼道具,跨服拍卖活动界面] `background`[长标题-全屏背景,短标题-透明背景] `accelerateType`[不显示,建筑加速,科技加速,征兵加速] `isShowCeShu`[否,是] `rechargeCost`[否,是] `Juntuan`[否,是] `showZizhong`[否,是]
+  - Image `bg_01`  · xy=-151,0 wh=632x48 · gear=Disp:background[短标题-透明背景],Disp2:showLeftPanel · rel→Title
+  - Image `bg_02`  · xy=-210,0 wh=1700x48 · gear=Disp:background[长标题-全屏背景] · rel→Title
+  - Image `bgHw`  · xy=94,0 wh=112x48 · grp=leftPanel
+  - RichTextField `title`  · text=盾兵营 · xy=122,6 wh=88x39 · grp=leftPanel
+  - Button `btnWenhao`  · xy=234,-2 wh=81x56 · grp=leftPanel · gear=Disp:Question[显示] · rel→title  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=40,28 wh=50x50 · gear=Color:button · rel→btnWenhao
+  - Group `leftPanel`  · xy=94,-2 wh=213x56 · gear=Disp:showLeftPanel[展示,背包]
+  - Component `ybBig`  · xy=1026,-1 wh=150x44 · gear=Disp:resources[仅主界面元宝] · rel→Title
+    - Image `n1`  · xy=32,22 wh=522x44
+    - Image `btnAdd`  · xy=98,0 wh=46x46
+    - TextField `quantity`  · text=30000 · xy=34,7 wh=63x29
+  - Button `btnItemBought`  · xy=893,8 wh=164x34 · gear=Disp:resources[跨服拍卖活动界面] · rel→Title  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `n9`  · xy=1,1 wh=162x32 · rel→title
+    - TextField `title`  · data=text=15395----<autogen-end>---- · xy=54,1 wh=92x32
+    - Image `n8`  · xy=23,4 wh=28x24
+  - Button `ls`  · icon=hz0pqm7nmono39 · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,17],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `mt`  · xy=1281,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nssacipkfkj · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `tk`  · icon=hz0pqm7nmono3a · xy=1401,5 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - Image `icon`  · xy=19,22 wh=40x40 · gear=XY:State,Size:State
+    - TextField `quantity`  · data=text=4037----gearText=1,6-text_4037|none----<autogen-end>---… · text=- · xy=36,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,20 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State · rel→icon
+  - Button `coin`  · icon=hz0pqm7ncrib4n · xy=1521,4 wh=120x44 · grp=groupPersonalRes · gear=Disp:resources[全资源,仅资源,建造地基],Disp2:Transparency  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[个人资源,联盟资源]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `icon`  · data=gearIcon=1-ui://hz0pqm7nwxwtlm8a0e----<autogen-end>---- · icon=hz0pqm7ncrib4n · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:Type
+    - TextField `quantity`  · data=text=4037----gearText=1,4-text_4037|none----<autogen-end>---… · text=- · xy=37,23 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Component `ybtec`  · xy=1641,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→ybtec
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yu_reak`  · xy=1281,5 wh=150x50 · grp=groupPersonalRes · gear=Disp:resources[仅资源,S4+征兵],Disp2:Transparency  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=142x24 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yu_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `acc`  · xy=1281,7 wh=150x43 · grp=groupPersonalRes · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速],Disp2:Transparency  · ctrl: `accelerateType`[建筑加速,科技加速,征兵加速]
+    - Image `n140`  · xy=1,8 wh=146x24 · grp=groupAcce
+    - TextField `n133`  · text=00:00:00 · xy=34,5 wh=78x29 · grp=groupAcce
+    - Image `n138`  · xy=8,10 wh=20x20 · grp=groupAcce
+    - Group `groupAcce`  · xy=1,5 wh=146x29 · grp=n156 · gear=Disp:accelerateType[建筑加速,科技加速,征兵加速]
+    - Group `n156`  · xy=1,5 wh=146x29
+    - Button `n153`  · xy=110,-1 wh=43x43 · rel→n133  · ctrl: `button`[up,down,over,selectedOver]
+      - Image `n0`  · xy=6,6 wh=31x31 · rel→n153
+      - Component `comRedPoint`  · xy=33,10 wh=0x0 · rel→n153
+  - Group `groupPersonalRes`  · xy=1281,4 wh=0x0 · grp=n50 · rel→n49
+  - Component `Fangshi`  · xy=1281,4 wh=150x44 · grp=n50 · gear=Disp:resources[钱庄]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ntt0dipkffg · xy=14,20 wh=40x40
+  - Component `db`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城],Disp2:rechargeCost
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7ni0e11w9zonj · xy=16,20 wh=40x40
+  - Component `wjj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nmxawlm8a2y · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwd`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[大卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7n9s6u1w9zok9 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `zwx`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池专武卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=34,22 wh=86x32 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nngo41w9zokk · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `chapterpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[主线卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7np2pw1w9zoo3 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `seasonpool`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[赛季卡池和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=8j9fnm87og0qvb3q71 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `sbj`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[小卡池卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n8`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - Image `n9`  · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=9999999999 · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+  - Component `zxl`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[新手卷和元宝]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=103x29 · gear=Disp:cost[显示]
+    - extGLoader `n1`  · icon=hz0pqm7nc6gi1w9zoh2 · xy=14,20 wh=40x40 · gear=Disp:cost[显示]
+  - Component `jinqi`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[福利商店每日礼包页面]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→jinqi
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb`  · xy=1281,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=0,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=17,20 wh=50x50 · rel→yb
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `yb_reak`  · xy=1431,4 wh=150x50 · grp=n49 · gear=Disp:resources[全资源,仅元宝,大卡池卷和元宝,小卡池卷和元宝,新手卷和元宝,特效抽取,大卡池专武卷和元宝,小卡池专武卷和元宝,福利商城,主线卡池和元宝,赛季卡池和元宝,福利商店每日礼包页面,bp兑换商店,步定乾坤活动,台湾限定商店1088,cg皮肤抽取,星石抽取]  · ctrl: `add`[无加号,有加号]
+    - Image `n5`  · xy=1,22 wh=128x22 · gear=Size:add
+    - Image `n1`  · xy=15,19 wh=50x50 · rel→yb_reak
+    - Button `btnAdd`  · xy=-8,2 wh=152x50 · gear=Disp:add[有加号] · rel→n1  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=123,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=74,7 wh=73x29 · rel→n1
+  - Component `jfjf`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[心愿招募]  · ctrl: `c1`[将符积分,专武积分] `add`[无加号,有加号]
+    - Image `n6`  · xy=65,22 wh=144x24
+    - Button `btnAdd`  · xy=-18,8 wh=154x36 · gear=Disp:add[有加号] · rel→jfjf  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,4 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7nv6dm1w9zokb----<autogen-end>---- · icon=hz0pqm7nwni81w9zok1 · xy=7,21 wh=52x52 · gear=Icon:c1
+    - Button `btnWeaponStore`  · xy=99,-6 wh=56x56 · gear=Disp:c1[专武积分]  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `lcjf`  · xy=1731,4 wh=150x44 · grp=n49 · gear=Disp:resources[福利商城,福利商店每日礼包页面]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7npp8s1w9zoit · xy=15,25 wh=40x40
+  - Component `givegift_s`  · xy=1281,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zoml · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `givegift_l`  · xy=1431,5 wh=150x44 · grp=n49 · gear=Disp:resources[礼赠月卡]  · ctrl: `type`[小月卡,大月卡]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=0,0 wh=150x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=81,21 wh=73x29
+    - extGLoader `n1`  · data=gearIcon=1-ui://hz0pqm7ncia71w9zomm----<autogen-end>---- · icon=hz0pqm7ncia71w9zomm · xy=17,20 wh=40x40 · gear=Icon:type
+  - Component `jl`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[精力相关]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nh03s1w9zonm · xy=16,22 wh=40x40
+    - Button `btnWeaponStore`  · xy=97,-6 wh=56x56  · ctrl: `button`[up,down]
+      - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnWeaponStore
+  - Component `comyy`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,0 wh=40x40
+  - Component `comjy`  · xy=1731,6 wh=150x44 · grp=n49 · gear=Disp:resources[bp兑换商店]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=75,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=-6,-1 wh=40x40
+  - Component `zyj`  · xy=1281,6 wh=150x44 · grp=n49 · gear=Disp:resources[战意技洗练]  · ctrl: `cost`[显示,隐藏] `type`[隐身,陷坑,无敌护盾,穿透矛,禁锢箭,英魂附体,无畏冲锋,治愈]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorj · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n265`  · xy=1581,4 wh=150x44 · grp=n49 · gear=Disp:resources[步定乾坤活动]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=36x34
+  - Component `n266`  · xy=1581,3 wh=150x44 · grp=n49 · gear=Disp:resources[台湾限定商店1088]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - Image `n7`  · xy=0,5 wh=114x114
+  - Component `shipGZ`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船部件改造]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nigbc1w9zorr · xy=5,5 wh=114x114 · gear=Disp:cost[显示]
+  - Component `n284`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[士兵装备打造积分]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nleeu1w9zorw · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `shipRageXL`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[战船图纸洗练]  · ctrl: `cost`[显示,隐藏] `type`[贯日刃,定军矢,战魂引,巨石,反伤盾,火箭,毒雾,加速盾]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `quantity`  · xy=76,22 wh=73x29 · gear=Disp:cost[显示]
+    - extGLoader `icon`  · icon=hz0pqm7nh5ln1w9zos8 · xy=5,5 wh=114x114 · gear=Icon:type
+  - Component `n287`  · xy=1281,4 wh=150x44 · grp=n49 · gear=Disp:resources[钓鱼鱼饵]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7niigj1w9zos7 · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comRefine`  · xy=1281,3 wh=150x44 · grp=n49 · gear=Disp:resources[洗炼道具]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=hz0pqm7nigbc1w9zorq · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+  - Component `comJewelRaffle`  · xy=1431,4 wh=150x44 · grp=n49 · gear=Disp:resources[星石抽取]  · ctrl: `cost`[显示,隐藏]
+    - Image `n6`  · xy=65,22 wh=126x24 · gear=Disp:cost[显示]
+    - TextField `txtNum`  · text=9999 · xy=37,4 wh=52x34
+    - extGLoader `n1`  · icon=8j9fnm87nfyb1sefwfo · xy=13,22 wh=44x46 · gear=Disp:cost[显示]
+    - Button `btnAdd`  · xy=-19,4 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Group `n49`  · xy=1281,4 wh=0x0 · grp=n50 · rel→Title
+  - Component `GiftRes_2`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok2 · xy=14,20 wh=40x40
+  - Component `GiftRes_1`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[特效抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok5 · xy=11,21 wh=40x40
+  - Component `GiftRes_3`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7niob61w9zok3 · xy=17,20 wh=40x40
+  - Component `GiftRes_4`  · xy=1451,3 wh=150x44 · grp=n185 · gear=Disp:resources[主城外观抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Component `GiftRes_5`  · xy=1281,3 wh=150x44 · grp=n185 · gear=Disp:resources[cg皮肤抽取]
+    - Image `n6`  · xy=65,22 wh=126x24
+    - Button `btnAdd`  · xy=-22,5 wh=154x44  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=124,8 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=34,22 wh=86x32
+    - extGLoader `n1`  · icon=hz0pqm7nsx651w9zori · xy=19,20 wh=40x40
+  - Group `n185`  · xy=1281,3 wh=0x0 · grp=n50
+  - Group `n50`  · xy=1281,3 wh=0x1 · gear=Disp:resources[] · rel→Title
+  - Button `btbJuntuan`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbBingFu`  · icon=hz0pqm7nmono39 · xy=1259,2 wh=120x45 · grp=groupZB · gear=Disp:resources[S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚] `Type`[盾兵虎符,弓兵兵符,骑兵兵符,军团虎符]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=65,23 wh=14x29 · gear=Color:enough,Text:State
+    - Image `n7`  · xy=-4,8 wh=33x32 · gear=Disp:Type[盾兵虎符]
+    - Image `n9`  · xy=-4,8 wh=33x32 · gear=Disp:Type[弓兵兵符]
+    - Image `n11`  · xy=-4,8 wh=33x32 · gear=Disp:Type[骑兵兵符]
+    - Image `n12`  · xy=0,7 wh=33x32 · gear=Disp:Type[军团虎符]
+  - Button `btbZizhong`  · icon=hz0pqm7nmono39 · xy=1259,3 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:showZizhong  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=8j9fnm87clac1sefwe1 · xy=18,24 wh=32x32 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbFood`  · icon=hz0pqm7nmono39 · xy=1379,2 wh=120x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7ncrib49 · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `btbLeftYbb`  · xy=1499,2 wh=121x45 · grp=groupZB · gear=Disp:resources[预备兵和粮草（征兵）,S4+征兵,仅显示预备兵],Disp2:Juntuan  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - TextField `quantity`  · data=text=4037----gearText=1,8-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+    - Image `n6`  · xy=5,9 wh=28x28
+  - Group `groupZB`  · xy=1259,2 wh=0x0 · gear=Disp:resources[预备兵和粮草（征兵）,粮草(募兵所),S4+征兵,仅显示预备兵] · rel→Title
+  - Component `exp_neizheng`  · xy=1117,4 wh=150x36 · gear=Disp:resources[仅内政经验] · rel→Title
+    - TextField `quantity`  · text=9999999 · xy=147,18 wh=80x32 · rel→exp_neizheng
+    - extGLoader `Icon`  · icon=hz0pqm7nsw9lipkful · xy=49,18 wh=36x36 · rel→quantity
+  - TextField `n23`  · data=text=11232----<autogen-end>---- · xy=447,9 wh=0x29 · grp=n29
+  - TextField `n26`  · data=text=11233----<autogen-end>---- · xy=1175,8 wh=0x29 · grp=n29
+  - TextField `n30`  · data=text=11215----<autogen-end>----text=4154 · xy=1092,14 wh=0x32 · grp=n29
+  - TextField `n31`  · xy=1194,14 wh=26x34 · grp=n29
+  - Group `n29`  · xy=447,8 wh=365x40 · gear=Disp:resources[不显示] · rel→ls
+  - Button `Return2`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Button `Return`  · xy=27,3 wh=170x80 · gear=Disp:showLeftPanel[展示,背包] · rel→Title  · ctrl: `button`[up,down]
+    - Image `return_00`  · xy=2,2 wh=84x38
+  - Component `n248`  · xy=1259,27 wh=150x44 · grp=groupUnion · gear=Disp:resources[建造烽火台（征工令）]  · ctrl: `cost`[显示,隐藏]
+    - Image `n5`  · xy=67,22 wh=114x24 · gear=Disp:cost[显示]
+    - Image `n6`  · xy=20,21 wh=40x40 · gear=Disp:cost[显示]
+    - TextField `quantity`  · text=1/3 · xy=107,22 wh=30x29 · gear=Disp:cost[显示]
+  - Button `lmlc`  · xy=1259,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟资源] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=1-ui://hz0pqm7no6x8ipkfuu----<autogen-end>---- · icon=hz0pqm7no6x8ipkfuu · xy=18,22 wh=38x38 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=gearText=1,8-text_4037|none----<autogen-end>---- · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmmc`  · xy=1409,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源,建造烽火台（征工令）,建造烽火台眼]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7no6x8ipkfuv · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Button `lmtb`  · xy=1499,26 wh=120x44 · grp=groupUnion · gear=Disp:resources[仅联盟资源]  · ctrl: `enough`[资源充足,资源不足,资源增益] `type`[个人资源,联盟木材,联盟铜币] `bg`[有底,无底] `State`[标题界面,主界面,据城守坚]
+    - Image `bgNumTitle`  · xy=0,11 wh=110x24 · gear=Disp:bg[有底]
+    - extGLoader `loaderIcon`  · data=gearIcon=0,1,9-ui://hz0pqm7nssacipkfkj|ui://hz0pqm7no6x8ipkf… · icon=hz0pqm7nwxwtlm8a0e · xy=18,22 wh=40x40 · gear=XY:State,Size:State,Icon:type
+    - TextField `quantity`  · data=text=4037----gearText=1,2-text_4037|none----<autogen-end>---… · text=- · xy=35,22 wh=14x29 · gear=XY:State,Color:enough,Text:State
+    - TextField `speed`  · xy=35,11 wh=0x0 · gear=Disp:State[主界面],Color:enough,FontSz:State
+  - Group `groupUnion`  · xy=1259,26 wh=0x0 · rel→Title
+  - Image `n74`  · xy=708,15 wh=170x24 · grp=n214
+  - Button `btnContriTips`  · xy=834,0 wh=56x56 · grp=n214  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnContriTips
+  - TextField `txtContriCnt`  · text=99999999 · xy=795,27 wh=99x34 · grp=n214
+  - extGLoader `iconContri`  · icon=hz0pqm7nytlhlm89zr · xy=707,6 wh=40x40 · grp=n214
+  - Graph `guide1`  · xy=708,5 wh=172x43 · grp=n214 · rel→btnContriTips
+  - Group `n214`  · xy=707,0 wh=183x56 · grp=groupContri
+  - ProgressBar `proDailyLimit`  · xy=1082,13 wh=149x26 · grp=groupContri
+    - Graph `imgBlueBg`  · xy=0,0 wh=149x26 · rel→proDailyLimit
+    - Graph `bar`  · xy=1,1 wh=74x24 · rel→proDailyLimit
+  - TextField `n218`  · data=text=11234----<autogen-end>---- · xy=1079,26 wh=92x32 · grp=groupContri
+  - TextField `txtDailyLimit`  · text=15000/15000 · xy=1156,26 wh=141x32 · grp=groupContri
+  - Group `groupContri`  · xy=707,0 wh=524x56 · gear=Disp:resources[贡献商店] · rel→Title
+  - extGLoader `n226`  · icon=25tg4wtvoczvipkfmx · xy=1255,61 wh=106x106 · grp=n223 · rel→n222
+  - TextField `n222`  · data=text=11235----<autogen-end>---- · xy=1540,78 wh=246x32 · grp=n223
+  - Group `n223`  · xy=1255,61 wh=285x106 · grp=groupSpStr
+  - TextField `txtOwnCnt4`  · text=999999 · xy=1600,94 wh=69x32 · grp=groupSpStr
+  - Group `groupSpStr`  · xy=1255,61 wh=345x106 · grp=groupSteel · gear=Disp:resources[武将装备-打造专武,武将装备专武强化]
+  - Component `comStrStone`  · xy=1255,26 wh=193x44 · grp=groupSteel · gear=Disp:resources[武将装备-强化装备,武将装备-详情]
+    - Image `n6`  · xy=-9,22 wh=200x24 · rel→n1
+    - extGLoader `n1`  · icon=hz0pqm7nvvnv1w9zog9 · xy=-6,21 wh=40x40 · rel→n8
+    - TextField `txtOwnCnt`  · text=9999999 · xy=160,22 wh=80x32
+    - TextField `n8`  · data=text=8370----<autogen-end>---- · xy=4,22 wh=70x32 · rel→txtOwnCnt
+    - Button `btnAdd`  · xy=41,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+  - Component `comChangeStone`  · xy=1468,26 wh=220x44 · grp=groupSteel · gear=Disp:resources[武将装备-详情]
+    - Image `n6`  · xy=2,22 wh=211x24
+    - extGLoader `n1`  · icon=hz0pqm7nwts21w9zogy · xy=11,21 wh=40x40
+    - TextField `n8`  · data=text=8371----<autogen-end>---- · xy=33,22 wh=70x32
+    - Button `btnAdd`  · xy=66,2 wh=150x50  · ctrl: `button`[up,down]
+      - Image `n0`  · xy=122,11 wh=20x20 · gear=Color:button · rel→btnAdd
+    - TextField `quantity`  · xy=190,22 wh=80x32
+  - Group `groupSteel`  · xy=1255,26 wh=0x0 · rel→Title
+  - Image `n177`  · xy=1117,25 wh=236x30 · grp=n162 · rel→n160
+  - Image `n179`  · xy=1008,5 wh=40x40 · grp=n160 · rel→txtCeShu
+  - TextField `txtCeShu`  · data=text=8581----<autogen-end>---- · xy=1138,25 wh=92x32 · grp=n160 · rel→txttxtCeShuNum
+  - TextField `txttxtCeShuNum`  · data=text=3792----<autogen-end>---- · xy=1151,25 wh=13x32 · grp=n160 · rel→txtCeShuLine
+  - TextField `txtCeShuLine`  · data=text=3221----<autogen-end>---- · xy=1159,25 wh=13x32 · grp=n160 · rel→txtCeShuLimit
+  - TextField `txtCeShuLimit`  · data=text=5973----<autogen-end>---- · xy=1191,25 wh=26x32 · grp=n160
+  - Group `n160`  · xy=1008,5 wh=183x40 · grp=n162
+  - Button `btnCeShu`  · xy=1187,-3 wh=56x56 · grp=n162  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnCeShu
+  - Group `n162`  · xy=999,-3 wh=244x56 · grp=groupCeShu
+  - Image `n163`  · xy=1064,49 wh=348x146 · grp=groupTipsCeShu
+  - Image `n164`  · xy=902,85 wh=322x1 · grp=groupTipsCeShu
+  - TextField `n165`  · data=text=8426----<autogen-end>---- · xy=1064,70 wh=70x32 · grp=groupTipsCeShu
+  - TextField `n166`  · data=text=8441----<autogen-end>---- · xy=1064,102 wh=324x29 · grp=groupTipsCeShu
+  - Graph `n167`  · xy=897,120 wh=334x33 · grp=groupCdCeShu
+  - TextField `n168`  · data=text=8582----<autogen-end>---- · xy=903,136 wh=224x29 · grp=groupCdCeShu
+  - TextField `n169`  · text=01:00:00 · xy=1227,137 wh=76x29 · grp=groupCdCeShu
+  - Group `groupCdCeShu`  · xy=897,120 wh=334x33 · grp=groupTipsCeShu
+  - Graph `n171`  · xy=897,157 wh=334x33 · grp=groupTimeCountCeShu
+  - TextField `n172`  · data=text=8583----<autogen-end>---- · xy=903,173 wh=232x29 · grp=groupTimeCountCeShu
+  - TextField `n173`  · text=01:00:00 · xy=1227,173 wh=76x29 · grp=groupTimeCountCeShu
+  - Group `groupTimeCountCeShu`  · xy=897,157 wh=334x33 · grp=groupTipsCeShu
+  - Group `groupTipsCeShu`  · xy=890,49 wh=348x146 · grp=groupCeShu · gear=Disp:isShowCeShu[是]
+  - Group `groupCeShu`  · xy=890,-3 wh=353x198 · gear=Disp:resources[屯田] · rel→Title
+  - Image `n192`  · xy=1104,14 wh=140x24 · grp=groupPVPPoint
+  - Button `btnPointTips`  · xy=1212,-2 wh=56x56 · grp=groupPVPPoint  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnPointTips
+  - TextField `txtPointCnt`  · text=99999999 · xy=1181,25 wh=83x29 · grp=groupPVPPoint
+  - extGLoader `iconPoint`  · icon=hz0pqm7nsw9lipkful · xy=1103,6 wh=40x40 · grp=groupPVPPoint
+  - Graph `guidePoint`  · xy=1086,3 wh=172x43 · grp=groupPVPPoint · rel→btnPointTips
+  - Group `groupPVPPoint`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[武勋商店,武勋商店（S5+）] · rel→Title
+  - Image `n259`  · xy=904,14 wh=150x24 · grp=groupPVPPoint2
+  - TextField `txtPointCnt2`  · text=99999999 · xy=981,25 wh=93x29 · grp=groupPVPPoint2
+  - extGLoader `iconPoint2`  · icon=gylc95zpiffx2c · xy=903,3 wh=40x40 · grp=groupPVPPoint2
+  - Graph `guidePoint2`  · xy=886,3 wh=172x43 · grp=groupPVPPoint2
+  - Group `groupPVPPoint2`  · xy=886,3 wh=172x43 · gear=Disp:resources[武勋商店（S5+）] · rel→Title
+  - Image `n229`  · xy=1104,14 wh=140x24 · grp=groupSeason
+  - TextField `txtSeason`  · text=99999999 · xy=1182,25 wh=83x29 · grp=groupSeason
+  - Button `btnSeason`  · xy=1212,-2 wh=56x56 · grp=groupSeason  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnSeason
+  - extGLoader `iconSeason`  · icon=hz0pqm7n9bl11w9zon1 · xy=1103,6 wh=40x40 · grp=groupSeason
+  - Graph `guideSeason`  · xy=1086,4 wh=172x43 · grp=groupSeason
+  - Group `groupSeason`  · xy=1086,-2 wh=182x56 · gear=Disp:resources[赛季商店] · rel→Title
+  - Image `n242`  · xy=1103,13 wh=140x24 · grp=groupJewelMoney
+  - TextField `txtJewelMoneyNum`  · text=99999999 · xy=1187,23 wh=83x29 · grp=groupJewelMoney
+  - extGLoader `iconJewelMoneyNum`  · icon=hz0pqm7nekxw1w9zona · xy=1102,9 wh=38x38 · grp=groupJewelMoney
+  - Graph `guideJewelMoneyNum`  · xy=1085,3 wh=172x43 · grp=groupJewelMoney
+  - Group `groupJewelMoney`  · xy=1085,3 wh=172x44 · gear=Disp:resources[星石] · rel→Title
+  - Image `n267`  · xy=1060,13 wh=170x24 · grp=groupVote
+  - extGLoader `n280`  · xy=1057,4 wh=144x144 · grp=groupVote · gear=Disp:resources[称谓评定-指挥,称谓评定-政务],Icon:resources
+  - Button `btnVoteiTips`  · xy=1190,-2 wh=56x56 · grp=groupVote  · ctrl: `button`[up,down]
+    - Image `btn_tishi`  · xy=28,28 wh=50x50 · gear=Color:button · rel→btnVoteiTips
+  - TextField `txtVoteCnt`  · text=99999999 · xy=1097,8 wh=99x34 · grp=groupVote
+  - Group `groupVote`  · xy=1057,-2 wh=189x150 · gear=Disp:resources[称谓评定-指挥,称谓评定-政务] · rel→Title
+- Graph `LvUpReturn`  · xy=19,6 wh=167x41
+- extGLoader `imgSoldier`  · xy=589,392 wh=778x722 · gear=XY:wear,Size:wear · rel→
+- Graph `eff`  · xy=640,720 wh=0x0
+- Image `n153`  · xy=30,100 wh=222x36 · grp=n152
+- TextField `n150`  · data=text=12565----<autogen-end>---- · xy=30,103 wh=104x29 · grp=n152
+- TextField `n151`  · data=text=7708----<autogen-end>---- · xy=206,103 wh=44x29 · grp=n152
+- Group `n152`  · xy=30,100 wh=222x36 · gear=Disp:Change[否] · rel→
+- Image `n198`  · xy=29,78 wh=222x58 · grp=n201
+- ComboBox `n204`  · title=骑兵营 · xy=131,98 wh=138x42 · grp=n201  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - TextField `title`  · data=text=1006----<autogen-end>---- · text=骑兵营 · xy=16,5 wh=70x32
+  - Image `n2`  · xy=97,17 wh=16x9 · gear=Disp:button[up],Disp2:enable
+  - Image `n3`  · xy=95,10 wh=20x24
+  - Image `n4`  · xy=7,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- TextField `n207`  · text=兵阶： · xy=32,79 wh=64x29 · grp=n201
+- TextField `n200`  · data=text=7708----<autogen-end>---- · xy=202,78 wh=44x29 · grp=n201
+- Group `n201`  · xy=29,78 wh=240x62 · gear=Disp:Change[是] · rel→
+- List `listSoldier`  → item: `ui://p9jostjil8eusb`  · xy=29,144 wh=223x374 · rel→
+- Button `btnSetTroops`  · title=编队 · xy=33,614 wh=70x70 · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→btnSetTroops
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=5033----<autogen-end>---- · text=编队 · xy=11,44 wh=48x32 · rel→btnSetTroops
+- Component `BuildingUnlock2`  · xy=877,607 wh=382x102 · grp=groupRight · gear=Disp:LevelUnlock[未解锁等阶],Disp2:EquipSkill  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock2
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Image `bgTitle`  · xy=877,62 wh=382x47 · grp=Present
+- TextField `txtSoldierName`  · data=text=2966----<autogen-end>---- · xy=931,86 wh=162x29 · grp=Present
+- Image `bgIcon`  · xy=878,62 wh=48x48 · grp=Present
+- extGLoader `Icon`  · data=gearIcon=1,2,3,0-ui://hz0pqm7nyzn31w9zogh|ui://hz0pqm7nyzn31… · icon=hz0pqm7nyzn31w9zogh · xy=902,86 wh=40x40 · grp=Present · gear=Icon:Soldier
+- Group `Present`  · xy=877,62 wh=382x48 · grp=groupRight
+- ComboBox `boxLevel`  · data=title=7704----title=7705----title=7706----title=7707----titl… · xy=1090,65 wh=166x42 · grp=groupRight  · ctrl: `button`[up,down] `Tag`[全部,未选中,选中] `enable`[有下拉,无下拉]
+  - Image `n0`  · xy=0,1 wh=166x40 · rel→boxLevel
+  - TextField `title`  · data=text=1006----<autogen-end>---- · xy=4,5 wh=124x32 · rel→n0
+  - Image `n2`  · xy=129,17 wh=16x9 · gear=Disp:button[up],Disp2:enable · rel→n0
+  - Image `n3`  · xy=129,17 wh=16x9 · gear=Disp:button[down],Disp2:enable · rel→n0
+  - Image `n4`  · xy=16,13 wh=18x20 · gear=Disp:Tag[选中],Disp2:button
+- Component `txtDes`  · xy=883,110 wh=368x113 · grp=groupRight
+  - TextField `txtDes`  · text=兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，兵种介绍，… · xy=0,0 wh=367x218
+- Component `comAtk`  · xy=877,220 wh=190x41 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogd · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=攻击 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Component `comDef`  · xy=1069,220 wh=190x41 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nmbnelm89y5 · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=防御 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Component `comHp`  · xy=877,263 wh=190x32 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zoge · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=生命 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Component `comSpeed`  · xy=1069,263 wh=190x41 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogf · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=移速 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Component `comBuildAtk`  · xy=877,306 wh=190x41 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nyzn31w9zogc · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=攻城值 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Component `comAtkDis`  · xy=1069,306 wh=190x41 · grp=Attribute · rel→n76  · ctrl: `type`[物理攻击,防御,移速,攻城值,血量,攻击距离,负重,嘲讽系数] `hasBonus`[有加成,无加成] `range`[近战,远程]
+  - Graph `n76`  · xy=0,0 wh=190x41
+  - Image `bgIcon`  · xy=0,4 wh=36x36
+  - extGLoader `Icon`  · data=gearIcon=0,2,3,5,6,7,8,9-ui://hz0pqm7nyzn31w9zogd|ui://hz0pq… · icon=hz0pqm7nfhwu1w9zohz · xy=3,7 wh=26x26 · gear=Icon:type
+  - TextField `txtAttri`  · data=text=2041----gearText=0,2,3,5,6,7,8,9-text_2041|text_2177|te… · text=射程 · xy=31,0 wh=70x40 · gear=Size:type,Text:type
+  - RichTextField `txtBase`  · text=999 · xy=150,8 wh=28x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→n81
+  - RichTextField `txtBase1`  · text=999 · xy=189,8 wh=51x29 · grp=groupNum · gear=Disp:hasBonus[无加成]
+  - Graph `n81`  · xy=152,7 wh=38x30 · grp=groupNum · rel→n1
+  - RichTextField `n1`  · data=text=2969----<autogen-end>---- · xy=162,9 wh=12x24 · grp=groupNum · gear=Disp:hasBonus[有加成] · rel→txtBonus
+  - RichTextField `txtBonus`  · text=900 · xy=189,8 wh=29x24 · grp=groupNum · gear=Disp:hasBonus[有加成]
+  - Group `groupNum`  · xy=122,7 wh=68x30
+  - extGLoader `range`  · icon=p9jostjij5onq3 · xy=97,8 wh=27x25 · grp=groupRange · gear=Disp:type[攻击距离] · rel→txtRange
+  - TextField `txtRange`  · data=text=10585----gearText=1-text_10586-text_10585----<autogen-e… · text=近 · xy=100,7 wh=22x26 · grp=groupRange · gear=Disp:type[攻击距离],Text:range
+  - Group `groupRange`  · xy=97,7 wh=27x26 · rel→txtAttri
+- Group `Attribute`  · xy=877,220 wh=382x127 · grp=groupRight
+- Component `Skill1`  · xy=877,349 wh=382x130 · grp=groupRight · gear=Disp:Category[特殊兵种]  · ctrl: `SkillType`[数值技能,机制技能]
+  - Image `bgDes`  · xy=0,0 wh=382x131
+  - Image `bgTitle`  · xy=0,0 wh=382x188
+  - TextField `txtType`  · data=text=5943----gearText=0,1-text_5943|text_11588----<autogen-e… · text=兵种专精 · xy=10,3 wh=70x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiaxhppq`  · xy=17,39 wh=356x83
+- Component `EquipSkill`  · xy=877,481 wh=382x124 · grp=groupRight · gear=Disp:EquipSkill[是]  · ctrl: `SkillType`[数值技能,机制技能] `Unlock`[否,是]
+  - Image `bgDes`  · xy=0,0 wh=382x124
+  - Image `bgTitle`  · xy=0,-1 wh=382x125
+  - TextField `txtType`  · data=gearText=0-none----<autogen-end>---- · text=专属技能 · xy=10,3 wh=92x32 · gear=Text:SkillType
+  - List `n6`  → item: `ui://p9jostjiwfmnry`  · xy=82,40 wh=292x79 · gear=Look:Unlock
+  - TextField `n7`  · text=装配1/4件橙装激活 · xy=186,3 wh=142x32 · gear=Disp:Unlock[否]
+  - Component `n8`  · xy=3,42 wh=128x126 · gear=Look:Unlock  · ctrl: `type`[主动技能,被动技能] `frame`[隐藏,红,黄,蓝]
+    - Image `n28`  · xy=22,21 wh=84x84 · gear=Disp:type[被动技能]
+    - extGLoader `icon`  · data=gearIcon=0,1-ui://gj0bpf4sh03seh|ui://gj0bpf4sh03seh----<aut… · icon=8j9fnm87oqpfvb3q9j · xy=64,63 wh=128x126 · gear=Size:type,Icon:type
+    - Image `n29`  · xy=0,0 wh=128x126 · gear=Disp:frame[红],Disp2:type
+    - Image `n30`  · xy=0,0 wh=128x126 · gear=Disp:frame[黄],Disp2:type
+    - Image `n31`  · xy=0,0 wh=128x126 · gear=Disp:frame[蓝],Disp2:type
+  - TextField `n9`  · data=text=3643----<autogen-end>---- · xy=289,2 wh=70x32 · gear=Disp:Unlock[是]
+- Component `BuildingUnlock`  · xy=877,508 wh=382x102 · grp=groupRight · gear=Disp:LevelUnlock[未解锁等阶],Disp2:EquipSkill  · ctrl: `unlock`[未解锁,已解锁]
+  - Image `bg1`  · xy=0,0 wh=382x102 · grp=Group
+  - Graph `bg2`  · xy=9,8 wh=86x86 · grp=Group
+  - Graph `bg3`  · xy=109,9 wh=264x33 · grp=Group
+  - TextField `txtBuildingName`  · data=text=1288----<autogen-end>---- · xy=109,25 wh=92x32 · grp=Group
+  - extGLoader `Building`  · icon=hz0pqm7nmo4wipkfsq · xy=11,10 wh=82x82 · grp=Group
+  - TextField `txtLv`  · text=5级 · xy=344,25 wh=37x32 · grp=Group · rel→BuildingUnlock
+  - Button `n49`  · data=title=6858----<autogen-end>---- · title=前往升级 · xy=108,55 wh=266x38 · grp=Group  · ctrl: `Button`[up,down,disable]
+    - Image `n0`  · xy=0,0 wh=266x38 · gear=Look:Button · rel→n49
+    - TextField `title`  · text=前往升级 · xy=133,18 wh=84x29 · rel→n49
+  - Group `Group`  · xy=0,0 wh=382x102 · gear=Disp:unlock[未解锁]
+- Image `n155`  · xy=877,623 wh=382x62 · grp=n146
+- TextField `n144`  · data=text=9056----gearText=12-text_6575-text_9056----<autogen-end… · text=已解锁 · xy=977,623 wh=178x32 · grp=n146 · gear=Color:LevelUnlock,Text:LevelUnlock
+- TextField `n145`  · data=text=12545----gearText=12-text_12546-text_12545----<autogen-… · text=可前往编队界面设置 · xy=910,649 wh=314x32 · grp=n146 · gear=Disp:LevelUnlock[],Text:LevelUnlock
+- Group `n146`  · xy=877,623 wh=382x62 · grp=groupRight · gear=Disp:LevelUnlock[已解锁等阶,已失效]
+- Group `groupRight`  · xy=877,62 wh=382x647 · gear=Disp2:wear · rel→
+- Graph `AtkDetail`  · xy=793,224 wh=357x34 · rel→comAtk
+- Graph `DefDetail`  · xy=985,226 wh=357x34 · rel→comDef
+- Graph `guide1`  · xy=876,255 wh=381x122 · rel→
+- Graph `locationGuide1`  · xy=532,240 wh=0x0 · rel→guide1
+- Graph `locationGuide2`  · xy=495,558 wh=0x0
+- Graph `locationGuide3`  · xy=534,333 wh=0x0
+- Graph `locationGuide4`  · xy=534,236 wh=0x0
+- Graph `n197`  · xy=253,117 wh=629x334 · grp=n162 · gear=Size:wear
+- Button `bth`  · xy=251,108 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→bth
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=头盔 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n165`  · xy=718,295 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n165
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=靴子 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n166`  · xy=253,295 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n166
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=护腕 · xy=50,116 wh=26x32 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Button `n167`  · xy=718,108 wh=158x150 · grp=n162  · ctrl: `button`[up,down,over,selectedOver] `wear`[否,是] `select`[否,是] `Part`[头盔,胸甲,护腕,靴子]
+  - Image `n10`  · xy=11,0 wh=126x124 · gear=Disp:Part[靴子]
+  - Image `n11`  · xy=11,0 wh=126x124 · gear=Disp:Part[头盔]
+  - Image `n12`  · xy=11,0 wh=126x124 · gear=Disp:Part[护腕]
+  - Image `n6`  · xy=11,0 wh=126x124 · gear=Disp:Part[胸甲]
+  - Image `n13`  · xy=30,120 wh=88x24
+  - Image `n1`  · xy=81,62 wh=30x32 · gear=Disp:wear[否] · rel→n167
+  - TextField `n3`  · data=text=3566----gearText=1,2,3-text_3567|text_10920|text_14836-… · text=胸甲 · xy=50,116 wh=0x26 · gear=Text:Part
+  - Component `n7`  · xy=20,9 wh=106x106 · gear=Disp:wear[是]  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+    - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+    - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+    - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+    - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+    - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+    - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+    - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+    - Image `n8`  · xy=21,21 wh=76x76
+    - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+    - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+    - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+    - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+    - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+    - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+    - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+    - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+    - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+    - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+    - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+    - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+    - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+    - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+    - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+    - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+    - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+    - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+    - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+    - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+    - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+    - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+    - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+    - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+    - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+    - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+    - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+    - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+    - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+    - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+    - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+    - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+    - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+    - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+    - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+    - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+    - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+    - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+    - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+    - Graph `effNode`  · xy=53,53 wh=0x0
+    - Graph `effNew`  · xy=103,15 wh=0x0
+    - Graph `graphAni`  · xy=59,59 wh=0x0
+    - Graph `effPoint`  · xy=59,59 wh=0x0
+    - Graph `effReward`  · xy=53,53 wh=0x0
+    - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+    - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+    - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+    - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+    - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+    - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+    - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+    - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+    - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+    - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+    - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+    - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+    - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+    - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+    - Group `n68`  · xy=-3,-2 wh=31x60
+    - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+    - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+    - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+    - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+    - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+    - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+    - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+    - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+    - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+    - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+    - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+    - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+    - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+    - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+    - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+    - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+    - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+    - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+    - Graph `effClaim`  · xy=52,52 wh=0x0
+    - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+    - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+    - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+    - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+    - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→n7
+    - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+    - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+    - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+    - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+    - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+    - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+    - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+    - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+    - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+  - Image `n8`  · xy=15,3 wh=118x118 · gear=Disp:select[是]
+  - Component `comRedPint`  · xy=113,22 wh=0x0
+- Group `n162`  · xy=251,108 wh=631x343 · gear=Disp:EquipSkill[是] · rel→
+- Button `bthGoForge`  · title=打造装备 · xy=483,587 wh=128x128 · gear=Disp:wear[是] · rel→  · ctrl: `Button`[up,down,disable] `style`[黄,灰]
+  - Image `btn_yellow_00`  · xy=0,0 wh=128x48 · gear=Disp:style[黄],Disp2:Button · rel→bthGoForge
+  - Image `n8`  · xy=0,0 wh=128x48 · gear=Disp:style[灰],Disp2:Button · rel→bthGoForge
+  - Image `n7`  · xy=0,0 wh=128x122 · rel→bthGoForge
+  - Graph `effGet`  · xy=72,24 wh=1x1
+  - Image `n11`  · xy=6,88 wh=118x42
+  - TextField `title`  · text=打造装备 · xy=1,91 wh=128x34 · gear=Disp:Button[up,down,2,disable],Color:Button · rel→bthGoForge
+  - Component `comRedPoint`  · xy=142,3 wh=0x0
+- Graph `click`  · xy=4,5 wh=1321x713 · gear=Disp:LockTips[是]
+- Button `btnFilter`  · data=title=1255----<autogen-end>---- · title=筛选 · xy=1129,66 wh=130x34 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down,over,selectedOver] `Conditon`[收回,展开] `Enable`[多目标可选（显示）,单一目标（隐藏）]
+  - Image `n3`  · xy=0,0 wh=130x34 · gear=Disp:button[] · rel→btnFilter
+  - Image `icon_01`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[展开],Disp2:Enable
+  - Image `icon_02`  · xy=24,9 wh=16x9 · gear=Disp:Conditon[收回],Disp2:Enable
+  - TextField `title`  · text=筛选 · xy=65,17 wh=26x32 · rel→btnFilter
+- Component `n195`  · xy=837,87 wh=526x650 · gear=Disp:wear[是] · rel→  · ctrl: `sort`[否,是] `isEquip`[装配,卸下,替换] `noJewel`[否,是]
+  - Image `n30`  · xy=41,8 wh=382x35 · grp=n49
+  - TextField `n31`  · data=text=9922----<autogen-end>---- · xy=68,9 wh=48x32 · grp=n49
+  - TextField `n32`  · data=text=1357----<autogen-end>---- · xy=245,9 wh=48x32 · grp=n49
+  - TextField `n40`  · data=text=9910----<autogen-end>---- · xy=343,9 wh=48x32 · grp=n49
+  - TextField `n33`  · data=text=1195----<autogen-end>---- · xy=368,8 wh=48x32 · grp=n49
+  - Group `n49`  · xy=41,8 wh=382x35
+  - List `listJewel`  → item: `ui://p9jostjisxkjqg`  · xy=39,163 wh=385x366 · gear=Disp:noJewel[否] · rel→n195
+  - Button `btnSet`  · data=title=1252----gearText=1,3-text_1252|text_11117-text_5151---… · title=装配 · xy=36,536 wh=197x68 · gear=Look:isEquip,Text:isEquip  · ctrl: `Button`[up,down,disable]
+    - Image `n9`  · xy=0,0 wh=197x68 · gear=Disp:Button[disable] · rel→btnSet
+    - Image `btn_yellow_00`  · xy=0,0 wh=197x68 · gear=Disp:Button[up,down] · rel→btnSet
+    - TextField `title`  · text=装配 · xy=98,34 wh=167x46 · gear=Disp:Button[up,down,disable],Color:Button · rel→btn_yellow_00
+    - Graph `graphEff`  · xy=112,33 wh=0x0
+    - Component `comRedPoint`  · xy=184,12 wh=0x0 · rel→btnSet
+  - Button `btnReturn`  · data=title=1276----<autogen-end>---- · title=返回 · xy=231,535 wh=197x68  · ctrl: `button`[up,down,disabled]
+    - Image `n8`  · xy=0,0 wh=197x68 · gear=Disp:button[disabled] · rel→btnReturn
+    - Image `btn_blue_00`  · xy=0,0 wh=197x68 · gear=Disp:button[up,down] · rel→btnReturn
+    - TextField `title`  · text=返回 · xy=81,14 wh=32x39 · gear=Disp:button[up,down,2,disabled],Color:button · rel→btn_blue_00
+  - Component `n35`  · xy=74,178 wh=316x290 · gear=Disp:noJewel[是]  · ctrl: `bg`[白底,黑底]
+    - Image `bg`  · xy=155,143 wh=200x184 · gear=Disp:bg[白底] · rel→n35
+    - Image `n7`  · xy=158,145 wh=388x388 · gear=Color:bg · rel→n35
+    - Image `n6`  · xy=158,145 wh=210x210 · gear=Color:bg · rel→n35
+    - Image `n10`  · xy=158,145 wh=388x388 · rel→n35
+  - Image `n36`  · xy=145,388 wh=174x38 · gear=Disp:noJewel[是]
+  - TextField `n52`  · text=暂无兵装 · xy=186,391 wh=92x32 · gear=Disp:noJewel[是]
+  - Component `n48`  · xy=40,47 wh=385x125  · ctrl: `select`[否,是] `IsSocketed`[无,有] `equipd`[否,是] `grade`[白,紫,橙]
+    - Image `n56`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[无]
+    - Image `n63`  · xy=-2,0 wh=388x117 · gear=Disp:IsSocketed[有]
+    - Image `select`  · xy=-1,-2 wh=387x117 · gear=Disp:select[是]
+    - Component `comItem`  · xy=-4,2 wh=106x106 · grp=groupItem  · ctrl: `Rank`[白,绿,蓝,紫,橙,红] `Button`[up,down] `Number`[显示数量,不显示,两个数量且变色] `New`[新获取,无] `hero`[无,武将碎片] `weareward`[固定奖励,几率获得奖励] `accept`[未领取,可领取,已领取] `lock`[未锁定,锁定] `ShowLevel`[不显示等级,显示等级] `EquipWear`[否,是] `EquipLimit`[是,否] `SkillDebris`[不展示,紫碎片,橙碎片] `First`[无,首胜] `txtIcon`[隐藏,显示] `Heroprop`[否,是] `Robber`[否,是] `Name`[否,是] `exceed`[隐藏,显示] `Time`[永久,限时] `Seek`[否,是] `ResGround`[隐藏,资源地上限,内城资源地] `Tag`[隐藏,活动,头奖,自定义文本,联盟史卷] `Exchange`[否,是] `type`[不显示星石兵种,盾,弓,骑] `isEquip`[否,是] `showBg`[显示,不显示] `SkillName`[不显示,显示] `Costumeup`[否,是] `ItemName`[否,是] `UnionHis`[未绑定,已绑定] `GemSkill`[不显示,一个特技,两个特技] `GemSkillColor`[未激活（灰）,紫,橙,红] `area`[cn,zh,vi,th,en,kr,jp] `belonging`[无,有] `EquipSoldier`[否,是] `IsWish`[否,是]
+      - extGLoader `Bg`  · data=gearIcon=0,1,2,3,4,9-ui://hz0pqm7naywo4q|ui://hz0pqm7naywo4r… · icon=hz0pqm7naywo4q · xy=53,53 wh=106x106 · gear=Disp:showBg[显示],Look:accept,Icon:Rank
+      - Image `n55`  · xy=0,0 wh=116x116 · gear=Disp:Rank[紫],Disp2:SkillDebris
+      - Image `n56`  · xy=0,0 wh=106x106 · gear=Disp:Rank[橙],Disp2:SkillDebris
+      - Component `propNode`  · xy=0,0 wh=0x0 · gear=Disp:Heroprop[是]
+      - extGLoader `loaderIcon`  · icon=8j9fnm87nrpwipkfl9 · xy=3,3 wh=100x100 · gear=Disp:Heroprop[否],Look:accept
+      - extGLoader `loaderHFrame`  · icon=hz0pqm7njkyq1w9zokc · xy=53,53 wh=106x106 · gear=Disp:hero[武将碎片],Look:accept
+      - extGLoader `imgSkillDebris`  · data=gearIcon=2-ui://hz0pqm7nhtagipkfts----<autogen-end>---- · icon=hz0pqm7nhtagipkftr · xy=22,23 wh=32x32 · gear=Disp:SkillDebris[紫碎片,橙碎片],Icon:SkillDebris
+      - Image `n8`  · xy=21,21 wh=76x76
+      - Image `n31`  · xy=3,3 wh=30x28 · grp=n29
+      - TextField `txtNumLevel`  · text=25 · xy=1,3 wh=22x26 · grp=n29
+      - Image `n30`  · xy=21,7 wh=22x20 · grp=n29 · rel→txtNumLevel
+      - Group `n29`  · xy=1,3 wh=42x28 · gear=Disp:ShowLevel[显示等级]
+      - Image `bgJilvhuode`  · xy=81,0 wh=26x60 · gear=Disp:weareward[几率获得奖励]
+      - TextField `txtJilvhuode`  · data=text=3291----<autogen-end>---- · xy=83,0 wh=25x54 · gear=Disp:weareward[几率获得奖励]
+      - Image `skillBg`  · xy=14,58 wh=78x20 · grp=groupSkillName
+      - TextField `txtSkillName`  · data=text=9910----<autogen-end>---- · xy=28,51 wh=51x34 · grp=groupSkillName
+      - Group `groupSkillName`  · xy=14,51 wh=78x34 · gear=Disp:SkillName[显示] · rel→Bg
+      - Image `ItemBg`  · xy=9,77 wh=88x24 · grp=groupItemName
+      - TextField `txtItemName`  · xy=18,73 wh=70x32 · grp=groupItemName
+      - Group `groupItemName`  · xy=9,73 wh=88x32 · gear=Disp:ItemName[是] · rel→Bg
+      - Image `n17`  · xy=4,76 wh=99x27 · grp=n19
+      - TextField `txtNum2`  · data=text=3801----<autogen-end>---- · xy=63,71 wh=28x36 · grp=n19 · rel→txtXieGang
+      - TextField `txtNum1`  · data=text=3801----<autogen-end>---- · xy=73,71 wh=28x36 · grp=n19
+      - TextField `txtXieGang`  · data=text=3221----<autogen-end>---- · xy=61,71 wh=14x36 · grp=n19 · rel→txtNum1
+      - Group `n19`  · xy=4,71 wh=99x36 · gear=Disp:Number[两个数量且变色]
+      - Image `n53`  · xy=-1,-1 wh=67x30 · gear=Disp:First[首胜]
+      - TextField `n54`  · data=text=11199----<autogen-end>---- · xy=7,-3 wh=48x32 · gear=Disp:First[首胜]
+      - Graph `n25`  · xy=3,3 wh=100x100 · gear=Disp:lock[锁定]
+      - Graph `n26`  · xy=3,3 wh=100x100 · gear=Disp:accept[已领取]
+      - Image `n24`  · xy=31,37 wh=44x32 · gear=Disp:accept[已领取]
+      - Image `imgWearIcon`  · xy=-16,-11 wh=60x60 · grp=groupWear
+      - Image `imgWearBg`  · xy=3,79 wh=100x24 · grp=groupWear
+      - TextField `txtWearHero`  · data=text=1232----<autogen-end>---- · xy=3,91 wh=84x29 · grp=groupWear
+      - Group `groupWear`  · xy=-16,-11 wh=119x116 · gear=Disp:EquipWear[是],Disp2:EquipLimit
+      - TextField `txtNum`  · text=160/200 · xy=12,71 wh=91x36 · grp=n4
+      - Group `n4`  · xy=12,71 wh=91x36 · gear=Disp:Number[显示数量],Disp2:ItemName
+      - Image `n5`  · xy=0,0 wh=106x106 · gear=Disp:Button[down],Look:accept
+      - Graph `imgMask`  · xy=53,53 wh=106x106 · grp=groupWearLimit
+      - Image `imgLimitBg`  · xy=0,77 wh=106x29 · grp=groupWearLimit
+      - TextField `txtLimit`  · data=text=11202----<autogen-end>---- · xy=103,90 wh=96x26 · grp=groupWearLimit
+      - Group `groupWearLimit`  · xy=0,0 wh=106x106 · gear=Disp:EquipLimit[否]
+      - Image `n85`  · xy=2,2 wh=22x76 · grp=groupJewel · gear=Disp:isEquip[是] · rel→titleHeroName
+      - TextField `titleHeroName`  · data=text=5246----<autogen-end>---- · xy=1,-1 wh=22x92 · grp=groupJewel · gear=Disp:isEquip[是]
+      - extGLoader `soldierDun`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu40|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[盾],Icon:Rank
+      - extGLoader `soldierGong`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu41|ui://8j9fnm87… · xy=21,23 wh=50x50 · grp=groupJewel · gear=Disp:type[弓],Icon:Rank
+      - extGLoader `soldierQi`  · data=gearIcon=0,1,2,3,4,9-||ui://8j9fnm87lbrgtdbu42|ui://8j9fnm87… · xy=46,48 wh=50x50 · grp=groupJewel · gear=Disp:type[骑],Icon:Rank
+      - Group `groupJewel`  · xy=1,-1 wh=70x92 · gear=Disp:type[盾,弓,骑]
+      - Graph `effNode`  · xy=53,53 wh=0x0
+      - Graph `effNew`  · xy=103,15 wh=0x0
+      - Graph `graphAni`  · xy=59,59 wh=0x0
+      - Graph `effPoint`  · xy=59,59 wh=0x0
+      - Graph `effReward`  · xy=53,53 wh=0x0
+      - Component `ComItemRp`  · xy=97,7 wh=0x0 · gear=Disp:accept[可领取]
+      - extGLoader `loaderTxtIcon`  · icon=bav2t8sjytlhubio72 · xy=-2,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+      - Graph `n59`  · xy=3,3 wh=100x100 · grp=groupRob
+      - Graph `n61`  · xy=35,30 wh=36x36 · grp=groupRob
+      - TextField `n60`  · data=text=11204----<autogen-end>---- · xy=40,32 wh=28x34 · grp=groupRob
+      - Group `groupRob`  · xy=3,3 wh=100x100 · gear=Disp:Robber[是]
+      - TextField `n63`  · data=text=1021----<autogen-end>---- · xy=53,106 wh=78x29 · gear=Disp:Name[是]
+      - Image `n94`  · xy=49,3 wh=54x28 · grp=n96
+      - TextField `n95`  · data=text=11238----<autogen-end>---- · xy=57,-1 wh=44x29 · grp=n96
+      - Group `n96`  · xy=49,-1 wh=54x32 · gear=Disp:Costumeup[是]
+      - Image `n6`  · xy=70,-3 wh=42x44 · gear=Disp:New[新获取]
+      - Image `imgExceed`  · xy=68,4 wh=34x34 · grp=groupExceed
+      - Group `groupExceed`  · xy=68,4 wh=34x34 · gear=Disp:exceed[显示]
+      - Image `n66`  · xy=-3,-2 wh=31x60 · grp=n68 · gear=Disp:Time[限时]
+      - TextField `n67`  · data=text=11205----<autogen-end>---- · xy=0,-2 wh=24x53 · grp=n68 · gear=Disp:Time[限时]
+      - Group `n68`  · xy=-3,-2 wh=31x60
+      - Image `imgSeek`  · data=src=ui/seasontrends/txt_qxcg.png----<autogen-end>---- · xy=56,-12 wh=70x74 · gear=Disp:Seek[是]
+      - Image `n103`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[未绑定]
+      - Image `n100`  · xy=0,0 wh=24x76 · grp=groupUnionHis · gear=Disp:UnionHis[已绑定]
+      - TextField `n101`  · data=text=14447----gearText=0,1-text_14447|text_14448----<autogen… · text=未绑定 · xy=-1,-2 wh=26x71 · grp=groupUnionHis · gear=Color:UnionHis,Text:UnionHis
+      - Group `groupUnionHis`  · xy=-1,-2 wh=26x78 · gear=Disp:Tag[联盟史卷]
+      - Image `n70`  · xy=1,1 wh=26x51 · grp=n72
+      - TextField `n71`  · data=text=8020----<autogen-end>---- · xy=2,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[资源地上限]
+      - TextField `n73`  · data=text=9463----<autogen-end>---- · xy=1,-2 wh=22x71 · grp=n72 · gear=Disp:ResGround[内城资源地]
+      - Group `n72`  · xy=1,-2 wh=26x87 · gear=Disp:ResGround[资源地上限,内城资源地],Size:area
+      - Image `n74`  · xy=1,1 wh=23x53 · grp=groupTagLeft · gear=Disp:area[cn,zh,kr,jp] · rel→n75
+      - Image `n109`  · xy=1,24 wh=23x73 · grp=groupTagLeft · gear=Disp:area[vi,th,en]
+      - TextField `n75`  · data=text=1014----gearText=2,3-text_11206|none-text_1014----<auto… · text=活动 · xy=0,1 wh=26x51 · grp=groupTagLeft · gear=Size:area,Text:Tag
+      - Group `groupTagLeft`  · xy=0,1 wh=26x96 · gear=Disp:Tag[活动,头奖,自定义文本]
+      - Graph `n78`  · xy=0,0 wh=106x106 · grp=groupExchange
+      - Graph `n79`  · xy=0,36 wh=106x27 · grp=groupExchange
+      - extGLoader `iconExchange`  · icon=8j9fnm87hc9mtdbu1f · xy=25,34 wh=31x33 · grp=groupExchange
+      - TextField `txtCnt`  · data=text=3792----<autogen-end>---- · xy=61,50 wh=13x32 · grp=groupExchange
+      - Group `groupExchange`  · xy=0,0 wh=106x106 · gear=Disp:Exchange[是]
+      - Graph `effClaim`  · xy=52,52 wh=0x0
+      - Graph `n108`  · xy=3,81 wh=100x22 · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkill1 · gear=Color:GemSkillColor
+      - Group `groupGemSkill1`  · xy=53,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[一个特技,两个特技]
+      - TextField `txtGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkill2 · gear=Color:GemSkillColor
+      - Group `groupGemSkill2`  · xy=97,78 wh=44x29 · grp=groupGemSkillName · gear=Disp:GemSkill[两个特技]
+      - Group `groupGemSkillName`  · xy=53,78 wh=0x0 · rel→comItem
+      - Image `n110`  · xy=8,72 wh=91x23 · grp=n111 · rel→n112
+      - TextField `n112`  · data=text=12579----<autogen-end>---- · xy=10,68 wh=84x29 · grp=n111
+      - Group `n111`  · xy=8,68 wh=91x29 · gear=Disp:belonging[有]
+      - Image `n114`  · xy=59,4 wh=44x44 · gear=Disp:EquipSoldier[是]
+      - extGLoader `EquipSoldier`  · xy=64,8 wh=34x34 · gear=Disp:EquipSoldier[是]
+      - Image `n121`  · data=src=ui/seasontrends/txt_qycg.png----<autogen-end>---- · xy=49,-17 wh=66x68 · gear=Disp:IsWish[是]
+      - Image `n122`  · xy=0,-1 wh=70x28 · grp=n124
+      - TextField `txtLeft`  · xy=4,-1 wh=55x26 · grp=n124
+      - Group `n124`  · xy=0,-1 wh=70x28 · gear=Disp:txtIcon[显示]
+    - Group `groupItem`  · xy=-4,2 wh=106x106 · gear=Disp:IsSocketed[有]
+    - TextField `n55`  · text=本部位暂未装配兵装 · xy=88,39 wh=202x32 · gear=Disp:IsSocketed[无]
+    - TextField `txtEquip`  · data=text=5246----<autogen-end>---- · xy=286,37 wh=84x29 · gear=Disp:equipd[是]
+    - Image `n66`  · xy=1,0 wh=80x26 · grp=n69
+    - TextField `n67`  · text=当前装配 · xy=-1,-1 wh=76x29 · grp=n69
+    - Group `n69`  · xy=-1,-1 wh=82x29 · gear=Disp:IsSocketed[有]
+    - TextField `txtAttrName1`  · xy=92,14 wh=76x25 · grp=groupwhite
+    - TextField `txtAttrNum1`  · text=+5% · xy=319,14 wh=35x26 · grp=groupwhite
+    - ProgressBar `progress1`  · xy=92,38 wh=262x4 · grp=groupwhite
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress1
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupwhite`  · xy=92,14 wh=262x28 · grp=groupEquip · rel→n48
+    - TextField `txtAttrName2`  · xy=92,42 wh=130x25 · grp=groupPurple
+    - TextField `txtAttrNum2`  · text=+2.6% · xy=305,42 wh=49x26 · grp=groupPurple
+    - ProgressBar `progress2`  · xy=92,66 wh=262x4 · grp=groupPurple
+      - Image `imgbgjdt`  · xy=0,0 wh=262x4 · rel→progress2
+      - Image `bar`  · xy=1,1 wh=130x2
+    - Group `groupPurple`  · xy=92,42 wh=262x28 · grp=groupEquip · gear=Disp:grade[紫,橙] · rel→n48
+    - TextField `txtAttrName3`  · text=虎豹骑冲锋眩晕效果提升虎豹骑冲锋眩晕效果提升55s · xy=92,70 wh=262x47 · grp=groupOrange
+    - Group `groupOrange`  · xy=92,70 wh=262x47 · grp=groupEquip · gear=Disp:grade[橙] · rel→n48
+    - Group `groupEquip`  · xy=91,7 wh=262x103 · gear=Disp:IsSocketed[有] · rel→n48
+- Component `copTips`  · xy=617,65 wh=509x317 · gear=Disp:LockTips[是] · rel→imgBg,
+  - Image `imgBg`  · xy=0,0 wh=510x333
+  - Graph `n81`  · xy=1,99 wh=508x34 · grp=groupFilter
+  - TextField `labelSortTitle`  · data=text=1255----<autogen-end>---- · xy=241,116 wh=82x36 · grp=groupFilter
+  - Button `btnReset`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,100 wh=82x32 · grp=groupFilter  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset
+  - Button `comBlue`  · title=白色 · xy=135,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白色 · xy=40,18 wh=0x24
+  - Button `comPurple`  · data=title=10970----<autogen-end>---- · title=紫色 · xy=258,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫色 · xy=40,18 wh=0x24
+  - Button `comOrange`  · data=title=15158----<autogen-end>---- · title=橙色 · xy=381,142 wh=120x36 · grp=groupHeroStrength  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙色 · xy=40,18 wh=0x24
+  - Group `groupHeroStrength`  · xy=135,142 wh=366x36 · grp=n165
+  - Group `n165`  · xy=135,142 wh=366x36 · grp=groupFilter
+  - Image `n107`  · xy=5,143 wh=128x38 · grp=n178
+  - TextField `labelGrade`  · data=text=9922----<autogen-end>---- · xy=69,162 wh=128x38 · grp=n178
+  - Group `n178`  · xy=5,143 wh=128x38 · grp=n182
+  - Image `n108`  · xy=4,191 wh=128x38 · grp=n182
+  - TextField `labelSoldier`  · data=text=2359----<autogen-end>---- · xy=68,210 wh=128x38 · grp=n182
+  - Group `n182`  · xy=4,143 wh=129x86 · grp=groupFilter
+  - List `n202`  → item: `ui://8j9fnm87ds55tdbu0o`  · xy=134,191 wh=377x125 · grp=groupFilter
+  - Group `groupFilter`  · xy=1,98 wh=510x218
+  - Graph `n82`  · xy=1,5 wh=508x34 · grp=groupSort
+  - TextField `n94`  · data=text=1615----<autogen-end>---- · xy=241,22 wh=82x36 · grp=groupSort
+  - Button `btnReset2`  · data=title=3388----<autogen-end>---- · title=重置 · xy=409,6 wh=82x32 · grp=groupSort  · ctrl: `button`[up,down,over,selectedOver]
+    - Image `imgBg`  · xy=0,0 wh=82x32 · rel→btnReset2
+    - TextField `title`  · text=重置 · xy=-16,-3 wh=114x39 · rel→btnReset2
+  - Image `n149`  · xy=5,49 wh=128x38 · grp=groupAttri_00
+  - TextField `n205`  · text=词条数值 · xy=27,52 wh=44x29 · grp=groupAttri_00
+  - Group `groupAttri_00`  · xy=5,49 wh=128x38 · grp=groupSort
+  - Button `btnForce_00`  · title=白词条 · xy=135,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=白词条 · xy=40,18 wh=0x24
+  - Button `btnBrain_00`  · title=紫词条 · xy=258,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=紫词条 · xy=40,18 wh=0x24
+  - Button `btnCom_00`  · title=橙词条 · xy=381,51 wh=120x36 · grp=groupLevel_00  · ctrl: `button`[up,down]
+    - Image `bg`  · xy=24,19 wh=40x40
+    - Image `imgGou`  · xy=3,5 wh=42x30 · gear=Disp:button[down]
+    - TextField `title`  · text=橙词条 · xy=40,18 wh=0x24
+  - Group `groupLevel_00`  · xy=135,51 wh=366x36 · grp=groupSort
+  - Group `groupSort`  · xy=1,4 wh=508x83
+  - Image `imgArrow`  · xy=70,-6 wh=12x16
+- Button `bthSplit`  · title=分解 · xy=112,614 wh=70x70 · gear=Disp:wear[是] · rel→  · ctrl: `button`[up,down]
+  - Image `n0`  · xy=0,0 wh=70x70 · rel→bthSplit
+  - Image `n2`  · xy=1,42 wh=68x36
+  - TextField `title`  · data=text=8858----<autogen-end>---- · text=分解 · xy=11,44 wh=48x32 · rel→bthSplit
+
+---
+
