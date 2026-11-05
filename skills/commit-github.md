@@ -16,9 +16,9 @@ description: 把本地改动提交并推送到 GitHub 远程仓库。按需先�
 - 本地路径: `d:\y11\client\source\.claude` — 仓库根**就是**项目 .claude 目录本身，远程文件无 `.claude/` 前缀（2026-09-18 起此结构）
 - remote: `origin = https://github.com/Bigcollegefw/Memory.git`，分支 `main`，**公开**仓库（用户已确认内容可公开）
 - 身份: `user.name=Bigcollegefw` / `user.email=2154838055@qq.com` — 已配在 repo 本地；配置丢失按此直接重配，**不再问用户**
-- `.gitignore` 固定排除 `settings.local.json`（本地个人配置不上传）
-- 内容: memory/ skills/ requirements/ fgui_hierarchy/ + CLAUDE.md + MEMORY.md；工作区即源目录，**跳过 §2 同步**
-- 扫描已知误报: `fgui_hierarchy/` 里的 FGUI 组件名/资源 ID（`ComPassword`、`inputPassword`、`secreteTips`、`lh1z4`、`hah61ipkfsn` 等）不是密钥，直接放行
+- `.gitignore` 排除 `settings.local.json`（本地个人配置不上传）和 `fgui_hierarchy/`（导出器生成物，2026-11-05 起停止跟踪）
+- 内容: memory/ skills/ requirements/ + CLAUDE.md + MEMORY.md + fgui_fields.md；工作区即源目录，**跳过 §2 同步**
+- `fgui_hierarchy/` 已忽略不入库：拉取后需重跑 FGUIHierarchyExporter 生成最新版；历史旧版在提交 `8b10076`，`git show 8b10076:fgui_hierarchy/<包名>.md` 可找回
 - 历史备注: 旧全局备份（config.json + 3 个 skills/*/SKILL.md）在提交 `57589a9`，`git show 57589a9:.claude/<文件>` 可找回
 
 ## 1. 定位目标仓库

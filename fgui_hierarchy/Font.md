@@ -1,3 +1,0 @@
-﻿# Font  `hmvfuski`
-
-*(empty package)*

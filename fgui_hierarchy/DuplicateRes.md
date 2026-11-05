@@ -1,3 +1,0 @@
-﻿# DuplicateRes  `ltwsjpqe`
-
-*(empty package)*

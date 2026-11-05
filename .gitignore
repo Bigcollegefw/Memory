@@ -1,2 +1,5 @@
 # 本地个人配置，不备份到远程
 settings.local.json
+
+# FGUI 层级导出物：每次跑导出器重建，拉取后重跑工具生成，不入库
+fgui_hierarchy/
