@@ -48,6 +48,16 @@ CHANNEL_CONF = { AREA = "None", PROXY = "None", PLATFORM = "None" }
 - 复合：`isRastarVnCheckMode` / `isRastarSeaCheckMode` / `isRastarKoreaCheckMode` = `某渠道 and isCheckMode()`（各国商店审核要求不同，按渠道细分）
 - 典型用法 `某渠道 and not isCheckMode()` = "该地区过审后才放开"
 
+## 内服判定（第 6 维度：环境，2026-10 导师定案）
+
+**客户端标准答案：`PLATFORM.isWinPlatform_Debug()`**（platform.lua:19 = isWinPlatform() and GAME_CONFIG.DEBUG_TAG，Windows Player/Editor + Debug 构建）。口径依据："内服环境都在电脑上跑，不在手机上"。
+
+易混信号辨析（都不能用）：
+- `groupId == 99`——是"当前所选服的群组"，内服测海外**要切群组**（setArea 改 PROXY / 后台切），运行时会变
+- `FUNCLIB.isTestEnv()`（funclib.lua:521）——**彩蛋开关**：选服面板 20 秒 30 连击 touchEnterTestSrv 彩蛋 → testSrvTag=1，fallback GAME_CONFIG.TEST_SERVER_FIRST。彩蛋=待外放预演环境（周三彩蛋升版→周四维护同步正式，见 [[project_duty_pack]]），≠内服。它控制拉 `game_config_debug`（彩蛋服列表）
+- 服务器列表文件名（serverInfo.lua:189 getDownloadUrl）：`game_config_debug`=彩蛋 / `game_config_rastar`=正式 / **`game_config_test`=内服（无渠道无彩蛋非送审的 else 兜底）**
+- `GAME.IS_DEV`——服务端框架全局表（客户端无定义），服务端的内服标志
+
 ## channelId 映射（channelConfig.lua）
 
 三级表 `Tbl[AREA][PROXY][PLATFORM] → {id = CHANNEL_ID.xxx}`（`channelConfig.lua:1-94`）：
@@ -91,3 +101,4 @@ CHANNEL_CONF = { AREA = "None", PROXY = "None", PLATFORM = "None" }
 
 ## 相关会话
 - [channel_region_2026-08-06_proxy_checkmode_audit.md](../sessions/channel_region_2026-08-06_proxy_checkmode_audit.md) — 体系全景 + qcf11 GM 面板开关梳理 + 罗哥"按包vs按服"讨论（纯研究）
+- [activity_2026-10-08_act_time_newsrv_inner.md](../sessions/activity_2026-10-08_act_time_newsrv_inner.md) — 内服判定定案 isWinPlatform_Debug + 彩蛋≠内服辨析（主记录在活动模块，双索引）

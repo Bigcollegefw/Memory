@@ -58,9 +58,7 @@
 **用户提到 UI 包/组件时，先查 `.claude/fgui_hierarchy/`，再回答。**
 
 - 入口: Read `.claude/fgui_hierarchy/INDEX.md` → 按包名找到对应 `.md` → 读取组件树
-- 每个包文件列出该包所有组件（含面板、弹窗、列表项等），每个组件有子节点缩进树 + ctrl/trans + GList item
-- 节点行 - 类型  `name` · 属性`：`data=`customData、`text/title=`文案、`icon/url=`图、`xy/wh=`位置尺寸、`gear=齿轮:控制器[状态]`(Disp显隐/Text文/Icon图/Size大小/Look外观，仅Disp列出可见状态)、`rel→`关联目标；`ctrl:名[状态…]`=控制器及状态
-- 子节点为组件/库控件(GButton/GLabel等)实例时：行内也带 `ctrl:名[状态…]`（实例自带的控制器，如 ButtonReservation 实例上的 State），其内部子节点同样缩进递归导出——查"实例里有没有某控制器"直接看节点行尾，不用翻组件定义段
+- **节点行/字段语义速查（gear/rel/autoSize/id 等）: Read `.claude/fgui_fields.md`**（在导出目录外——导出器每次重建目录，速查放里面会被清掉）
 - 命中 → 依据层级关系、子节点名称、组件类型等回答问题
 - 未命中 → 告知用户，不要猜组件名和层级结构
 

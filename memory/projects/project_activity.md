@@ -43,5 +43,16 @@ userDebug.lua (KeyCode 表, F10→qcf10) → qcf10.lua (基础按钮 f10_btn_con
 - qcdata.lua 里还有多个活动专属 GM 子页（如冠军服 championSrv_switch ≈4590），做活动调试先 grep qcdata.lua 找现成入口
 - qcf11 是另一套 GM 面板（渠道/送审开关，见 [[project_channel_region]]）
 
+## 活动排期表 Act_Time 与 NewSrv 新老服分流 (全赛季，与 Activity 双表是两套东西)
+
+> `autocode/Act_TimeMod.lua` 是**客户端/服务端共享**的排期查询模块（各赛季 global.lua 注册 DATA_ACT_TIME，全赛季一份；无 autogen 标记不会被导表覆盖）。Activity 表管"活动是什么"，Act_Time 管"什么时候开"。
+
+- 选表链：AreaVersion.getActTimePath() 按 SRV_GROUP_ID 查 ServerAreaGroup（4正式/5彩蛋/6周版本/99内服→都用 Act_TimeCN；7~14 对应 TW/KR/TH/JP）→ Season sheet 按赛季选 sheet
+- **NewSrv 新老服分流**：Season sheet 某赛季行配 `NewSrv={srvId=阈值, sheet="xxxNew"}` → serverId **大于**阈值的新服用 New 表（CN s3: 33063→Group99s3New；TW s1: 71028→TWs1New，全项目仅此两处）
+- **内服固定走 NewSrv**（2026-10 起）：getSrvUserSheetName 里 isDev 短路——客户端 `PLATFORM.isWinPlatform_Debug()`（Win+DEBUG_TAG 构建级，导师口径"内服都在电脑上"；群组会切不能用 groupId==99，isTestEnv 是彩蛋≠内服）/ 服务端 `GAME.IS_DEV` 对称
+- `GAME.*` 是服务端框架全局表，客户端无定义，只能写在 `globalTagTbl.isClientG` 的 else 分支
+- 客户端消费方：功碑 Stele 系 + 赛季趋势 SeasonTrendMain 用 getActStartByActId/getCycsByActId 渲染时间，两端分流不一致会显示错位
+
 ## 相关会话
 - [activity_2026-08-19_f10_start_act_1105.md](../sessions/activity_2026-08-19_f10_start_act_1105.md) — 1105 钓鱼大赛不在 F10 开活动列表：Activity sheet 缺 ActType=1105 行排查全过程
+- [activity_2026-10-08_act_time_newsrv_inner.md](../sessions/activity_2026-10-08_act_time_newsrv_inner.md) — 内服固定生效 NewSrv 排期：isDev 双端对称(isWinPlatform_Debug/GAME.IS_DEV) + 内服判定辨析（彩蛋≠内服、groupId 可切不可用）

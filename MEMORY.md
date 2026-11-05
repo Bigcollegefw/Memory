@@ -66,12 +66,13 @@
   - [memory/sessions/union_2026-06-24_entity_script_locate.md](memory/sessions/union_2026-06-24_entity_script_locate.md) — 墨守楼实体脚本定位 + 场景实体查找方法论
   - [memory/sessions/union_2026-07-07_act1026_comstate_hierarchy.md](memory/sessions/union_2026-07-07_act1026_comstate_hierarchy.md) — Act1026 ComState_1~7 FGUI模板与Lua实例引用层级关系
 
-### 冠军拍卖 (s4~s9)
-- [memory/projects/project_champion_auction.md](memory/projects/project_champion_auction.md) — 通用经验
+### 冠军拍卖/跨服拍卖 (s1, s3, s5~s10, s1001；s2/s4 赛季线弃用)
+- [memory/projects/project_champion_auction.md](memory/projects/project_champion_auction.md) — 面板体系：数据表(Act1114)、协议(cross_auc)、时间系统与**时区机制**(getTimeInWeek+getDiffTimeZone / [utc]/[t]文本标记)、批量竞价
   - [memory/sessions/champion_auction_2026-07-21_init_fixes.md](memory/sessions/champion_auction_2026-07-21_init_fixes.md) — 初始适配：价格/时间系统/红点/自动竞价/批量竞价5项修复
   - [memory/sessions/champion_auction_2026-07-23_preview_redpoint.md](memory/sessions/champion_auction_2026-07-23_preview_redpoint.md) — 预览期红点：策划妥协为"进游戏即亮"，c_req_cham_auc_open_status 设 _previewRp
   - [memory/sessions/champion_auction_2026-08-11_batch_auction_bugfix.md](memory/sessions/champion_auction_2026-08-11_batch_auction_bugfix.md) — 批量竞价多bug修复(别名/存档key/星石计价/n75)+AI审查三结论澄清+联盟批量同源bug
   - [memory/sessions/champion_auction_2026-08-03_autobid_remove_timer.md](memory/sessions/champion_auction_2026-08-03_autobid_remove_timer.md) — F-0005自动竞价移除+ConAuction controller隐藏机制+倒计时负数钳制+时间边界原理
+  - [memory/sessions/champion_auction_2026-11-02_timezone_fix.md](memory/sessions/champion_auction_2026-11-02_timezone_fix.md) — 时区换算修复(已同步s1/s3/s5~s10/s1001,s2/s4弃用)+[utc]/[t]文本标记机制+TIME_UTILS函数表+3处记忆过时更正(协议cross_auc/数据表Act1114)
 
 ### 冠军服 Act1093 (s5~s9 通用)
 - [memory/projects/project_champion_server.md](memory/projects/project_champion_server.md) — 冠军服热力值评定页面：数据表/协议/FGUI组件/两套角标体系
@@ -81,6 +82,10 @@
 - [memory/projects/project_ui_panel_pattern.md](memory/projects/project_ui_panel_pattern.md) — 不分离 vs 分离、DataMgr/Helper 决策树、项目统计
   - [memory/sessions/ui_panel_pattern_2026-06-26_rageskill_design_analysis.md](memory/sessions/ui_panel_pattern_2026-06-26_rageskill_design_analysis.md) — RageSkill 设计分析 + 全量统计 + 开发选择指南
   - [memory/sessions/session_hero_2026-06-23_panel_logic_pattern.md](memory/sessions/session_hero_2026-06-23_panel_logic_pattern.md) — Panel/Logic 分离模式全景分析与设计原则
+
+### Main 左侧槽位 SubComPanel (全赛季通用, 含 s1001)
+- [memory/projects/project_main_left_slot.md](memory/projects/project_main_left_slot.md) — 左上任务栏槽位机制：LeftTopComNode图钉+PANEL_HIDE_TASK顶掉groupTask+SubComPanel自适配(tryAdaptSize)+6面板速查表(黑山/城池/兵临城下/蛮王/护商/诛凶)+改位置决策
+  - [memory/sessions/main_left_slot_2026-09-24_subcom_mechanism.md](memory/sessions/main_left_slot_2026-09-24_subcom_mechanism.md) — 槽位机制全景：挂载链/位置三层决定/适配原理/FGUI vs 代码改位置 (纯研究)
 
 ### HUD 头顶 UI 框架 HudGui (s1~s9, s1001 通用)
 - [memory/projects/project_hudgui.md](memory/projects/project_hudgui.md) — 自研 3D HUD 渲染框架：架构/坐标原理/Unity·Lua 链路 + 底部图标布局 + **改C#三步工作流(SLua绑定生成+引擎版本守卫)**
@@ -110,9 +115,10 @@
 - [memory/projects/project_jump_lib.md](memory/projects/project_jump_lib.md) — cidx 分发机制/OPEN_PANEL 透传链路/常用 cidx 表/专用函数选型/relativeHero 通道
   - [memory/sessions/cultivation_guide_2026-08-20_occ_rank_jump.md](memory/sessions/cultivation_guide_2026-08-20_occ_rank_jump.md) — OPEN_PANEL 跳 RANK 带参实例 + cidx 选型讲解
 
-### 场景实体点击菜单 scene_menu (s1~s9 通用机制)
-- [memory/projects/project_scene_menu.md](memory/projects/project_scene_menu.md) — 两套菜单链路辨析(TroopMenu 插入序 vs clsMenu BTN_SORT_RANK 排序)、OrderMenu 按钮 id 表、三条组装路径、编组按钮两道显示条件
+### 场景实体点击菜单 scene_menu (s1~s10 通用机制)
+- [memory/projects/project_scene_menu.md](memory/projects/project_scene_menu.md) — 两套菜单链路辨析(TroopMenu 插入序 vs clsMenu BTN_SORT_RANK 排序)、OrderMenu 按钮 id 表、三条组装路径、编组按钮两道显示条件、神兽 onClick 双分支 + StateTips 头顶牌三胞胎 + 子节点id反查法、clsMenu FGUI 三件套(MenuBase/listButton/ComOutside03) + 按钮下提示条族(extInfo→ComClassics/ComTips)
   - [memory/sessions/scene_menu_2026-08-24_troop_btn_order.md](memory/sessions/scene_menu_2026-08-24_troop_btn_order.md) — 部曲三按钮顺序调整(集火最右/编组中间) + 黑山军双态 + 资源地敌寇无编组按钮根因 (仅 s8 改动)
+  - [memory/sessions/scene_menu_2026-10-14_godbeast_menu_statetips.md](memory/sessions/scene_menu_2026-10-14_godbeast_menu_statetips.md) — 神兽菜单双分支链路 + StateTips 三胞胎辨析(WORLD_UI_2D 头顶牌) + 泰文溢出改错组件纠偏 + GameObject名→子节点id反查法 (s2~s10)
 
 ### 资源地 (s1~s9, s1001 通用)
 - [memory/projects/project_resGround.md](memory/projects/project_resGround.md) — 外城/内城资源地实体脚本、军屯机制、派遣链路
@@ -128,6 +134,10 @@
 - [memory/projects/project_born.md](memory/projects/project_born.md) — Born 数据表、两套选洲流程、Panel/Logic 分离、ComStateMem 组件、area_birth_status 缓存
   - [memory/sessions/born_2026-07-07_area_birth_status_cache.md](memory/sessions/born_2026-07-07_area_birth_status_cache.md) — area_birth_status 协议缓存收归 USER_DATA_MGR + ChoosePlace/Act1026 comStateMem 渲染
 
+### 起名/改名 SetUserName (s1~s9, s1001 通用)
+- [memory/projects/project_setusername.md](memory/projects/project_setusername.md) — PlayerName guide 四态面板/新手引导触发链(innbTag+PRE_NEWBIE_TAG_2)/断点续跑("innb"/"step"/store=4)/内服测试三方案
+  - [memory/sessions/setusername_2026-10-08_nb_guide_trigger_research.md](memory/sessions/setusername_2026-10-08_nb_guide_trigger_research.md) — 起名触发链全景 + 校验规则 + 内服跑起名三方案（纯研究）
+
 ### 问卷系统 Questionnaire 问卷星 (s1~s9, s1001 通用)
 - [memory/projects/project_questionnaire.md](memory/projects/project_questionnaire.md) — 问卷星外链邮件领奖全链路：客户端只开浏览器+领邮件附件(s_got_mail_item)，作答状态靠服务端回调(sojumpparm 四元组)；≠谜题riddle/chenQing问答
 
@@ -136,8 +146,9 @@
   - [memory/sessions/riddle_2026-07-28_protocol_adapt_share_merge.md](memory/sessions/riddle_2026-07-28_protocol_adapt_share_merge.md) — riddle 协议适配（userAnswered/useHelpCnt/submit 回传选择+正解）+ 求助分享统一到 RIDDLE_HELP 按 actId 分发
 
 ### 活动系统 Activity 双表 (全赛季通用)
-- [memory/projects/project_activity.md](memory/projects/project_activity.md) — ActType/Activity 双 sheet 结构、actId≠actType、活动开启走服务器 start_act、F10 开活动链路与 qcdata GM 工具
+- [memory/projects/project_activity.md](memory/projects/project_activity.md) — ActType/Activity 双 sheet 结构、actId≠actType、活动开启走服务器 start_act、F10 开活动链路与 qcdata GM 工具、Act_Time 排期表 NewSrv 新老服分流与内服固定生效
   - [memory/sessions/activity_2026-08-19_f10_start_act_1105.md](memory/sessions/activity_2026-08-19_f10_start_act_1105.md) — 1105 钓鱼大赛不在 F10 开活动列表：Activity sheet 缺 ActType=1105 行
+  - [memory/sessions/activity_2026-10-08_act_time_newsrv_inner.md](memory/sessions/activity_2026-10-08_act_time_newsrv_inner.md) — 内服固定生效 NewSrv 排期：isDev 双端对称(isWinPlatform_Debug/GAME.IS_DEV) + 内服判定辨析(彩蛋≠内服)
 
 ### 红点系统 RedPoint (s1~s9 + s1001 通用)
 - [memory/projects/project_redpoint.md](memory/projects/project_redpoint.md) — 两层框架(RP_ACTIVITY 服务端协议管页签/HUD + RP_ACT_xxx 数据协议管按钮) + 新活动接红点四步法 + updateRedPoint 动态红点 + actId≠actType 踩坑
@@ -155,6 +166,7 @@
   - [memory/sessions/act1105_fishing_2026-09-18_bitecap_tapeff_multieff.md](memory/sessions/act1105_fishing_2026-09-18_bitecap_tapeff_multieff.md) — 上钩被打断(onBite清未决fallTimer)+点按得分夹紧(照长按math.min)+点按/拉杆特效addEffectGoMulti多实例(ComBtnEffect锚点/单多实例选型表/GoWrapper场景挂载链/UI命名反转)
   - [memory/sessions/act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md](memory/sessions/act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md) — 弱网两连修(抛竿回包本地扣次数直显+btnExit `or _casting`补结算/FULL_SCREEN隐藏不重建恢复显示要补刷) + PC键盘(轮询GetKeyDown/Up映射触摸·无KeyUp的hook不可用/空格状态主按钮/ESC→PHONE_BACK._quitFunc链路) + 面板补全(排行截止倒计时Const[20].**Value1**/图鉴默认选中NEW+scrollToView/Task跳转TaskKind分流) + **weight×1000四入口**(推翻×100·分享卡服务端组装·总分服务端直读) + HelpDes帮助按钮机制(btnRule零代码自动绑) + 中文控制器名安全结论
   - [memory/sessions/act1105_fishing_2026-09-18_sound_effects.md](memory/sessions/act1105_fishing_2026-09-18_sound_effects.md) — 19条音效接入(Sound表Comment驱动·仅s1)：三渔场amb 10566~68/按压音矩阵(摁对同得分口径·长按按下不播)/10559每方向首按/10562力竭才播/循环句柄三件套+ReleaseFunc兜底
+  - [memory/sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md](memory/sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md) — 华为X5适配终版(视频黑边三层模型·bgLoader蹭getImgBgList名单·lineGraph钉中心保spineX/Y参照系·n67归组关联) + 两类resize失效bug(pivot增量漏加/shake基准stale→onAdapt重置) + s1鱼竿消失=autocode Spine表漏50014(全赛季·配置侧修) + pcall吞错要打err
 
 ### FGUI 包/资源框架 (全赛季通用，含 s1001)
 - [memory/projects/project_fgui_package.md](memory/projects/project_fgui_package.md) — FGUI 包：资源目录结构/guiTemplate↔assets加载链路/branch多语言分支机制/FUI bytes二进制格式与解析方法
@@ -174,7 +186,7 @@
   - [memory/sessions/act1105_fishing_2026-09-16_video_bg_blackscreen_material_window.md](memory/sessions/act1105_fishing_2026-09-16_video_bg_blackscreen_material_window.md) — 发现现场：全屏视频背景偶发黑屏→Debug.Break定格→GLoader Materials空→按钮同验定案（主记录在钓鱼模块，双索引）
 
 ### 渠道/地区/审核判断体系 (全赛季通用，含 s1001)
-- [memory/projects/project_channel_region.md](memory/projects/project_channel_region.md) — 发行渠道/地区/送审/版署判断：funclib isXxxProxy/isChinaMainLand/isCheckMode/isAuditPkg + channelConfig AREA→PROXY 三级表 + qcf11 GM 面板
+- [memory/projects/project_channel_region.md](memory/projects/project_channel_region.md) — 发行渠道/地区/送审/版署判断：funclib isXxxProxy/isChinaMainLand/isCheckMode/isAuditPkg + channelConfig AREA→PROXY 三级表 + qcf11 GM 面板 + 内服判定 isWinPlatform_Debug(彩蛋≠内服)
   - [memory/sessions/channel_region_2026-08-06_proxy_checkmode_audit.md](memory/sessions/channel_region_2026-08-06_proxy_checkmode_audit.md) — 全景梳理 + GM 面板开关 + 罗哥"按包vs按服"讨论（纯研究）
 
 ### 装扮系统 DressUp (s1~s9 通用)

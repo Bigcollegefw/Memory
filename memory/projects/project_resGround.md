@@ -54,6 +54,8 @@ seasons: s1~s9, s1001
 3. 实体脚本 getBtnConfTbl: 外城 `genBtnConf` + 注册 `menu.lua BTN_SORT_RANK` 排序；内城 `genInnerBtnConf`，内城菜单 `sortBtn=false` 按插入顺序显示、**无需**排序表
 4. 图标: `assets/res/ui/scenebtnicon/<BtnIcon>`（fileInfo.lua 打包清单，不手改）
 
+菜单 FGUI 三件套与"按钮下小字提示条"（军屯精力/冷却条=extInfo.jobInfo→Menu/ComClassics）见 scene_menu 模块 [project_scene_menu.md](project_scene_menu.md)「clsMenu 的 FGUI 三件套」节。
+
 ## 派遣链路
 
 ### 外城

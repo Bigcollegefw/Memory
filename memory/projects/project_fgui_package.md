@@ -99,11 +99,11 @@ description: FGUI 包的资源目录结构、加载链路、branch 多语言分�
 ## FGUIHierarchyExporter 工具（导出层级+属性到 .claude/fgui_hierarchy/）
 Unity Editor 菜单 **FGUI > Export All Package Hierarchies**，遍历 guiTemplate 所有包，对每个 Component 调 `CreateObject` 实例化后导出层级+控件属性到 md。393 包一次跑完。
 - **架构关键**：用 CreateObject 站在 FGUI 已解析的对象模型上读属性，**不从 bytes 硬解析组件内部**（rawData 要复刻 ConstructFromResource 极复杂）。bytes 解析只适合包级/元件级外壳（见换语言崩溃排查）。
-- **导出字段**（节点行 `- 类型 \`name\` · 属性`）：`data=`customData、`text/title=`文案、`icon/url=`图、`xy/wh=`位置尺寸、`gear=齿轮:控制器[状态]`、`rel→`关联目标；组件顶部 `ctrl:名[状态…]`=控制器及状态。
+- **导出字段**（节点行 `- 类型 \`name\` · 属性`）：`data=`customData、`text/title=`文案、`icon/url=`图、`xy/wh=`位置尺寸、`gear=齿轮:控制器[状态]`、`rel→目标[类型+类型…]`关联（`PARENT`=父组件目标；锚边类只平移跟随，**Ext 边延伸类目标位移时反向改自身宽高、收缩过零=控件消失**，Width/Height/Size 尺寸同步，`%`按比例）；组件头 `size:`=设计尺寸（运行时全屏面板被 makeFullScreen 拉成 GRoot 尺寸，比例适配排查的换算基准）；组件顶部 `ctrl:名[状态…]`=控制器及状态。
 - **齿轮 gear=**：反射读 `GObject._gears` 遍历 10 种齿轮（0=Disp 1=XY 2=Size 3=Look 4=Color 5=Anim 6=Text 7=Icon 8=Disp2 9=FontSz），列控件被哪些 controller 经什么齿轮控制；仅 GearDisplay(Disp) 列可见状态。⚠️ `GetGear(i)` 懒创建，判断配置用 `g.controller!=null` 或反射读 _gears。
 - **atlas 加载**：[EditorLoadResource](Assets/Editor/FGUIHierarchyExporter.cs#L147) 始终返回 null（导出只要结构、不渲染，解码 atlas 无意义）。FGUI 警告（texture not found / should be a component）无害，看 Done 日志为准。
 - **写业务页面**：导出给结构骨架（够写 getWidgetChild/setControllerIndex/addItemFromPool）；业务逻辑（控件 API/封装函数/协议/交互）参考同类现成页面。
-- **relations**：FGUI 没公开读取 API，反射读 `Relations._items` 取 target 名。
+- **relations**：反射读 `Relations._items`（目标）+ `RelationItem._defs`（类型/percent）。RelationItem/RelationDef 是 internal（无 asmdef，Editor 程序集引用不到类型），只能反射不能 typeof。目标为父组件时（bytes targetIndex=-1）实例 name 是空串，须判 `t==obj.parent` 输出 `PARENT`（UnionBox n116 4:3 消失案：btnWenhao 的 PARENT[Bottom_Bottom] 曾因此隐身，n116→n117 的 TopExt_Top 在面板 720→960 拉高链式下移时把高度压成负数；UI 同学 2026-09-21 删该关联修复）。
 
 ## GList 布局与溢出机制 (2026-09-07, 全赛季通用)
 

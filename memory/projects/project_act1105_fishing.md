@@ -39,7 +39,7 @@ description: D-1105 钓鱼小游戏（周年庆 QTE 溜鱼）：页面地图、�
 - **Fishery**: 1001 汉水渔渡(OpenDays={}) / 1002 赤壁江湾(第2/4/6天关) / 1003 锦江深潭(第1/3/5天关)。OpenDays 稀疏表只标关闭天，key=**活动开启第N天**（getActDayIndex 从主面板 _startTime 算，floor(Δ/86400)+1，startTime≤0 防御返回1）
 - **Fishs**: 15 条鱼 {FishImage, Name, Description, Rarity(1/2/3), maxWeight, minWeight}
 - **Rarity**: 1 普通(Score500,decay3)/2 稀有(1000,8)/3 珍贵(1500,12)
-- **Const 常用**: [1]珍稀系数0.85 [2]进度上限200 [3]完美窗1s [4]提杆窗5s [5/6]咬钩1.5~5s [7]溜鱼30s [8]长按40/秒 [9]点按12/次 [10/11]换向5~8s [12]单次得分上限60 [14]长按拉近倍率1.1 [15]长按震屏倍率0.2 [16]短按震屏倍率0.35 [17]短按震屏时长0.3 (14~17 为**倍率/秒**语义, 乘基准像素 SHAKE_BASE_AMP, 2026-09-04 接入) [19]完美加时5s [21]休整2s [22]排行显示50 ~~[23]鱼饵道具3381~~(2026-09-01 废弃, 鱼饵体系整体改为每日次数 playCnt)
+- **Const 常用**: [1]珍稀系数0.85 [2]进度上限200 [3]完美窗1s [4]提杆窗5s [5/6]咬钩1.5~5s [7]溜鱼30s [8]长按40/秒 [9]点按12/次 [10/11]换向5~8s [12]单次得分上限60 [14]长按拉近倍率1.1 [15]长按震屏倍率0.2 [16]短按震屏倍率0.35 [17]短按震屏时长0.3 (14~17 为**倍率/秒**语义, 乘基准像素 SHAKE_BASE_AMP, 2026-09-04 接入) [19]完美加时5s [21]休整2s [22]排行显示50 [23]**鱼饵道具3381(在Value1字段)**——2026-09-01 废弃的只是"消耗鱼饵"玩法(改每日次数 playCnt)，**配置行一直存活且是假显示道具的正规出处**，勿再记成"行废弃"(2026-09-28 纠错)
 
 ## ⚠️ weight 单位口径 (2026-09-11 改 ×1000, 推翻 09-01 的 ×100)
 
@@ -67,11 +67,27 @@ GameState 控制器[抛竿前,抛竿后,上鱼时,溜鱼] + _state 0~4；四方�
 
 ## 震屏/镜头拉近 方案A + GoWrapper 坐标链 (2026-09-04)
 
+> ⚠️ 本节的"快照锚点/每次刷新写 pivot+xy"做法已被 **2026-09-22 屏幕适配终版**取代（见下节）；GoWrapper 坐标链、GGroup 特性、力竭/结算修复仍有效。
+
 **方案A**：震动走 ComScene 组 `setXY`（GGroup.SetXY→MoveChildren 级联成员，增量平移）；缩放走组员各自 `setScale`，成员 pivot 预归一画面中心（`(640-x)/w` 统一公式，全屏矩形恰 0.5/0.5，超界安全无 clamp）→ setScale 不动 xy，与组级震动正交。组员 2026-09-04 时={n21,n71,n70,n67,lineGraph}，**2026-09 背景视频版后={bgLoader,n67,lineGraph}**（三张静态图 n21/n71/n70 设不可见移出、视频载体 bgLoader 入组，另增 onAdaptScreenSize→refreshSceneFxAnchors+applySpinePos 屏幕适配联动）。**GGroup 不是容器**（成员仍挂父容器靠 group 引用关联，不能 AddChild）、**无 scale 级联**（对组 setScale 静默无效）——这是选方案A的根因。FGUI 相机(StageCamera)全 UI 共用，动它=全 UI 抖+hitTest 错位，不可用。
 
 **spine 落点公式**：`落点 = 载体GObject(xy) + (xoffset, −yoffset)`（y 在 DisplayObject.SetPosition `v.y=-yv` 翻转）。lineGraph 被设到 (640,360)+SPINE_POS={0,-280} → (640,640)。**GoWrapper 的 pivot 补偿失效**（SetWrapTarget 里 SetSize(0,0)→contentRect 0×0），载体 setXY 是裸挪；但缩放锚点=gameObject 位置，载体设在画面中心则 zoom 自动围绕中心。spine 经 `SetNativeObject` **替换** graph 的 displayObject（非子物体挂载），渲染层级=载体 graph 的编辑器显示顺序。
 
 **力竭/结算状态泄漏两修**（2026-09-04）：① updateShake 的 holding 判定补 `not f.exhausted`——力竭 2s 休整期 f.dir/warnT/_holdBtn 全保留，长按不松手会持续震屏缩放（轮询型守卫清单漏新状态，入口型 onReelTap/updateHoldScore 原本就有）；② gameOver 失败分支补 `playSpine("idle2", true)`——此前失败不切 spine，长按循环动画（SkeletonAnimation 自驱不依赖 updateFrame）在透明 notMaskTouch 结算窗下无限重播。详见 [act1105_fishing_2026-09-04_shake_zoom_spine_linegraph.md](../sessions/act1105_fishing_2026-09-04_shake_zoom_spine_linegraph.md)。
+
+## 屏幕适配终版 + 视频背景黑边 (2026-09-22, s9 主/s1 已同步)
+
+**分辨率策略**：<16:9 → 设计 1280×960；横屏 <4:3 再 MatchWidth → GRoot=1280×(更高)，华为X5(624×556,qcf11 可模拟)=1280×**1141**。面板 makeFullScreen 跟随 GRoot；onInit 在 New 内部（InitFunc 之前）就跑，组关联已动过成员坐标。
+
+**视频黑边三层模型**：`bgLoader(FGUI框) → RT(创建时拷贝框尺寸) ← mp4按原生比例画进RT`。FGUI层黑边=框没盖住(cover消)；RT内部黑边=mp4比例≠框比例(只有框比例=片源比例能消，cover治不了；Login mp4 1280×720 vs RT 1620×960 → 残留~2.5%/边)。**Login 稳的原因**：loaderBg 命中基类 getImgBgList 名单→tryAdjustImgBgSize(固定pivot+cover+center 三步无状态绝对值)自动跑。
+
+**终版职责表**：bgLoader=蹭基类名单(覆写getImgBgList)+updateShake写cover×zoom；lineGraph=代码每次钉面板中心(SCENE_FX_PIN_CENTER，保 applySpinePos 鱼竿公式前提与策划调参参照系)+init一次性pivot锁；n67=位置全归组关联+一次性pivot锁。refreshSceneFxAnchors 只管缩放+钉位，不写其他位置。
+
+**两类"resize后失效"bug（帧循环常驻写入者+一次性捕获基准）**：①pivot增量公式漏加当前pivot→二次进入节点甩飞~pivot×尺寸(实测~950px)；②_shake.baseX 只捕获一次→resize后每帧把组拽回旧位置(打印正确但下帧被毁，底部210px黑边，重进才好)→onAdaptScreenSize 重置基准(扣lastOx/lastOy)。**写每帧写位置的逻辑必问"基准在resize后还有效吗"**。
+
+**s1 鱼竿消失定案（配置问题）**：autocode/Spine.lua 表只到 50013 **无[50014]**(资源 e50014.b 在盘)，getPath(50014) nil.Path 报错被 initSpine pcall 吞→全赛季鱼竿无声消失(s9同挂)。修复=把 e50014 登记回 spine 配置表重导表。**pcall 吞错必须打 err**。调试打印三处(funclib/videoPlayer/s1initSpine)标 TODO 临时调试待清理。
+
+详见 [act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md](../sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md)。
 
 ## 资源路径（extGLoader setUrl 直读 assets/res）
 
@@ -168,3 +184,4 @@ Book 详情 ComFishInfo **n62**【分享】→ CHAT_SHARE 选频道 → 聊天�
 - [act1105_fishing_2026-09-16_video_bg_blackscreen_material_window.md](../sessions/act1105_fishing_2026-09-16_video_bg_blackscreen_material_window.md) — 背景视频链路全景(预载/预播/复用RT·仅s1·旧赛季死代码) + 进Game偶发黑屏根因(FGUI首帧材质空窗口,Debug.Break定案) + NTexture缓存
 - [act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md](../sessions/act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md) — 弱网两连修(次数直显+btnExit or _casting补结算) + PC键盘(轮询映射/空格/ESC链路_quitFunc) + 面板补全(排行截止倒计时Const[20].Value1/图鉴默认选中NEW+scrollToView/Task跳转TaskKind分流/×1000四入口/总分服务端直读) + HelpDes帮助按钮机制 + 中文控制器名结论
 - [act1105_fishing_2026-09-18_sound_effects.md](../sessions/act1105_fishing_2026-09-18_sound_effects.md) — 钓鱼19条音效接入(Sound表Comment驱动)：三渔场amb/按压音矩阵(摁对同得分口径/长按不播)/每方向首按发力/力竭才播长按结束/循环句柄三件套+ReleaseFunc兜底(仅s1)
+- [act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md](../sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md) — 华为X5适配终版(黑边三层模型/bgLoader蹭tryAdjustImgBgSize名单/lineGraph钉中心保策划调参)+两类resize失效bug(pivot再入/shake基准stale)+s1鱼竿消失=autocode Spine表漏50014

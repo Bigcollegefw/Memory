@@ -47,6 +47,13 @@ InitFunc 流程: 设置 state → 发 rglev 请求 → `btn:callTouchUpFunc()` �
 ## 已知时序特性（已核实）
 - 手点首占 tab 的回调会先 `setOccLev(self._occMaxLev)` 定位最高等级（s8 起该行包在 `_rglevReady` 条件内，防止模拟点击时用未初始化的 _occMaxLev 覆盖外部传入等级）
 
+## _btnListIdx 动态下标体系 (2026-09-14 r78198/78206/78208, chengwei.zhang, #111791 全服战力排行)
+- **改动**: `initButtonList` 建按钮时动态记录 `self._btnListIdx[state] = idx`，`InitFunc/updateBtn/setListButtonFunc/updateFirstOccRp` 全部改读它，替代硬编码 `BTN_LIST_IDX` 常量表（该表仍在文件里但 STATE_TO_BTN 之外已无人用）
+- **动机**: 风华 tab 有 `isFenghuaClose()` 条件插入，硬编码下标在屏蔽风华的地区会错位（新 CROSS_DPS=17 全服榜排在风华后，风华关闭时下标漂移）
+- **已知坑**: `USER_HARM(12)/USER_THARM(13)` 在 STATE_TO_BTN 里借 USER_BP 的下标（无独立按钮），重构后 `_btnListIdx[12]=nil`。路径: 战功tab → btnMerit 下拉选伤害 → updateBpList 设 _state=12 → OnUnionInfoChanged 钩子(425行) → updatePanel → onBtnRankTouchUp(12,true) → updateBtn → getItemAt(nil) → GetChildAt(nil) SLua 报错。s1/s5/s9 三份同款代码都有此隐患
+- 教训: 把"下标来源"从静态表挪到建按钮时注册，会丢失 STATE_TO_BTN 里的别名映射（harm→BP）；新增无按钮 state 时同理
+- **坑2: 阵营页文字↔榜单配对被翻转**。文案: 37509=阵营积分/37652=所属州积分/7640=联盟积分；视图: UNION_CAMP_SCORE→State5(阵营-联盟积分)、POWER_SCORE→State6(阵营-势力积分)。s4 鼻祖配对(=s9 重构前): 37652→POWER_SCORE、7640→UNION_CAMP_SCORE，靠 BTN_LIST_IDX.POWER_SCORE=1/UNION_SCORE=2 的"错位"常量实现；重构按创建顺序登记后翻转成 37652→UNION_CAMP_SCORE、7640→POWER_SCORE，"所属州积分"tab 打开联盟榜。修法=对调两行 createBtn 的 state 参数(保持 tab 顺序)，s5~s9 五个赛季同款
+
 ## 相关会话
 - [resGround_2026-08-17_occ_rank_button.md](sessions/resGround_2026-08-17_occ_rank_button.md) — 资源地跳转首占榜按钮 + 等级页签定位，含三轮时序踩坑全过程 (s8)
 - [rank_2026-08-19_rgrank_elseif_pingpong.md](sessions/rank_2026-08-19_rgrank_elseif_pingpong.md) — rgrank 7↔6 死循环：elseif 乱序同步乒乓根治 + 回声字段语义辨析 + 弱网分析 (s1~s9+s1001)
