@@ -19,8 +19,8 @@
 - [memory/projects/project_hero_attr.md](memory/projects/project_hero_attr.md) — 通用经验
   - [memory/sessions/hero_attr_2026-07-10_talk_voice_chain.md](memory/sessions/hero_attr_2026-07-10_talk_voice_chain.md) — Talk 字段完整加载链路 + 空字段兼容性
 
-### 烽火台眼 Flag (s1~s6 通用)
-- [memory/projects/project_firebeacon_flag.md](memory/projects/project_firebeacon_flag.md) — 通用经验
+### 烽火台眼 Flag (全赛季)
+- [memory/projects/project_firebeacon_flag.md](memory/projects/project_firebeacon_flag.md) — 烽火台眼/普通烽火台同为 ETYPE_FLAG(87) grdFlag.lua，isFirst 区分；失效条件；相关 ETYPE 对照表（原文件丢失，2026-12-07 按核实事实重建）
 
 ### 英雄营地 (s1~s9 + s1001 通用)
 - [memory/projects/project_hero.md](memory/projects/project_hero.md) — 架构、按钮绑定、数据流、子面板体系
@@ -66,6 +66,10 @@
   - [memory/sessions/union_2026-06-24_entity_script_locate.md](memory/sessions/union_2026-06-24_entity_script_locate.md) — 墨守楼实体脚本定位 + 场景实体查找方法论
   - [memory/sessions/union_2026-07-07_act1026_comstate_hierarchy.md](memory/sessions/union_2026-07-07_act1026_comstate_hierarchy.md) — Act1026 ComState_1~7 FGUI模板与Lua实例引用层级关系
 
+### 补给点 SupplyPoint (联盟补给点全赛季；同盟补给点 s5~s10)
+- [memory/projects/project_supply_point.md](memory/projects/project_supply_point.md) — 两种补给点(联盟菜单 / 同盟计策17「连营通辎」)数据源与 isSupplyFlag、能当补给点的实体×拖动处理表(城池/关隘/烽火台/战略要地大营/水寨大营)、拖动 vs 非拖动全部发 s_flag_add_soldier 入口及 eid 传递情况(哪些故意 INVALID_EID)、协议/配置 Const[16~22]/GM 开同盟计策流程
+  - [memory/sessions/supply_point_2026-12-07_drag_supply_eid.md](memory/sessions/supply_point_2026-12-07_drag_supply_eid.md) — 拖动去同盟补给点却走向联盟补给点：拖动派遣 5 处 tryFlagAddSoldier 没传 eid(INVALID_EID 服务端默认找)，s5~s10 补 eid 已提交(r84258/r84260) + 各赛季行号表 + 同盟计策 GM 开法 + 测试矩阵 + 跨赛季三方合并模拟法(svn cat -r BASE + diff3 + svn patch --dry-run) + 烽火台眼/战略要地辨析
+
 ### 冠军拍卖/跨服拍卖 (s1, s3, s5~s10, s1001；s2/s4 赛季线弃用)
 - [memory/projects/project_champion_auction.md](memory/projects/project_champion_auction.md) — 面板体系：数据表(Act1114)、协议(cross_auc)、时间系统与**时区机制**(getTimeInWeek+getDiffTimeZone / [utc]/[t]文本标记)、批量竞价
   - [memory/sessions/champion_auction_2026-07-21_init_fixes.md](memory/sessions/champion_auction_2026-07-21_init_fixes.md) — 初始适配：价格/时间系统/红点/自动竞价/批量竞价5项修复
@@ -73,6 +77,10 @@
   - [memory/sessions/champion_auction_2026-08-11_batch_auction_bugfix.md](memory/sessions/champion_auction_2026-08-11_batch_auction_bugfix.md) — 批量竞价多bug修复(别名/存档key/星石计价/n75)+AI审查三结论澄清+联盟批量同源bug
   - [memory/sessions/champion_auction_2026-08-03_autobid_remove_timer.md](memory/sessions/champion_auction_2026-08-03_autobid_remove_timer.md) — F-0005自动竞价移除+ConAuction controller隐藏机制+倒计时负数钳制+时间边界原理
   - [memory/sessions/champion_auction_2026-11-02_timezone_fix.md](memory/sessions/champion_auction_2026-11-02_timezone_fix.md) — 时区换算修复(已同步s1/s3/s5~s10/s1001,s2/s4弃用)+[utc]/[t]文本标记机制+TIME_UTILS函数表+3处记忆过时更正(协议cross_auc/数据表Act1114)
+
+### 联盟拍卖 UnionAuction (弹窗功能 s1, s3, s5~s10, s1001；s2/s4 无入口)
+- [memory/projects/project_union_auction.md](memory/projects/project_union_auction.md) — 协议族/auction_info 字段语义(buyType落锤标记)/竞得判定/ComUnlist 双tab结构/DataMgr 跨季访问器差异表/createPopComPanel 缩放盲区(popComSx/popComSy)
+  - [memory/sessions/union_auction_2026-11-13_comunlist_bought_tab.md](memory/sessions/union_auction_2026-11-13_comunlist_bought_tab.md) — ComUnlist 双tab改版：未上架三列+竞得物品整合、零新增协议、Act1114 移植差异、跨季 API 三坑(getNowAuctionList/registerRichTextLink/GEM_SKILL1_LEV_IDX)、tip 缩放根因+数值对账+FGUI↔Unity 坐标语义事实表(pivot/x/y/Inspector 镜像/getWidth 不含缩放)
 
 ### 冠军服 Act1093 (s5~s9 通用)
 - [memory/projects/project_champion_server.md](memory/projects/project_champion_server.md) — 冠军服热力值评定页面：数据表/协议/FGUI组件/两套角标体系
@@ -139,6 +147,10 @@
 - [memory/projects/project_troop_attr.md](memory/projects/project_troop_attr.md) — getAttrInfoTbl 返回表(按属性×来源记账)、18 种来源各自的数据来源、flags 划账、TROOP_BUFF 的 isWuChao 分叉与 proxy 契约、带兵口径(主城/乌巢/GVG)、乌巢服务端快照(50级/0星/锻造+10%)为何"全满"
   - [memory/sessions/gvg_2026-12-15_formation_settroopsnew.md](memory/sessions/gvg_2026-12-15_formation_settroopsnew.md) — GVG 编队页里的属性预览实例：每将 +10% 来自专武锻造属性 9001，不是技能
 
+### 神兽系统 GodBeast (s2~s10 通用；计策使用面板 s5~s10)
+- [memory/projects/project_godbeast.md](memory/projects/project_godbeast.md) — 神兽阁/世界实体/数据流两处UI数据源/协议族(op_remove=操控者变更勿挂业务·实体层AOI勿挂)/阵亡计策终止推c_check定案/GM测试三步速查
+  - [memory/sessions/godbeast_2026-11-13_ustrategy_die_ui_clear.md](memory/sessions/godbeast_2026-11-13_ustrategy_die_ui_clear.md) — 计策神兽阵亡UI残留全案：根因在服务端(阵亡未清数据)+方案四轮演进(最终服务端推c_check客户端零改动)+计策图标拉取点穷举(交互才刷设计)+GM流程与纯客户端伪造按钮红线
+
 ### 资源地 (s1~s9, s1001 通用)
 - [memory/projects/project_resGround.md](memory/projects/project_resGround.md) — 外城/内城资源地实体脚本、军屯机制、派遣链路
   - [memory/sessions/resGround_2026-07-23_checkBeArray_intercept.md](memory/sessions/resGround_2026-07-23_checkBeArray_intercept.md) — 军屯采集/扫荡 + 内城扩建/扫荡加张春华列阵拦截 (s5~s9)
@@ -170,7 +182,7 @@
   - [memory/sessions/activity_2026-10-08_act_time_newsrv_inner.md](memory/sessions/activity_2026-10-08_act_time_newsrv_inner.md) — 内服固定生效 NewSrv 排期：isDev 双端对称(isWinPlatform_Debug/GAME.IS_DEV) + 内服判定辨析(彩蛋≠内服)
 
 ### 红点系统 RedPoint (s1~s9 + s1001 通用)
-- [memory/projects/project_redpoint.md](memory/projects/project_redpoint.md) — 两层框架(RP_ACTIVITY 服务端协议管页签/HUD + RP_ACT_xxx 数据协议管按钮) + 新活动接红点四步法 + updateRedPoint 动态红点 + actId≠actType 踩坑
+- [memory/projects/project_redpoint.md](memory/projects/project_redpoint.md) — 两层框架(RP_ACTIVITY 服务端协议管页签/HUD + RP_ACT_xxx 数据协议管按钮) + **接框架vs本地判定(消费范围定,Act1138回退定案)** + 新活动接红点四步法 + updateRedPoint 动态红点 + actId≠actType 踩坑
   - [memory/sessions/redpoint_2026-09-01_act1105_full_chain.md](memory/sessions/redpoint_2026-09-01_act1105_full_chain.md) — Act1105 红点全链路实施：四步法首发 + 服务端主路实验(注释子模块页签仍亮) + 判定口径锚定面板决策 + 按钮三件套模板
 
 ### 钓鱼小游戏 Act1105 (s1~s9, s1001 全量同步)
@@ -186,6 +198,10 @@
   - [memory/sessions/act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md](memory/sessions/act1105_fishing_2026-09-18_s1_pc_weaknet_batch.md) — 弱网两连修(抛竿回包本地扣次数直显+btnExit `or _casting`补结算/FULL_SCREEN隐藏不重建恢复显示要补刷) + PC键盘(轮询GetKeyDown/Up映射触摸·无KeyUp的hook不可用/空格状态主按钮/ESC→PHONE_BACK._quitFunc链路) + 面板补全(排行截止倒计时Const[20].**Value1**/图鉴默认选中NEW+scrollToView/Task跳转TaskKind分流) + **weight×1000四入口**(推翻×100·分享卡服务端组装·总分服务端直读) + HelpDes帮助按钮机制(btnRule零代码自动绑) + 中文控制器名安全结论
   - [memory/sessions/act1105_fishing_2026-09-18_sound_effects.md](memory/sessions/act1105_fishing_2026-09-18_sound_effects.md) — 19条音效接入(Sound表Comment驱动·仅s1)：三渔场amb 10566~68/按压音矩阵(摁对同得分口径·长按按下不播)/10559每方向首按/10562力竭才播/循环句柄三件套+ReleaseFunc兜底
   - [memory/sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md](memory/sessions/act1105_fishing_2026-09-22_x5_adapt_video_bg_refactor.md) — 华为X5适配终版(视频黑边三层模型·bgLoader蹭getImgBgList名单·lineGraph钉中心保spineX/Y参照系·n67归组关联) + 两类resize失效bug(pivot增量漏加/shake基准stale→onAdapt重置) + s1鱼竿消失=autocode Spine表漏50014(全赛季·配置侧修) + pcall吞错要打err
+
+### 特技道具抽取 Act1138 (活动 s4~s10, 累抽功能仅 s10)
+- [memory/projects/project_act1138.md](memory/projects/project_act1138.md) — 面板体系/配置表/协议族(exclusive_draw)/actId=171≠actType/累抽弹窗TimesReward/本地红点/奖励展示两轨制
+  - [memory/sessions/act1138_2026-11-10_cum_reward_full_chain.md](memory/sessions/act1138_2026-11-10_cum_reward_full_chain.md) — 累抽奖励全链路(s5~s10) + addItem冗余审查(#117574) + 红点空锚点修复 + return bug + 红点接框架→回退定案(消费范围判断) + season_merge.py 修复
 
 ### FGUI 包/资源框架 (全赛季通用，含 s1001)
 - [memory/projects/project_fgui_package.md](memory/projects/project_fgui_package.md) — FGUI 包：资源目录结构/guiTemplate↔assets加载链路/branch多语言分支机制/FUI bytes二进制格式与解析方法
@@ -228,8 +244,15 @@
   - [memory/sessions/gameplay_cache_2026-08-14_medal_time_guard_field_merge.md](memory/sessions/gameplay_cache_2026-08-14_medal_time_guard_field_merge.md) — 聊天勋章同一玩家不一致排查：时序保护整体拒绝→字段级合并修复 + GM指令改服务器时间坑 + setChatMsgList/__msgList 数据链讲解
 
 ### 值日打包工具链 duty_pack (仓库级，无赛季概念)
-- [memory/projects/project_duty_pack.md](memory/projects/project_duty_pack.md) — **值日管家手册**：版本号机制/每日流程命令/后台矩阵/SVN安全使用边界/生成新周值日清单工作流
+- [memory/projects/project_duty_pack.md](memory/projects/project_duty_pack.md) — **值日管家手册**：版本号机制/每日流程命令/后台矩阵/SVN安全使用边界/生成新周值日清单工作流/**Y11ServerConfigTool 值日优先**/本机 1080 代理转发已配
   - [memory/sessions/duty_pack_2026-09-08_weekly_duty_full_guide.md](memory/sessions/duty_pack_2026-09-08_weekly_duty_full_guide.md) — 首次值日全景：278/279 数字锚点、打02资源时间窗、PM 服务器清单模式、海外(东南亚9/17公测/韩国9/22删档)节奏、serverInfoCode 执行偏差
+  - [memory/sessions/duty_pack_2026-11-17_y11serverconfigtool_proxy.md](memory/sessions/duty_pack_2026-11-17_y11serverconfigtool_proxy.md) — Y11ServerConfigTool 逆向全貌/四页签用法与边界(值日优先用)/SOCKS 1080 portproxy 打通/版本号假期断档校准/seasonFileInfo·INSTALL_VERSION.SCRIPT 机制
+  - [memory/sessions/login_patch_2026-11-17_verify_stuck_holystele.md](memory/sessions/login_patch_2026-11-17_verify_stuck_holystele.md) — 值日玩家问题：卡"检验资源合法性"排查全案（双索引，主记录在登录热更补丁模块）
+
+### 登录热更补丁 login_patch (全赛季通用, base 层)
+- [memory/projects/project_login_patch.md](memory/projects/project_login_patch.md) — btnEnter→tryLogin 闸门链/PATCH_UPDATE 八状态机(检验资源合法性=PanelState[6])/一文件一zip CDN补丁体系/downPatchRec断点缓存坑/双日志排查法(login.log不记Lua错误)/LOGIN_LOAD后半段三任务加权与卡点二分法/赛季世界地图资产(WORLD_ASSET)损坏即卡95%且清数据无效
+  - [memory/sessions/login_patch_2026-11-17_verify_stuck_holystele.md](memory/sessions/login_patch_2026-11-17_verify_stuck_holystele.md) — 卡"检验资源合法性"全案：holySteleData 坏 zip 四层原因链(杀软锁_temp→坏zip缓存命中→解压静默失败→md5 nil format崩溃断自愈) + 玩家自救话术(删Data文件夹=btnClean)
+  - [memory/sessions/login_patch_2026-11-21_world5_asset_stuck_95.md](memory/sessions/login_patch_2026-11-21_world5_asset_stuck_95.md) — 正式服Z3(S5)卡"正在載入遊戲資源..."95%全案：world_5资产损坏NRE被吞(c_login_ok→userDataMgr→WorldDataManager) + login.log会话二分定位 + SVN单文件回退SOP(TortoiseSVN三种回退操作/message格式判读/回退≠删除) + 真机日志获取(安卓adb/iOS Xcode容器) + 与holyStele案对照(清数据不可救vs可救)
 
 ### 工具能力 (环境级，跨模块)
 - [memory/projects/project_tool_xlsx_doc.md](memory/projects/project_tool_xlsx_doc.md) — req-analyze/req-load skill: 需求文档分析落盘 requirements/ + 跨会话重建（提取脚本+两遍法看图+踩坑）

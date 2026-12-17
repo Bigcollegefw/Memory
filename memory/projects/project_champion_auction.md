@@ -144,3 +144,5 @@ AI 审查易误报点（先查需求+联盟差异表，别只看联盟写法）�
 - [champion_auction_2026-08-11_batch_auction_bugfix.md](.claude/memory/sessions/champion_auction_2026-08-11_batch_auction_bugfix.md) — 批量竞价多bug修复(别名污染/存档key失效/星石计价/n75 PAGE偏移)+AI审查三结论澄清+联盟批量同源祖传bug
 - [champion_auction_2026-08-03_autobid_remove_timer.md](.claude/memory/sessions/champion_auction_2026-08-03_autobid_remove_timer.md) — F-0005自动竞价代码彻底移除(非锁IsAuto;更正08-11中间态)+ConAuction controller隐藏机制+公示期倒计时负数钳制+时间+7/-7边界原理
 - [champion_auction_2026-11-02_timezone_fix.md](.claude/memory/sessions/champion_auction_2026-11-02_timezone_fix.md) — 时区换算修复(s5 getTimeInWeek+getDiffTimeZone)+[utc]/[t] 文本标记机制全解+TIME_UTILS 函数表+3处记忆过时更正(全赛季/协议cross_auc/数据表Act1114)
+
+> 联盟拍卖（同 FGUI 包的非跨服版）已单列 [project_union_auction.md](project_union_auction.md)，联盟侧 ComUnlist 双 tab 改版见其会话 union_auction_2026-11-13_comunlist_bought_tab.md（含跨服 user_get_auc_info=赠送遗留、Act1114ItemCheck 渲染参照）。

@@ -22,7 +22,7 @@ type: project
 - `s*/panel/unionMember/unionGroupMgr.lua` — 分组管理 DataMgr
 
 ### 联盟核心
-- `s*/panel/union/unionDataMgr.lua` — 联盟主数据管理器
+- `s*/panel/union/unionDataMgr.lua` — 联盟主数据管理器（含补给点数据 `isSupplyFlag`/`_supplyFlagInfo`/`_strategySupplyEntity`，计策效果 `_strategyList`；补给链路见 [project_supply_point](project_supply_point.md)）
 - `s*/panel/union/unionAuthDataMgr.lua` — 权限数据
 - `s*/panel/union/UnionCreate.lua` — 创建联盟
 - `s*/panel/union/UnionJoin.lua` — 加入联盟
