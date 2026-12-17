@@ -18,6 +18,7 @@
 **收到任务先查项目根目录下的 `.claude/MEMORY.md`，按功能模块找，不按赛季。**
 
 > 路径区分: `.claude/memory/` 是项目自定义记忆。**不是** `~/.claude/projects/` 下的 Claude Code 系统记忆目录。所有 Read/Write/Edit 用项目根目录的相对路径。
+> **不要主动往 `~/.claude/projects/` 系统记忆目录写记忆**（不改它的 MEMORY.md、不新建 .md）；只有用户输入 `/summarize-session` 时才按 skill 落盘到 `.claude/memory/`。
 
 项目代码从 s1 流向后续赛季（s2→s3→s4→...），大部分模块逻辑跨赛季通用。
 搜索时以功能关键词为准：搜"排行榜"而非"s5排行榜"。

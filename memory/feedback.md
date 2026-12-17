@@ -17,6 +17,12 @@ type: feedback
 - 正确做法：用 Edit 工具对特定段落插入注释
 - 贴图替换方式：MeshRenderer 的 _Texture 属性指向预渲染图片，换贴图即换文字
 - 共用存档key会导致各模块状态互相影响（如s3~s5共用savedialogue）
+- 不要主动往 `C:\Users\xiang.liu1\.claude\projects\` 下的 Claude Code 系统记忆目录写记忆（改 MEMORY.md 索引或新建 .md 都不要）
+  - 原因：用户以项目根目录 `.claude/MEMORY.md` 这一套为主记忆目录，系统记忆目录的内容不受用户掌控
+  - 正确做法：任务做完不主动写任何记忆文件；用户输入 `/summarize-session` 时再按 skill 落盘到 `.claude/memory/`
+- 记忆（session / project）只记代码的最新现状：被后续改动取代的旧做法直接删，不写「首版 / 已取代 / 原写法」这类新旧对照
+  - 原因：旧改动已经不存在，留着只会让读的人去分辨哪条有效
+  - 正确做法：`/summarize-session` 重读代码后按现状写；发现既有记忆过时就原地改成现状，不在后面追加勘误
 
 ## FGUI组件模式
 - `initCombox(self, {"btnMerit"}, conf)` — 传字符串路径而非comBox变量

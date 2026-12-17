@@ -114,8 +114,16 @@ clsObject (根)
 - 同一面板壳要支持多种完全不同的业务? → YES → 分离模式
 - 只是展示单一内容? → NO → 逻辑全写 Panel 自身（99% 的情况）
 
+### 只读预览怎么实现（HERO_CAMP_PREVIEW，2026-12-15 从乌巢/GVG 编队页点卡梳理）
+- 调用：`PANEL_HERO_CAMP.show(TYPE.PREVIEW, panelArgs)`，panelArgs = `{heroType, heroInfo, isShare, clickBlockTips}`。`show`（HeroCamp.lua:615）先找已有 `HERO_CAMP` 面板复用其 3D 场景（新建 `HERO_CAMP_COPY` 叠上去，退出时 `tryGenHeroObj` 换回原武将），没有才 `PANEL_SCENE_BASE.createHeroScene(heroType…)`
+- 链路：`HeroCamp:InitFunc(sceneObj, pType, ...)` → `switchLogicObj` → `LOGIC_CONF[TYPE.PREVIEW] = HERO_CAMP_PREVIEW.clsObj:New(panel):init(...)`
+- **数据由调用方递进来**：`self._heroInfo = heroInfo or HERO_DATA_MGR.getHeroDefaultInfo(heroType)`，不重新拉；乌巢递的是服务端 50 级快照，所以预览的是"活动内形态"而不是主城真实武将。`isShare=false` 时按快照重算 DPS，`true`（聊天分享卡）用冻结值
+- **只读手段**：`Zhaomu=2`、隐藏左侧武将列表与招募条件、隐藏 `LAYER_MAIN_UI`（release 时恢复）；详情/技能页签可看，加点/天赋/加号按钮与遮罩点击 → `TELLME_BASE.normalById(clickBlockTips)`。`clickBlockTips` 默认 36098「武将预览中，无法点击」，由调用方按场景定制（乌巢编队页传 24937「乌巢活动内武将数据固定…」）
+- 面板侧保险：`switchPage` 里只要 `logicType ~= TYPE.MY`，进加点和天赋页一律拦
+
 ## 相关会话
 
 - [session_hero_2026-06-22_liezhuan.md](../sessions/session_hero_2026-06-22_liezhuan.md) — 新增列传按钮与文本展示
 - [session_hero_2026-06-23_panel_logic_pattern.md](../sessions/session_hero_2026-06-23_panel_logic_pattern.md) — Panel/Logic 分离模式全景分析
 - [hero_2026-07-14_herolist_sample_sort.md](../sessions/hero_2026-07-14_herolist_sample_sort.md) — HeroList 排序：主公卡提到新武将之后、其他未上阵之前 (s1+s1001)
+- [gvg_2026-12-15_formation_settroopsnew.md](../sessions/gvg_2026-12-15_formation_settroopsnew.md) — 编队页点卡打开 HeroCamp 只读预览的完整链路（show 场景复用 / PREVIEW logic 的数据来源与拦截手段 / clickBlockTips 定制）

@@ -105,8 +105,27 @@ Unity Editor 菜单 **FGUI > Export All Package Hierarchies**，遍历 guiTempla
 - **写业务页面**：导出给结构骨架（够写 getWidgetChild/setControllerIndex/addItemFromPool）；业务逻辑（控件 API/封装函数/协议/交互）参考同类现成页面。
 - **relations**：反射读 `Relations._items`（目标）+ `RelationItem._defs`（类型/percent）。RelationItem/RelationDef 是 internal（无 asmdef，Editor 程序集引用不到类型），只能反射不能 typeof。目标为父组件时（bytes targetIndex=-1）实例 name 是空串，须判 `t==obj.parent` 输出 `PARENT`（UnionBox n116 4:3 消失案：btnWenhao 的 PARENT[Bottom_Bottom] 曾因此隐身，n116→n117 的 TopExt_Top 在面板 720→960 拉高链式下移时把高度压成负数；UI 同学 2026-09-21 删该关联修复）。
 
-## GList 布局与溢出机制 (2026-09-07, 全赛季通用)
+## 跨包粘贴"悬空引用"排查（2026-11-27 GVGLeagueTeam/SetTroopsNew 案例，全赛季通用）
 
+**表现**：编辑器里组件显示红框 ×；层级导出里该节点 `wh=0x0` 无子节点无控制器（坐标仍是设计值，如三张卡间距 206 按 190 宽排的）；运行时不报错但节点是**空 GComponent**（[GComponent.cs:1519-1528](Assets/FairyGUI/Scripts/UI/GComponent.cs#L1519-L1528) `pkg.GetItem(src)` 为 null → `NewObject(type)`）。
+
+**包/资源/实例/引用**：包=资源文件夹（各有 8 位 id，如 Act1013=`464mdfxo`、GVGLeagueTeam=`gvgl2026`、Common=`8j9fnm87`、Common_img=`hz0pqm7n`）；资源=包里一个元件（id+名字）；组件里的"实例"记着 `src`=目标资源 id + `pkgId`=目标所在包 id（**同包省略 pkgId**，跨包才写，`ui://包id资源id`）。跨包引用有两种做法：真跨包引用（包 dependencies 里登记，package.lua getDependPackNames 自动加载）或把资源复制进本包（项目惯例）。
+
+**三步排查**（**客户端 bytes ≠ 编辑器工程，两边要分别核对**）：
+1. **客户端 bytes**：解析包 dependencies + 每个组件子节点的 `src/pkgId` 是否在元件表（见下方"组件内解析"）。悬空 = src 不在表里、也不是跨包。
+2. **编辑器工程**：`D:\y11\designer\branch\<分支>\FGUIProject\assets\<包名>\package.xml` 登记的 `id` ↔ 磁盘文件（`path`+`name`）。"登记了但文件不在" = 编辑器画 ×。
+3. **SVN**（工作副本根 `D:\y11\designer`）：`svn status` 干净 + `svn ls <路径>` 查不到 = 从未提交；`svn log -v` 看哪次提交漏了。典型成因：策划本机新文件覆盖了旧路径但只提交了 `D`，新文件停在未版本控制状态——他本机正常，别人更新下来全是 ×。
+
+**发布产物滞后**：客户端 `guiTemplate/<包>/<包>_fui.bytes` 是某次发布的快照，可能既含已删元件、又缺新元件（中间态发布）。判断"包里有没有某组件"以 bytes 为准，别只看 mtime 或层级导出。
+
+**组件 rawData 内解析（在上文 bytes 格式基础上，stringTable 共用）**：
+- 块 0：`sourceWidth(int) sourceHeight(int)`…；块 1 控制器：每条 `nextPos(short 相对)` + 子索引表，子块 0=`name(ReadS) autoRadioGroup(bool)`，子块 1=`pageCount(short)` + **pageId/pageName 逐对交错** `ReadS`×2，随后（version≥2）`homePageType(byte)`（1=跟常量再读 short；0/2/3 其他），子块 2=actions
+- 块 2 子节点：每条 `dataLen(short)` + 子索引表，子块 0=`type(byte, ObjectType 枚举) + src(ReadS) + pkgId(ReadS)`，子块 1=`tooltips(ReadS) + groupId(short)`，子块 2=齿轮列表：每条 `gearIndex(byte) + controllerIndex(short)` + 各齿轮数据；**GearDisplay/GearDisplay2 = `cnt(short)` + pages(ReadSArray)**，pages 里是**编辑器页 id 不是运行时下标**
+- 块 3=relations。实例自带 `visible="false"` 序列化在对象头（Setup_BeforeAdd 尾部 `if (!ReadBool()) visible=false`），与齿轮无关
+
+**齿轮显示 ≠ 对象可见（两层独立开关）**：GearDisplay.Apply → `CheckGearDisplay` → `_internalVisible` → `ChildStateChanged` 只管把 displayObject **加进/移出渲染列表**；对象自身的 `GObject.visible`（XML `visible="false"` 读进 `_visible`）→ `internalVisible2 = _visible && group` → `displayObject.visible`。**XML 默认隐藏的节点，齿轮页设对了也不显示，必须 Lua 显式 `setVisible(true)`**（主编队/乌巢/GVG 的 ButtonSoldier `n16` 都是 `setVisible(true)` + `Hide=1` 双管齐下）。排查"齿轮不生效"先看 XML 该节点有没有 `visible="false"`。
+
+## GList 布局与溢出机制 (2026-09-07, 全赛季通用)
 源码 [GList.cs](Assets/FairyGUI/Scripts/UI/GList.cs) UpdateBounds（非虚拟分支）。**"子项显示不出来"= 布局把子项排/换到视口外 + 溢出处理决定能否看见，缺一不可**：
 - 布局：**单行横排**=x 累积永不换行；**横排流动**(列数=0)=按视口宽度换行（`curX+child.width>viewWidth`）；横排流动+列数>0+自动调整子项=按个数换行+按比例压缩填满（**拉宽视口无效**，只改压缩比例）
 - 溢出处理：可见=画出界（可能被后画的兄弟盖住）/ 隐藏=裁 / 滚动=视口 mask 裁剪+可拖（**能否滑动是逐列表配置，非 GList 默认能力**）
@@ -128,3 +147,4 @@ Unity Editor 菜单 **FGUI > Export All Package Hierarchies**，遍历 guiTempla
 ## 相关会话
 - [fgui_package_2026-07-31_branch_i18n_crash.md](../sessions/fgui_package_2026-07-31_branch_i18n_crash.md) — 换越南/英语打开 Act1003 崩溃：根因 Activity 包 ButtonHeroName 分支映射断裂 + 完整 bytes 解析定位法
 - [fgui_package_2026-08-12_hierarchy_exporter_props.md](../sessions/fgui_package_2026-08-12_hierarchy_exporter_props.md) — 增强 FGUIHierarchyExporter：导出控件属性+齿轮全貌(gear=)+atlas 加载回退+CLAUDE.md 节点行读法
+- [gvg_2026-12-15_formation_settroopsnew.md](../sessions/gvg_2026-12-15_formation_settroopsnew.md) — 跨包粘贴悬空引用三步排查（客户端 bytes / 策划工程 package.xml / SVN）、组件 rawData 内的控制器与齿轮解析、GearDisplay 与对象 visible 两层开关（n16 案例）
